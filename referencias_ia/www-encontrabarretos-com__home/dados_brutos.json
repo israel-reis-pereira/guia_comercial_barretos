@@ -1,0 +1,2027 @@
+{
+  "url": "https://www.encontrabarretos.com/",
+  "titulo": "Encontra Barretos | Guia Completo de Barretos",
+  "capturadoEm": "2026-12-08T22:20:34.115636+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(85, 85, 85)",
+      "backgroundColor": "rgb(254, 254, 254)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 4974
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "62px",
+      "fontWeight": "800",
+      "lineHeight": "64.48px",
+      "letterSpacing": "-2.79px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "569.141px",
+      "width": 569,
+      "height": 170
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "30px",
+      "fontWeight": "800",
+      "lineHeight": "36px",
+      "letterSpacing": "-0.6px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 16px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 1140,
+      "height": 36
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "17px",
+      "fontWeight": "800",
+      "lineHeight": "22.1px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 14px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1098,
+      "height": 22
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(240, 234, 248)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24.8px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "14px 0px 10px",
+      "display": "block",
+      "maxWidth": "467.594px",
+      "width": 468,
+      "height": 25
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(43, 41, 106)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "none",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(43, 41, 106)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "4px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "inline-flex",
+      "maxWidth": "none",
+      "width": 44,
+      "height": 44
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(85, 85, 85)",
+      "backgroundColor": "rgb(254, 254, 254)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "8px",
+      "boxShadow": "rgba(16, 24, 40, 0.18) 0px 12px 32px 0px",
+      "padding": "8px 0px",
+      "margin": "0px 0px 0px -12px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 320,
+      "height": 275
+    },
+    "main": {
+      "encontrado": false
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(254, 254, 254)",
+      "backgroundColor": "rgb(43, 41, 106)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 350
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(85, 85, 85)",
+      "rgb(43, 41, 106)",
+      "rgb(246, 153, 13)",
+      "rgb(68, 68, 68)",
+      "rgb(34, 34, 34)",
+      "rgb(255, 255, 255)",
+      "rgb(240, 234, 248)",
+      "rgb(74, 74, 74)",
+      "rgb(60, 64, 67)"
+    ],
+    "coresFundo": [
+      "rgb(254, 254, 254)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(43, 41, 106)",
+      "rgb(248, 249, 250)",
+      "rgb(232, 240, 254)",
+      "rgb(255, 255, 255)",
+      "rgb(218, 220, 224)",
+      "rgb(246, 153, 13)"
+    ],
+    "fontes": [
+      "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "Impact, fonteencontra, Haettenschweiler, \"Arial Narrow Bold\", sans-serif",
+      "\"Font Awesome 6 Free\"",
+      "\"Google Sans\", Roboto, Arial, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "banner",
+        "id": "cabecalho",
+        "classes": "main-header nav navbar-default",
+        "ariaLabel": null,
+        "texto": "Encontra Barretos Buscar no guia Cadastrar empresa Entrar"
+      },
+      {
+        "tag": "form",
+        "role": "search",
+        "id": null,
+        "classes": "ea-busca",
+        "ariaLabel": null,
+        "texto": "Buscar no guia"
+      },
+      {
+        "tag": "form",
+        "role": "search",
+        "id": null,
+        "classes": "ea-busca",
+        "ariaLabel": null,
+        "texto": "Buscar no guia"
+      },
+      {
+        "tag": "div",
+        "role": "navigation",
+        "id": "secondary-navigation",
+        "classes": "secondary-navigation container",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": "menu-desktop",
+        "classes": "navigation clearfix mobile-menu-wrapper",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "navigation mobile-only clearfix mobile-menu-wrapper",
+        "ariaLabel": null,
+        "texto": "Início Notícias Anuncie Cadastrar empresa Fazer login Criar conta"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "banner",
+        "classes": "ea-home-hero",
+        "ariaLabel": null,
+        "texto": "Guia comercial de Barretos : empresas, telefones e endereços Comércios, serviços e notícias em um só lugar. Buscar no guia Explorar categorias Ver notícias"
+      },
+      {
+        "tag": "form",
+        "role": "search",
+        "id": null,
+        "classes": "ea-busca",
+        "ariaLabel": null,
+        "texto": "Buscar no guia"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "ea-home-hero__atalhos",
+        "ariaLabel": "Atalhos do guia",
+        "texto": "Explorar categorias Ver notícias"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "guia",
+        "classes": "ea-home-secao",
+        "ariaLabel": null,
+        "texto": "Guia Barretos Descobrir mais Ver Eventos Assistir a Rodeios Procurar GIFs"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "categorias",
+        "classes": "ea-home-secao",
+        "ariaLabel": null,
+        "texto": "Categorias 24 horas Alimentação Aluguel e Locação Animais Artesanato Casa e Construção Casa e Decoração Comunicação Todas as categorias"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "empresas",
+        "classes": "ea-home-secao",
+        "ariaLabel": null,
+        "texto": "Últimas empresas cadastradas Encontra Barretos Lvm Participações Administração de Bens e Imóveis Barretos, SP Lm Serviços Médicos Consultórios Barretos, SP Pousada Rochedo Hotéis B"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Lvm Participações Administração de Bens e Imóveis Barretos, SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Lm Serviços Médicos Consultórios Barretos, SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Pousada Rochedo Hotéis Barretos, SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Cerveja & Você Loja 3 Bares Barretos, SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Pw Molina Consultoria Consultoria Barretos, SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Gs Ecom Ltda Lojas Diversas Barretos, SP"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "comentarios",
+        "classes": "ea-home-secao",
+        "ariaLabel": null,
+        "texto": "Últimos comentários no Encontra Barretos 2 Redes De Proteção Benedito 21974185380 · 13/11/2024 COMO FAÇO PARA CONTATAR VCS??? M Cedib Centro De Diagnostico Por Imagem De Barretos M"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item ea-home-comentario",
+        "ariaLabel": null,
+        "texto": "2 Redes De Proteção Benedito 21974185380 · 13/11/2024 COMO FAÇO PARA CONTATAR VCS???"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item ea-home-comentario",
+        "ariaLabel": null,
+        "texto": "M Cedib Centro De Diagnostico Por Imagem De Barretos Maria Teresa Franco de Carvalho Masson · 31/10/2023 Fiquei impressionada com as instalações e principalmente com a organização "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item ea-home-comentario",
+        "ariaLabel": null,
+        "texto": "R Eletronica Tvsom Ronaldo Batista · 22/08/2023 Está eletrônica mudou de endereço já faz 10 anos e neste site ainda não atualizou .hoje ela está na Av 43 n 467 entre 34 x 36"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item ea-home-comentario",
+        "ariaLabel": null,
+        "texto": "V Loja Evangélica Toque De Deus Valterdan · 02/04/2023 Eu pretendo ir um dia desis"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item ea-home-comentario",
+        "ariaLabel": null,
+        "texto": "V Loja Evangélica Toque De Deus Valterdan · 02/04/2023 Gostei"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item ea-home-comentario",
+        "ariaLabel": null,
+        "texto": "W Redes De Proteção Benedito Welinton · 13/10/2022 Gente, o número de telefone que está aqui não é o correto, esse número é de outra pessoa que está recebendo ligações engandas já "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item ea-home-comentario",
+        "ariaLabel": null,
+        "texto": "L Danilo Aparecido Borella Lidiane goncalves da Silva · 02/10/2022 Bom dia eu queria saber o valor da consulta? Quero fazer inseminação.e queria saber valores e firmas de pagamento"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item ea-home-comentario",
+        "ariaLabel": null,
+        "texto": "L André Moreira Models Lúcio Flávio · 28/04/2022 Boa tarde. Estamos precisando de duas modelos para o dia 30/04 Evento Barretos Motorclys Horário 10:00 as 22:00"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "mais-acessadas",
+        "classes": "ea-home-secao",
+        "ariaLabel": null,
+        "texto": "Empresas mais clicadas no Encontra Barretos Dr. Jose Luiz Silveira Novaes 4.751 visitas Rua Vinte E Oito, 917 - Barretos - SP Dr. Carlos Alberto Queiroz Carvalho Alves 4.174 visita"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Dr. Jose Luiz Silveira Novaes 4.751 visitas Rua Vinte E Oito, 917 - Barretos - SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Dr. Carlos Alberto Queiroz Carvalho Alves 4.174 visitas Avenida 25, 1333 - Barretos - SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Casa Do Churrasqueiro De Barretos 2.737 visitas Rua Vinte E Oito, 1152 - Centro - Barretos - SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Plastripel Embalagens Máquinas E Equipamentos 2.506 visitas Rua Trinta E Dois, 242 - Aeroporto - Barretos - SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Rubinho Frutos Do Mar & Congelados 2.496 visitas Avenida Mato Grosso, 508 - Barretos - SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Casa De Fogos Sao Pedro 2.443 visitas R 4, 055, Vila Nova - Barretos - SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Vera Suedam Aluguel De Vestidos Festa 2.393 visitas Av. 25, 1103 - Centro - Barretos - SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-item",
+        "ariaLabel": null,
+        "texto": "Dr. Andrea M Caurin Correa 2.106 visitas Rua 30, 1360 - Barretos - SP"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "noticias",
+        "classes": "ea-home-secao",
+        "ariaLabel": null,
+        "texto": "Últimas noticias de Barretos Notícias Barretos 3 horas atrás Equipagem dos Fundos Sociais Municipais chega a Barretos Notícias Barretos 1 dia atrás Picape para Fundo Social de Barr"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-noticia",
+        "ariaLabel": null,
+        "texto": "Notícias Barretos 3 horas atrás Equipagem dos Fundos Sociais Municipais chega a Barretos"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-noticia",
+        "ariaLabel": null,
+        "texto": "Notícias Barretos 1 dia atrás Picape para Fundo Social de Barretos encerra programa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-noticia",
+        "ariaLabel": null,
+        "texto": "Notícias Barretos 2 dias atrás Secretaria de Turismo de Barretos passa a Mauro Alves"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-noticia",
+        "ariaLabel": null,
+        "texto": "Notícias Barretos 3 dias atrás Chuvas em SP: Defesa Civil envia 70 alertas à população"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-noticia",
+        "ariaLabel": null,
+        "texto": "Exposição Barretos 6 dias atrás Rodeio do AgroShow: Vinícius garante vaga em Barretos 2027"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-home-noticia",
+        "ariaLabel": null,
+        "texto": "Trânsito Barretos 6 dias atrás Pedágio free flow começa a operar em Colina em 1º de dezembro"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "cidades",
+        "classes": "ea-home-secao",
+        "ariaLabel": null,
+        "texto": "Cidades vizinhas São José do Rio Preto Botucatu Indaiatuba Mogi Guacu Presidente Prudente"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "sobre",
+        "classes": "ea-home-secao",
+        "ariaLabel": null,
+        "texto": "Bem-vindo ao Encontra Barretos O Encontra Barretos é o seu guia completo para descobrir e aproveitar tudo o que a cidade tem a oferecer. Conectamos moradores e visitantes aos melho"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "cadastro",
+        "classes": "ea-home-cadastro",
+        "ariaLabel": null,
+        "texto": "Cadastre seu negócio em menos de 1 minuto Cadastre-se no EncontraBarretos.com e seja encontrado todos os dias, 24h por dia! Apareça para o consumidor na hora exata em que ele procu"
+      },
+      {
+        "tag": "footer",
+        "role": "contentinfo",
+        "id": "site-footer",
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Encontra Barretos O melhor de Barretos num só lugar! Dicas, onde ir, o que fazer, as melhores empresas, locais, serviços e muito mais no guia Encontra Barretos. Links Rápidos Sobre"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Guia comercial de Barretos : empresas, telefones e endereços"
+      },
+      {
+        "tag": "h2",
+        "texto": "Guia Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Categorias"
+      },
+      {
+        "tag": "h3",
+        "texto": ""
+      },
+      {
+        "tag": "h2",
+        "texto": "Últimas empresas cadastradas Encontra Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Lvm Participações"
+      },
+      {
+        "tag": "h3",
+        "texto": "Lm Serviços Médicos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pousada Rochedo"
+      },
+      {
+        "tag": "h3",
+        "texto": "Cerveja & Você Loja 3"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pw Molina Consultoria"
+      },
+      {
+        "tag": "h3",
+        "texto": "Gs Ecom Ltda"
+      },
+      {
+        "tag": "h2",
+        "texto": "Últimos comentários no Encontra Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Redes De Proteção Benedito"
+      },
+      {
+        "tag": "h3",
+        "texto": "Cedib Centro De Diagnostico Por Imagem De Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Eletronica Tvsom"
+      },
+      {
+        "tag": "h3",
+        "texto": "Loja Evangélica Toque De Deus"
+      },
+      {
+        "tag": "h3",
+        "texto": "Loja Evangélica Toque De Deus"
+      },
+      {
+        "tag": "h3",
+        "texto": "Redes De Proteção Benedito"
+      },
+      {
+        "tag": "h3",
+        "texto": "Danilo Aparecido Borella"
+      },
+      {
+        "tag": "h3",
+        "texto": "André Moreira Models"
+      },
+      {
+        "tag": "h2",
+        "texto": "Empresas mais clicadas no Encontra Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Dr. Jose Luiz Silveira Novaes"
+      },
+      {
+        "tag": "h3",
+        "texto": "Dr. Carlos Alberto Queiroz Carvalho Alves"
+      },
+      {
+        "tag": "h3",
+        "texto": "Casa Do Churrasqueiro De Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Plastripel Embalagens Máquinas E Equipamentos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Rubinho Frutos Do Mar & Congelados"
+      },
+      {
+        "tag": "h3",
+        "texto": "Casa De Fogos Sao Pedro"
+      },
+      {
+        "tag": "h3",
+        "texto": "Vera Suedam Aluguel De Vestidos Festa"
+      },
+      {
+        "tag": "h3",
+        "texto": "Dr. Andrea M Caurin Correa"
+      },
+      {
+        "tag": "h2",
+        "texto": "Últimas noticias de Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Equipagem dos Fundos Sociais Municipais chega a Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Picape para Fundo Social de Barretos encerra programa"
+      },
+      {
+        "tag": "h3",
+        "texto": "Secretaria de Turismo de Barretos passa a Mauro Alves"
+      },
+      {
+        "tag": "h3",
+        "texto": "Chuvas em SP: Defesa Civil envia 70 alertas à população"
+      },
+      {
+        "tag": "h3",
+        "texto": "Rodeio do AgroShow: Vinícius garante vaga em Barretos 2027"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pedágio free flow começa a operar em Colina em 1º de dezembro"
+      },
+      {
+        "tag": "h2",
+        "texto": "Cidades vizinhas"
+      },
+      {
+        "tag": "h2",
+        "texto": "Bem-vindo ao Encontra Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Cadastre seu negócio em menos de 1 minuto"
+      },
+      {
+        "tag": "h3",
+        "texto": "Encontra Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Links Rápidos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Novidades por e-mail"
+      }
+    ],
+    "links": [
+      {
+        "texto": "Notícias",
+        "href": "https://www.encontrabarretos.com/noticias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Encontra Barretos",
+        "href": "https://www.encontrabarretos.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastrar empresa",
+        "href": "https://www.encontrabarretos.com/?pag=post_listing",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Cadastrar empresa",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fazer login",
+        "href": "https://www.encontrabarretos.com/?pag=loggar",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Criar conta",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/anuncie/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/?pag=loggar",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Início",
+        "href": "https://www.encontrabarretos.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notícias",
+        "href": "https://www.encontrabarretos.com/noticias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Anuncie",
+        "href": "https://www.encontrabarretos.com/anuncie/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastrar empresa",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fazer login",
+        "href": "https://www.encontrabarretos.com/?pag=loggar",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Criar conta",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Explorar categorias",
+        "href": "https://www.encontrabarretos.com/#categorias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver notícias",
+        "href": "https://www.encontrabarretos.com/#noticias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "24 horas",
+        "href": "https://www.encontrabarretos.com/categorias/24-horas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Alimentação",
+        "href": "https://www.encontrabarretos.com/categorias/alimentacao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aluguel e Locação",
+        "href": "https://www.encontrabarretos.com/categorias/aluguel-e-locacao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Animais",
+        "href": "https://www.encontrabarretos.com/categorias/animais/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Artesanato",
+        "href": "https://www.encontrabarretos.com/categorias/artesanato/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa e Construção",
+        "href": "https://www.encontrabarretos.com/categorias/casa-e-construcao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa e Decoração",
+        "href": "https://www.encontrabarretos.com/categorias/casa-e-decoracao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Comunicação",
+        "href": "https://www.encontrabarretos.com/categorias/comunicacao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/24-horas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/chaveiros-24h/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/drogarias-24h/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/guinchos-24h/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/supermercados-24h/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/alimentacao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/acai/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/acougues/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/agua/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/alimentos-naturais/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/alimentos-para-bebes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/atacadistas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/avicolas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/bares/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/bebidas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/bombonieres/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/cachacarias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/cafeterias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/cantinas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/casas-de-cafe-e-cha/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/casas-de-carnes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/cestas-basicas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/cestas-de-cafe-da-manha/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/cestas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/chocolates-personalizados/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/churrascarias-argentinas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/churrascarias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/confeitarias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/congelados/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/docerias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/emporios/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/esfiharias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/espetinhos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/fast-food/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/festas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/frigorificos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/hamburguerias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/lanchonetes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/laticinios/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/marmitex/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/massas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/mercearias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/padarias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/pastelarias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/peixarias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/pizzarias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/produtos-naturais/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/queijos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-arabes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-argentinos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-bistros/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-buffet-e-rodizios/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-caipiras/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-chineses/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-contemporaneos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-cozinha-mineira/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-de-comida-caseira/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-comida-por-quilo/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-de-frutos-do-mar/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-delivery/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-alimentacao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-em-flat-hotel/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-italianos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-japoneses/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-orientais/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-self-service/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-variados/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/restaurantes-vegetarianos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/rotisseries/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/sacoloes-hortifruits-e-quitandas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/sorveterias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/supermercados/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/suplementos-alimentares/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/yakissoba/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aluguel-e-locacao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aluguel-de-acessorios-para-festas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aluguel-de-brinquedos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aluguel-de-cacambas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aluguel-de-carros/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aluguel-de-maquinas-e-equipamentos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aluguel-de-mesas-e-cadeiras/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/locacao-de-onibus-e-vans/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/locacao-de-quadras/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/locadoras-de-automoveis/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/animais/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/acupuntura-veterinaria/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/adestramento/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/apicultura/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aquarios-e-peixes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/banho-e-tosa-de-animais/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/canis/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/clinicas-veterinarias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/criadores-de-animais/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/filhotes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/gaiolas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/haras-e-hipicas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/hotel-para-animais/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/passaros/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/pet-shops/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/produtos-veterinarios/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/racoes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/roupas-para-cachorro/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/veterinarios/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/artesanato/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/acrilico/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/brindes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/embalagens/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/lembrancinhas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/lojas-de-artesanato/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/presentes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/casa-e-construcao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aco/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/alambrados/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/andaimes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/aquecedor-solar/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/arames/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/areia-e-pedregulho/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/argila/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/armacoes-e-esquadrias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/artefatos-de-cimento/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/banheiros-e-cozinhas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/blocos-e-lajes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/categorias/casas-pre-fabricadas/",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://www.encontrabarretos.com/",
+        "method": "get",
+        "role": "search",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "s",
+            "placeholder": "Buscar empresas, categorias e notícias",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrabarretos.com/",
+        "method": "get",
+        "role": "search",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "s",
+            "placeholder": "Buscar empresas, categorias e notícias",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrabarretos.com/",
+        "method": "get",
+        "role": "search",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "s",
+            "placeholder": "Buscar empresas, categorias e notícias",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrabarretos.com/wp-json/guia/v1/newsletter",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "mauticform[email]",
+            "placeholder": "digite seu e-mail...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "submit",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "checkbox",
+            "name": "mauticform[consentimento][]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "mauticform[website]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "mauticform[formId]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "mauticform[return]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "mauticform[formName]",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "article",
+        "quantidadeDetectada": 28,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Lvm Participações Administração de Bens e Imóveis Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Lm Serviços Médicos Consultórios Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Pousada Rochedo Hotéis Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Cerveja & Você Loja 3 Bares Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Pw Molina Consultoria Consultoria Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Gs Ecom Ltda Lojas Diversas Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item ea-home-comentario",
+            "texto": "2 Redes De Proteção Benedito 21974185380 · 13/11/2024 COMO FAÇO PARA CONTATAR VCS???",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item ea-home-comentario",
+            "texto": "M Cedib Centro De Diagnostico Por Imagem De Barretos Maria Teresa Franco de Carvalho Masson · 31/10/2023 Fiquei impressionada com as instalações e principalmente com a organização e o atendimento dado por todos os funcio",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item ea-home-comentario",
+            "texto": "R Eletronica Tvsom Ronaldo Batista · 22/08/2023 Está eletrônica mudou de endereço já faz 10 anos e neste site ainda não atualizou .hoje ela está na Av 43 n 467 entre 34 x 36",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item ea-home-comentario",
+            "texto": "V Loja Evangélica Toque De Deus Valterdan · 02/04/2023 Eu pretendo ir um dia desis",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 29,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "ea-card ea-home-todas__cartao",
+            "texto": "",
+            "imagens": 0,
+            "links": 763,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Lvm Participações Administração de Bens e Imóveis Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Lm Serviços Médicos Consultórios Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Pousada Rochedo Hotéis Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Cerveja & Você Loja 3 Bares Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Pw Molina Consultoria Consultoria Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item",
+            "texto": "Gs Ecom Ltda Lojas Diversas Barretos, SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item ea-home-comentario",
+            "texto": "2 Redes De Proteção Benedito 21974185380 · 13/11/2024 COMO FAÇO PARA CONTATAR VCS???",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item ea-home-comentario",
+            "texto": "M Cedib Centro De Diagnostico Por Imagem De Barretos Maria Teresa Franco de Carvalho Masson · 31/10/2023 Fiquei impressionada com as instalações e principalmente com a organização e o atendimento dado por todos os funcio",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "ea-card ea-home-item ea-home-comentario",
+            "texto": "R Eletronica Tvsom Ronaldo Batista · 22/08/2023 Está eletrônica mudou de endereço já faz 10 anos e neste site ainda não atualizou .hoje ela está na Av 43 n 467 entre 34 x 36",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 789,
+        "amostra": [
+          {
+            "tag": "li",
+            "classes": "menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-5158",
+            "texto": "",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menu-item menu-item-type-post_type menu-item-object-page menu-item-5159",
+            "texto": "",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5156",
+            "texto": "Notícias",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menu-item menu-item-type-post_type menu-item-object-page menu-item-5157",
+            "texto": "Anuncie",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "cat-item cat-item-123",
+            "texto": "",
+            "imagens": 0,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "cat-item cat-item-124",
+            "texto": "",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "cat-item cat-item-125",
+            "texto": "",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "cat-item cat-item-126",
+            "texto": "",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "cat-item cat-item-127",
+            "texto": "",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "cat-item cat-item-30",
+            "texto": "",
+            "imagens": 0,
+            "links": 69,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

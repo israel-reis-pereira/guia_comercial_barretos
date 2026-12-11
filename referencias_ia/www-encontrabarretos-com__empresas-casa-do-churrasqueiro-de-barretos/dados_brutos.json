@@ -1,0 +1,997 @@
+{
+  "url": "https://www.encontrabarretos.com/empresas/casa-do-churrasqueiro-de-barretos/",
+  "titulo": "Casa Do Churrasqueiro De Barretos: Churrasqueiras e Lareiras em Barretos",
+  "capturadoEm": "2026-12-08T22:21:54.577367+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(85, 85, 85)",
+      "backgroundColor": "rgb(254, 254, 254)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 3774
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "34px",
+      "fontWeight": "800",
+      "lineHeight": "39.1px",
+      "letterSpacing": "-1.36px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 6px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 814,
+      "height": 39
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "19.2px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.192px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 10px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 814,
+      "height": 24
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(95, 102, 112)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "11.5px",
+      "fontWeight": "700",
+      "lineHeight": "15.525px",
+      "letterSpacing": "0.575px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 3px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 784,
+      "height": 16
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(95, 102, 112)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "13.6px",
+      "fontWeight": "400",
+      "lineHeight": "21.08px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 152,
+      "height": 21
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(43, 41, 106)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "none",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(43, 41, 106)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "4px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "inline-flex",
+      "maxWidth": "none",
+      "width": 44,
+      "height": 44
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(85, 85, 85)",
+      "backgroundColor": "rgb(254, 254, 254)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "8px",
+      "boxShadow": "rgba(16, 24, 40, 0.18) 0px 12px 32px 0px",
+      "padding": "8px 0px",
+      "margin": "0px 0px 0px -12px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 320,
+      "height": 275
+    },
+    "main": {
+      "encontrado": false
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(254, 254, 254)",
+      "backgroundColor": "rgb(43, 41, 106)",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 350
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(85, 85, 85)",
+      "rgb(43, 41, 106)",
+      "rgb(246, 153, 13)",
+      "rgb(68, 68, 68)",
+      "rgb(34, 34, 34)",
+      "rgb(95, 102, 112)",
+      "rgb(74, 74, 74)",
+      "rgb(60, 64, 67)",
+      "rgb(254, 254, 254)",
+      "rgb(255, 255, 255)",
+      "rgb(179, 45, 46)",
+      "rgb(0, 0, 0)",
+      "color(srgb 0.656 0.408 0.0346667)",
+      "rgb(245, 166, 35)",
+      "rgb(119, 119, 119)",
+      "rgba(255, 255, 255, 0.88)"
+    ],
+    "coresFundo": [
+      "rgb(254, 254, 254)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(43, 41, 106)",
+      "rgb(248, 249, 250)",
+      "rgb(232, 240, 254)",
+      "rgb(255, 255, 255)",
+      "rgb(218, 220, 224)",
+      "color(srgb 0.929882 0.929255 0.949647)",
+      "rgb(246, 153, 13)",
+      "rgb(238, 241, 244)",
+      "rgb(22, 101, 52)",
+      "rgba(0, 0, 0, 0.6)",
+      "rgba(246, 153, 13, 0.35)",
+      "rgb(226, 226, 234)",
+      "rgba(0, 0, 0, 0.35)",
+      "rgba(255, 255, 255, 0.1)"
+    ],
+    "fontes": [
+      "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "Impact, fonteencontra, Haettenschweiler, \"Arial Narrow Bold\", sans-serif",
+      "\"Font Awesome 6 Free\"",
+      "\"Google Sans\", Roboto, Arial, sans-serif",
+      "Raleway, \"Segoe UI\", -apple-system, BlinkMacSystemFont, Arial, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "banner",
+        "id": "cabecalho",
+        "classes": "main-header nav navbar-default",
+        "ariaLabel": null,
+        "texto": "Encontra Barretos Buscar no guia Cadastrar empresa Entrar"
+      },
+      {
+        "tag": "form",
+        "role": "search",
+        "id": null,
+        "classes": "ea-busca",
+        "ariaLabel": null,
+        "texto": "Buscar no guia"
+      },
+      {
+        "tag": "form",
+        "role": "search",
+        "id": null,
+        "classes": "ea-busca",
+        "ariaLabel": null,
+        "texto": "Buscar no guia"
+      },
+      {
+        "tag": "div",
+        "role": "navigation",
+        "id": "secondary-navigation",
+        "classes": "secondary-navigation container",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": "menu-desktop",
+        "classes": "navigation clearfix mobile-menu-wrapper",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "navigation mobile-only clearfix mobile-menu-wrapper",
+        "ariaLabel": null,
+        "texto": "Início Notícias Anuncie Cadastrar empresa Fazer login Criar conta"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "ea-trilha",
+        "ariaLabel": "Localização na página",
+        "texto": "Churrasqueiras e Lareiras em Barretos Casa Do Churrasqueiro De Barretos"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-emp-id",
+        "ariaLabel": null,
+        "texto": "Casa Do Churrasqueiro De Barretos CNPJ · Não informado Proprietário? Avaliar Gostei Compartilhar"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "sobre",
+        "classes": "ea-card ea-emp-sobre",
+        "ariaLabel": null,
+        "texto": "Sobre a empresa Casa Do Churrasqueiro De Barretos Na Casa Do Churrasqueiro De Barretos em Barretos temos Churrasqueiras e Lareiras de diversos modelos e da melhor qualidade. Confir"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "contato",
+        "classes": "ea-card ea-emp-contato",
+        "ariaLabel": null,
+        "texto": "Contatos da empresa ENDEREÇO Rua Vinte E Oito, 1152 - Centro - Barretos - SP Copiar endereço TELEFONE (17) 332*-**** (Ver Telefone) E-MAIL E-mail não informado Mapa Comente"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-emp-recomenda",
+        "ariaLabel": null,
+        "texto": "Recomendações Você recomenda esta empresa? Gostei Não gostei"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-emp-galeria",
+        "ariaLabel": null,
+        "texto": "Galeria Toque ou clique na imagem para ampliar. acessórios para churrascaria em Barretos acessórios para churrasco em Barretos churrasqueira de alvenaria em Barretos churrasqueiras"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-emp-pesquisas",
+        "ariaLabel": null,
+        "texto": "Pesquisas relacionadas WHATSAPP CASA DO CHURRASQUEIRO DE BARRETOS Esta empresa não informou WhatsApp. ATENDIMENTO CASA DO CHURRASQUEIRO DE BARRETOS (17) 332*-**** Ligar SAC CASA DO"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "comentarios",
+        "classes": "ea-card ea-emp-comentarios",
+        "ariaLabel": null,
+        "texto": "Avalie! Deixe um comentário Sua nota (opcional) 1 estrela: Horrível 2 estrelas: Ruim 3 estrelas: Mais ou menos 4 estrelas: Bom 5 estrelas: Muito bom Comentário Seu nome E-mail Conc"
+      },
+      {
+        "tag": "aside",
+        "role": null,
+        "id": null,
+        "classes": "ea-emp-lado",
+        "ariaLabel": "Estatísticas da empresa",
+        "texto": "Estatísticas Casa Do Churrasqueiro De Barretos Visitas 2.737 Telefone exibido 0 WhatsApp — Sem dados Gostei 0 Orçamentos — Sem dados Cliques no site — Sem dados Mapa 0 Não gostei 0"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "ea-card ea-emp-stats",
+        "ariaLabel": null,
+        "texto": "Estatísticas Casa Do Churrasqueiro De Barretos Visitas 2.737 Telefone exibido 0 WhatsApp — Sem dados Gostei 0 Orçamentos — Sem dados Cliques no site — Sem dados Mapa 0 Não gostei 0"
+      },
+      {
+        "tag": "footer",
+        "role": "contentinfo",
+        "id": "site-footer",
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Encontra Barretos O melhor de Barretos num só lugar! Dicas, onde ir, o que fazer, as melhores empresas, locais, serviços e muito mais no guia Encontra Barretos. Links Rápidos Sobre"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Casa Do Churrasqueiro De Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Sobre a empresa Casa Do Churrasqueiro De Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Contatos da empresa"
+      },
+      {
+        "tag": "h2",
+        "texto": "Recomendações"
+      },
+      {
+        "tag": "h2",
+        "texto": "Galeria"
+      },
+      {
+        "tag": "h2",
+        "texto": "Pesquisas relacionadas"
+      },
+      {
+        "tag": "h3",
+        "texto": "WHATSAPP CASA DO CHURRASQUEIRO DE BARRETOS"
+      },
+      {
+        "tag": "h3",
+        "texto": "ATENDIMENTO CASA DO CHURRASQUEIRO DE BARRETOS"
+      },
+      {
+        "tag": "h3",
+        "texto": "SAC CASA DO CHURRASQUEIRO DE BARRETOS"
+      },
+      {
+        "tag": "h3",
+        "texto": "CONTATO CASA DO CHURRASQUEIRO DE BARRETOS"
+      },
+      {
+        "tag": "h2",
+        "texto": "Avalie! Deixe um comentário"
+      },
+      {
+        "tag": "h2",
+        "texto": "Estatísticas Casa Do Churrasqueiro De Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Anuncie com destaque"
+      },
+      {
+        "tag": "h3",
+        "texto": "Encontra Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Links Rápidos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Novidades por e-mail"
+      }
+    ],
+    "links": [
+      {
+        "texto": "Notícias",
+        "href": "https://www.encontrabarretos.com/noticias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Encontra Barretos",
+        "href": "https://www.encontrabarretos.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastrar empresa",
+        "href": "https://www.encontrabarretos.com/?pag=post_listing",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Cadastrar empresa",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fazer login",
+        "href": "https://www.encontrabarretos.com/?pag=loggar",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Criar conta",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/anuncie/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/?pag=loggar",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Início",
+        "href": "https://www.encontrabarretos.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notícias",
+        "href": "https://www.encontrabarretos.com/noticias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Anuncie",
+        "href": "https://www.encontrabarretos.com/anuncie/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastrar empresa",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fazer login",
+        "href": "https://www.encontrabarretos.com/?pag=loggar",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Criar conta",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Página inicial",
+        "href": "https://www.encontrabarretos.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Churrasqueiras e Lareiras em Barretos",
+        "href": "https://www.encontrabarretos.com/categorias/churrasqueiras-e-lareiras/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Avaliar",
+        "href": "https://www.encontrabarretos.com/empresas/casa-do-churrasqueiro-de-barretos/#respond",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Comente",
+        "href": "https://www.encontrabarretos.com/empresas/casa-do-churrasqueiro-de-barretos/#respond",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ligar",
+        "href": "https://www.encontrabarretos.com/empresas/casa-do-churrasqueiro-de-barretos/#contato",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cancelar resposta",
+        "href": "https://www.encontrabarretos.com/empresas/casa-do-churrasqueiro-de-barretos/#respond",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Anuncie com destaque",
+        "href": "https://www.encontrabarretos.com/anuncie/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Saiba mais (clique aqui)",
+        "href": "https://www.encontrabarretos.com/anuncie/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Facebook",
+        "href": "https://www.facebook.com/barretossp",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "X",
+        "href": "https://twitter.com/spbarretos",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Sobre EncontraBarretos",
+        "href": "https://www.encontrabarretos.com/sobre-barretos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fale com o EncontraBarretos",
+        "href": "https://www.encontrabarretos.com/contato/",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Com destaque",
+        "href": "https://www.encontrabarretos.com/anuncie/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Grátis",
+        "href": "https://www.encontrabarretos.com/?pag=registro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Política de Privacidade",
+        "href": "https://www.encontrabarretos.com/politica-de-privacidade/",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Termos",
+        "href": "https://www.encontrabarretos.com/termos-de-servico/",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Privacidade",
+        "href": "https://www.encontrabarretos.com/politica-de-privacidade/",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Sitemap",
+        "href": "https://www.encontrabarretos.com/sitemap/",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://www.encontrabarretos.com/",
+        "method": "get",
+        "role": "search",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "s",
+            "placeholder": "Buscar empresas, categorias e notícias",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrabarretos.com/",
+        "method": "get",
+        "role": "search",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "s",
+            "placeholder": "Buscar empresas, categorias e notícias",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrabarretos.com/wp-comments-post.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "guia_nota",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "guia_nota",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "guia_nota",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "guia_nota",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "guia_nota",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "comment",
+            "placeholder": "Conte como foi a sua experiência neste lugar",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "author",
+            "placeholder": "Seu nome",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email",
+            "placeholder": "E-mail",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "checkbox",
+            "name": "wp-comment-cookies-consent",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "submit",
+            "name": "submit",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "comment_post_ID",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "comment_parent",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "akismet_comment_nonce",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "ak_hp_textarea",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "ak_js",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrabarretos.com/wp-json/guia/v1/newsletter",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "mauticform[email]",
+            "placeholder": "digite seu e-mail...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "submit",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "checkbox",
+            "name": "mauticform[consentimento][]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "mauticform[website]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "mauticform[formId]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "mauticform[return]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "mauticform[formName]",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 15,
+        "amostra": [
+          {
+            "tag": "section",
+            "classes": "ea-card ea-emp-id",
+            "texto": "Casa Do Churrasqueiro De Barretos CNPJ · Não informado Proprietário? Avaliar Gostei Compartilhar",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 3
+          },
+          {
+            "tag": "section",
+            "classes": "ea-card ea-emp-sobre",
+            "texto": "Sobre a empresa Casa Do Churrasqueiro De Barretos Na Casa Do Churrasqueiro De Barretos em Barretos temos Churrasqueiras e Lareiras de diversos modelos e da melhor qualidade. Confira a melhor opção em Barretos. Temos tamb",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "ea-card__titulo",
+            "texto": "Sobre a empresa Casa Do Churrasqueiro De Barretos",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "section",
+            "classes": "ea-card ea-emp-contato",
+            "texto": "Contatos da empresa ENDEREÇO Rua Vinte E Oito, 1152 - Centro - Barretos - SP Copiar endereço TELEFONE (17) 332*-**** (Ver Telefone) E-MAIL E-mail não informado Mapa Comente",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 4
+          },
+          {
+            "tag": "h2",
+            "classes": "ea-card__titulo",
+            "texto": "Contatos da empresa",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "section",
+            "classes": "ea-card ea-emp-recomenda",
+            "texto": "Recomendações Você recomenda esta empresa? Gostei Não gostei",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 2
+          },
+          {
+            "tag": "h2",
+            "classes": "ea-card__titulo",
+            "texto": "Recomendações",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "section",
+            "classes": "ea-card ea-emp-galeria",
+            "texto": "Galeria Toque ou clique na imagem para ampliar. acessórios para churrascaria em Barretos acessórios para churrasco em Barretos churrasqueira de alvenaria em Barretos churrasqueiras em Barretos forno de alvenaria em Barre",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 1
+          },
+          {
+            "tag": "h2",
+            "classes": "ea-card__titulo",
+            "texto": "Galeria",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "section",
+            "classes": "ea-card ea-emp-pesquisas",
+            "texto": "Pesquisas relacionadas WHATSAPP CASA DO CHURRASQUEIRO DE BARRETOS Esta empresa não informou WhatsApp. ATENDIMENTO CASA DO CHURRASQUEIRO DE BARRETOS (17) 332*-**** Ligar SAC CASA DO CHURRASQUEIRO DE BARRETOS Esta empresa ",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 1
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 7,
+        "amostra": [
+          {
+            "tag": "li",
+            "classes": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-5158",
+            "texto": "",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menu-item menu-item-type-post_type menu-item-object-page menu-item-5159",
+            "texto": "",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5156",
+            "texto": "Notícias",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menu-item menu-item-type-post_type menu-item-object-page menu-item-5157",
+            "texto": "Anuncie",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "ea-destaque-demo__item ea-destaque-demo__item--destaque",
+            "texto": "DestaqueCasa Do Churrasqueiro De Barretos★★★★★SiteWhatsAppMapa",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "ea-destaque-demo__item",
+            "texto": "Outra empresa",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "ea-destaque-demo__item",
+            "texto": "Mais uma empresa",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

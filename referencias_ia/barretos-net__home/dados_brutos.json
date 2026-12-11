@@ -1,0 +1,1652 @@
+{
+  "url": "https://barretos.net/",
+  "titulo": "Barretos.net | Notícias de Barretos e Região",
+  "capturadoEm": "2026-12-08T22:32:03.591214+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16.8px",
+      "fontWeight": "400",
+      "lineHeight": "26.88px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 8038
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(32, 53, 75)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial",
+      "fontSize": "25px",
+      "fontWeight": "800",
+      "lineHeight": "30px",
+      "letterSpacing": "-0.65px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 6px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 390,
+      "height": 30
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(179, 33, 40)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial",
+      "fontSize": "24px",
+      "fontWeight": "800",
+      "lineHeight": "28.8px",
+      "letterSpacing": "-0.55px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "26px 0px 0px",
+      "margin": "28px 0px 22px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1120,
+      "height": 56
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(23, 43, 53)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial",
+      "fontSize": "37px",
+      "fontWeight": "800",
+      "lineHeight": "39.96px",
+      "letterSpacing": "-1.25px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "10px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 430,
+      "height": 181
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "21px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "14px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 484,
+      "height": 105
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(59, 41, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "22.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "none",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "25.6px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 875,
+      "height": 22
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(23, 43, 53)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16.8px",
+      "fontWeight": "400",
+      "lineHeight": "26.88px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px 28px",
+      "margin": "0px 100px",
+      "display": "block",
+      "maxWidth": "1240px",
+      "width": 1240,
+      "height": 7226
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(23, 43, 53)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16.8px",
+      "fontWeight": "400",
+      "lineHeight": "26.88px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 683
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(34, 34, 34)",
+      "rgb(0, 128, 0)",
+      "rgb(59, 41, 255)",
+      "rgb(255, 255, 255)",
+      "rgb(51, 51, 51)",
+      "rgb(41, 41, 41)",
+      "rgb(23, 43, 53)",
+      "rgb(212, 175, 55)",
+      "rgb(23, 59, 98)",
+      "rgb(67, 81, 95)",
+      "rgb(23, 52, 83)",
+      "rgb(32, 53, 75)",
+      "rgb(101, 113, 125)",
+      "rgb(179, 33, 40)",
+      "rgb(118, 86, 11)",
+      "rgb(82, 97, 106)",
+      "rgb(111, 119, 128)",
+      "rgb(19, 120, 68)",
+      "rgb(23, 99, 177)",
+      "rgb(231, 242, 240)",
+      "rgb(212, 228, 229)",
+      "rgb(243, 201, 104)",
+      "rgb(245, 249, 248)",
+      "rgb(190, 208, 210)",
+      "rgb(0, 0, 0)",
+      "rgb(1, 102, 255)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "rgba(239, 239, 239, 0.5)",
+      "rgb(59, 41, 255)",
+      "rgb(249, 249, 249)",
+      "rgb(248, 250, 252)",
+      "rgb(8, 102, 255)",
+      "rgb(18, 175, 10)",
+      "rgb(44, 165, 224)",
+      "rgb(136, 137, 144)",
+      "rgb(1, 102, 255)",
+      "rgb(12, 40, 56)",
+      "rgba(97, 108, 125, 0.92)",
+      "rgb(18, 18, 19)",
+      "rgb(42, 42, 42)"
+    ],
+    "fontes": [
+      "Arial, Helvetica, sans-serif",
+      "Arial",
+      "sans-serif-light, HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Arial, Helvetica, \"Liberation Sans\", sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "wp-block-template-part",
+        "ariaLabel": null,
+        "texto": "Barretos.net Notícias Serviços Esportes Internet e TV Rádio TV ao vivo Sobre Mapa do portal FAQ Contato Barretos Região Pesquisar no portal"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "has-text-color has-background-color is-responsive items-justified-right wp-block-navigation is-content-justification-right is-layout-flex wp-container-core-navigation-is-layout-35b94602 wp-block-navigation-is-layout-flex",
+        "ariaLabel": null,
+        "texto": "Notícias Serviços Esportes Internet e TV Rádio TV ao vivo Sobre Mapa do portal FAQ Contato"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Notícias locais",
+        "texto": "Barretos Região"
+      },
+      {
+        "tag": "form",
+        "role": "search",
+        "id": null,
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Pesquisar no portal"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": "wp--skip-link--target",
+        "classes": "wp-block-group is-layout-flow wp-block-group-is-layout-flow",
+        "ariaLabel": null,
+        "texto": "Notícias de Barretos e região O que acontece por aqui. O que importa no Brasil e no mundo. Em destaque REGIÃO, SERVIÇOS Olímpia capacita 640 servidores municipais em primeira ediçã"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "bn-intro",
+        "ariaLabel": null,
+        "texto": "Notícias de Barretos e região O que acontece por aqui. O que importa no Brasil e no mundo."
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "bn-services",
+        "ariaLabel": null,
+        "texto": "Seu dia em Barretos Futebol e classificação Dólar e agronegócio Guia de serviços Hospitais e saúde Fale com o portal"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Acompanhe e consulte",
+        "texto": "Futebol e classificação Dólar e agronegócio Guia de serviços Hospitais e saúde Fale com o portal"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "wp-block-template-part",
+        "ariaLabel": null,
+        "texto": "Notícias, serviços e informações de Barretos e região. Acompanhe o que acontece na cidade com contexto, fontes e atualização. Notícias e editorias Barretos Região Brasil e Mundo Po"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "bn-footer",
+        "ariaLabel": "Rodapé do Barretos.net",
+        "texto": "Notícias, serviços e informações de Barretos e região. Acompanhe o que acontece na cidade com contexto, fontes e atualização. Notícias e editorias Barretos Região Brasil e Mundo Po"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "bn-footer__nav",
+        "ariaLabel": "Notícias e editorias",
+        "texto": "Notícias e editorias Barretos Região Brasil e Mundo Polícia Política Educação Esportes Guerras e Conflitos OVNIs e UAPs"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "bn-footer__nav",
+        "ariaLabel": "Saúde e comunidade",
+        "texto": "Saúde e comunidade Hospital de Amor Saúde Hospital São Jorge Hospitais da região Consultórios e clínicas Farmácias em Barretos Falecimentos Serviços Prefeitura e telefones"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "bn-footer__nav",
+        "ariaLabel": "Turismo e lazer",
+        "texto": "Turismo e lazer Festa do Peão Eventos Cultura Hospedagem e casas de apoio Empresas cadastradas Jogos online Futebol e classificação"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "bn-footer__nav",
+        "ariaLabel": "Portal e utilidades",
+        "texto": "Portal e utilidades Todas as notícias Mapa do portal Rodoviária de Barretos Ônibus municipais Empregos Usinas e frigoríficos Dólar, soja, milho e boi Internet e TV Fastcall Rádios "
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Notícias de Barretos e região"
+      },
+      {
+        "tag": "h2",
+        "texto": "Em destaque"
+      },
+      {
+        "tag": "h3",
+        "texto": "Olímpia capacita 640 servidores municipais em primeira edição de workshop anual"
+      },
+      {
+        "tag": "h3",
+        "texto": "Nova Central da Polícia Civil de Barretos tem projeto discutido com Secretaria de Segurança de SP"
+      },
+      {
+        "tag": "h3",
+        "texto": "Câmara de Barretos encaminha ao Estado pedido de reforço de investigadores na Delegacia da Mulher"
+      },
+      {
+        "tag": "h3",
+        "texto": "Câmara de Barretos aprova pedido de cobertura e bancos em ponto de ônibus na Avenida João Baroni"
+      },
+      {
+        "tag": "h3",
+        "texto": "Câmara de Barretos cobra prazo para conclusão das obras na Rua 22 antes das festas de fim de ano"
+      },
+      {
+        "tag": "h2",
+        "texto": "Seu dia em Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Encontre o que você precisa"
+      },
+      {
+        "tag": "h2",
+        "texto": "Barretos e região"
+      },
+      {
+        "tag": "h3",
+        "texto": "Olímpia capacita 640 servidores municipais em primeira edição de workshop anual"
+      },
+      {
+        "tag": "h3",
+        "texto": "Nova Central da Polícia Civil de Barretos tem projeto discutido com Secretaria de Segurança de SP"
+      },
+      {
+        "tag": "h3",
+        "texto": "Câmara de Barretos encaminha ao Estado pedido de reforço de investigadores na Delegacia da Mulher"
+      },
+      {
+        "tag": "h3",
+        "texto": "Câmara de Barretos aprova pedido de cobertura e bancos em ponto de ônibus na Avenida João Baroni"
+      },
+      {
+        "tag": "h3",
+        "texto": "Câmara de Barretos cobra prazo para conclusão das obras na Rua 22 antes das festas de fim de ano"
+      },
+      {
+        "tag": "h3",
+        "texto": "Barretos pode ficar sem complemento VAAR do Fundeb em 2027; Prefeitura explica situação"
+      },
+      {
+        "tag": "h2",
+        "texto": "Brasil e Mundo"
+      },
+      {
+        "tag": "h3",
+        "texto": "Nova lei proíbe venda de mamadeiras, bicos e chupetas com bisfenol-A a partir de 2027"
+      },
+      {
+        "tag": "h3",
+        "texto": "Lei antecipa R$ 6,49 bilhões em crédito para exportadores afetados por tarifas dos EUA"
+      },
+      {
+        "tag": "h3",
+        "texto": "Governo acelera compras para estoques públicos de milho e arroz diante do El Niño"
+      },
+      {
+        "tag": "h3",
+        "texto": "Semana começa com expectativa pelas decisões de juros e inflação no Brasil"
+      },
+      {
+        "tag": "h3",
+        "texto": "Balança comercial brasileira encerra novembro com superávit de US$ 7,66 bilhões"
+      },
+      {
+        "tag": "h3",
+        "texto": "Senado debate atendimento a pessoas com doenças raras nesta segunda-feira"
+      },
+      {
+        "tag": "h2",
+        "texto": "Esportes"
+      },
+      {
+        "tag": "h3",
+        "texto": "APAB Barretos disputa última rodada do Paulista Sub-14 em Tupã neste domingo"
+      },
+      {
+        "tag": "h3",
+        "texto": "Chuva adia semifinais do futebol amador de Barretos para o próximo domingo"
+      },
+      {
+        "tag": "h3",
+        "texto": "Palmeiras vence Estudiantes por 1 a 0 e conquista tetracampeonato da Libertadores"
+      },
+      {
+        "tag": "h3",
+        "texto": "Bebedouro decide final da Liga Paulista Sub-21 nesta quinta-feira"
+      },
+      {
+        "tag": "h3",
+        "texto": "Barretos terá final da Copa São Paulo de Ciclismo no Parque dos Lagos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Olímpia será sede da Copinha 2027 e recebe Goiás e Bragantino"
+      },
+      {
+        "tag": "h2",
+        "texto": "Mais notícias"
+      },
+      {
+        "tag": "h3",
+        "texto": "Barretos pode ficar sem complemento VAAR do Fundeb em 2027; Prefeitura explica situação"
+      },
+      {
+        "tag": "h3",
+        "texto": "Bootcamp HealthTech reúne 19 startups em Barretos e tem programação até quarta-feira"
+      },
+      {
+        "tag": "h3",
+        "texto": "Nova lei proíbe venda de mamadeiras, bicos e chupetas com bisfenol-A a partir de 2027"
+      },
+      {
+        "tag": "h3",
+        "texto": "Lei antecipa R$ 6,49 bilhões em crédito para exportadores afetados por tarifas dos EUA"
+      },
+      {
+        "tag": "h3",
+        "texto": "Olímpia registra 126,6 mm de chuva em três dias e Prefeitura relata ausência de alagamentos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Olímpia prepara nova etapa do atendimento da Saúde pelo WhatsApp"
+      },
+      {
+        "tag": "h3",
+        "texto": "Governo acelera compras para estoques públicos de milho e arroz diante do El Niño"
+      },
+      {
+        "tag": "h3",
+        "texto": "Bebedouro define pontos facultativos nas vésperas de Natal e Ano Novo"
+      },
+      {
+        "tag": "h3",
+        "texto": "Semana começa com expectativa pelas decisões de juros e inflação no Brasil"
+      },
+      {
+        "tag": "h3",
+        "texto": "Balança comercial brasileira encerra novembro com superávit de US$ 7,66 bilhões"
+      },
+      {
+        "tag": "h3",
+        "texto": "Severínia mantém censo previdenciário obrigatório aberto até 15 de dezembro"
+      },
+      {
+        "tag": "h3",
+        "texto": "Senado debate atendimento a pessoas com doenças raras nesta segunda-feira"
+      },
+      {
+        "tag": "h2",
+        "texto": "Notícias e editorias"
+      },
+      {
+        "tag": "h2",
+        "texto": "Saúde e comunidade"
+      },
+      {
+        "tag": "h2",
+        "texto": "Turismo e lazer"
+      },
+      {
+        "tag": "h2",
+        "texto": "Portal e utilidades"
+      }
+    ],
+    "links": [
+      {
+        "texto": "Gerenciar opções",
+        "href": "https://barretos.net/politica-de-cookies-br/#cmplz-manage-consent-container",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Gerenciar serviços",
+        "href": "https://barretos.net/politica-de-cookies-br/#cmplz-cookies-overview",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Gerenciar {vendor_count} fornecedores",
+        "href": "https://barretos.net/politica-de-cookies-br/#cmplz-tcf-wrapper",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Leia mais sobre esses objetivos",
+        "href": "https://cookiedatabase.org/tcf/purposes/",
+        "target": "_blank",
+        "rel": "noopener noreferrer nofollow"
+      },
+      {
+        "texto": "Ver preferências",
+        "href": "https://barretos.net/politica-de-cookies-br/#cmplz-manage-consent-container",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Política de cookies",
+        "href": "https://barretos.net/politica-de-cookies-br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Política de Privacidade",
+        "href": "https://barretos.net/politica-de-privacidade/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "{title}",
+        "href": "https://barretos.net/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pular para o conteúdo",
+        "href": "https://barretos.net/#wp--skip-link--target",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos.net",
+        "href": "https://barretos.net/",
+        "target": "_self",
+        "rel": "home"
+      },
+      {
+        "texto": "Notícias",
+        "href": "https://barretos.net/noticias/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Serviços",
+        "href": "https://barretos.net/servicos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Esportes",
+        "href": "https://barretos.net/category/esportes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Internet e TV",
+        "href": "https://barretos.net/category/internet-tv-em-barretos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rádio",
+        "href": "https://barretos.net/radios-ao-vivo-barretos-regiao-e-brasil/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "TV ao vivo",
+        "href": "https://barretos.net/tv-ao-vivo-gratis-canais-publicos-e-gratuitos-do-brasil/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sobre",
+        "href": "https://barretos.net/sobre/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Mapa do portal",
+        "href": "https://barretos.net/mapa-do-site/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "FAQ",
+        "href": "https://barretos.net/faq/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://barretos.net/contato/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Região",
+        "href": "https://barretos.net/category/noticias-da-regiao-de-barretos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/olimpia-workshop-servidor-640-profissionais-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "REGIÃO",
+        "href": "https://barretos.net/category/noticias-da-regiao-de-barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SERVIÇOS",
+        "href": "https://barretos.net/category/servicos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Olímpia capacita 640 servidores municipais em primeira edição de workshop anual",
+        "href": "https://barretos.net/olimpia-workshop-servidor-640-profissionais-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-nova-central-policia-civil-projeto-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍCIA",
+        "href": "https://barretos.net/category/policia/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Nova Central da Polícia Civil de Barretos tem projeto discutido com Secretaria de Segurança de SP",
+        "href": "https://barretos.net/barretos-nova-central-policia-civil-projeto-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-ddm-pedido-reforco-investigadores-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍCIA",
+        "href": "https://barretos.net/category/policia/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Câmara de Barretos encaminha ao Estado pedido de reforço de investigadores na Delegacia da Mulher",
+        "href": "https://barretos.net/barretos-ddm-pedido-reforco-investigadores-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-ponto-onibus-avenida-joao-baroni-cobertura-bancos-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SERVIÇOS",
+        "href": "https://barretos.net/category/servicos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Câmara de Barretos aprova pedido de cobertura e bancos em ponto de ônibus na Avenida João Baroni",
+        "href": "https://barretos.net/barretos-ponto-onibus-avenida-joao-baroni-cobertura-bancos-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-camara-cobra-prazo-obras-rua-22-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SERVIÇOS",
+        "href": "https://barretos.net/category/servicos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Câmara de Barretos cobra prazo para conclusão das obras na Rua 22 antes das festas de fim de ano",
+        "href": "https://barretos.net/barretos-camara-cobra-prazo-obras-rua-22-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "Futebol e classificação",
+        "href": "https://barretos.net/futebol/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Dólar e agronegócio",
+        "href": "https://barretos.net/cotacoes/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guia de serviços",
+        "href": "https://barretos.net/servicos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Hospitais e saúde",
+        "href": "https://barretos.net/hospitais-de-barretos-e-regiao-contatos-mapas/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fale com o portal",
+        "href": "https://barretos.net/contato/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Mapa completo do Barretos.net",
+        "href": "https://barretos.net/mapa-do-site/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empregos em Barretos e região",
+        "href": "https://barretos.net/category/empregos-em-barretos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Festa do Peão",
+        "href": "https://barretos.net/category/festa-do-peao/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guia de Barretos SP",
+        "href": "https://barretos.net/barretos-sp/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notícias locais",
+        "href": "https://barretos.net/noticias-de-barretos/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/olimpia-workshop-servidor-640-profissionais-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "REGIÃO",
+        "href": "https://barretos.net/category/noticias-da-regiao-de-barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SERVIÇOS",
+        "href": "https://barretos.net/category/servicos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Olímpia capacita 640 servidores municipais em primeira edição de workshop anual",
+        "href": "https://barretos.net/olimpia-workshop-servidor-640-profissionais-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-nova-central-policia-civil-projeto-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍCIA",
+        "href": "https://barretos.net/category/policia/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Nova Central da Polícia Civil de Barretos tem projeto discutido com Secretaria de Segurança de SP",
+        "href": "https://barretos.net/barretos-nova-central-policia-civil-projeto-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-ddm-pedido-reforco-investigadores-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍCIA",
+        "href": "https://barretos.net/category/policia/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Câmara de Barretos encaminha ao Estado pedido de reforço de investigadores na Delegacia da Mulher",
+        "href": "https://barretos.net/barretos-ddm-pedido-reforco-investigadores-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-ponto-onibus-avenida-joao-baroni-cobertura-bancos-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SERVIÇOS",
+        "href": "https://barretos.net/category/servicos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Câmara de Barretos aprova pedido de cobertura e bancos em ponto de ônibus na Avenida João Baroni",
+        "href": "https://barretos.net/barretos-ponto-onibus-avenida-joao-baroni-cobertura-bancos-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-camara-cobra-prazo-obras-rua-22-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SERVIÇOS",
+        "href": "https://barretos.net/category/servicos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Câmara de Barretos cobra prazo para conclusão das obras na Rua 22 antes das festas de fim de ano",
+        "href": "https://barretos.net/barretos-camara-cobra-prazo-obras-rua-22-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-fundeb-vaar-2027-risco-repasse-educacao/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "EDUCAÇÃO",
+        "href": "https://barretos.net/category/educacao/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Barretos pode ficar sem complemento VAAR do Fundeb em 2027; Prefeitura explica situação",
+        "href": "https://barretos.net/barretos-fundeb-vaar-2027-risco-repasse-educacao/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/lei-15566-bisfenol-a-mamadeiras-chupetas-junho-2027/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SAÚDE",
+        "href": "https://barretos.net/category/saude/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Nova lei proíbe venda de mamadeiras, bicos e chupetas com bisfenol-A a partir de 2027",
+        "href": "https://barretos.net/lei-15566-bisfenol-a-mamadeiras-chupetas-junho-2027/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/lei-15569-credito-exportadores-tarifas-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Lei antecipa R$ 6,49 bilhões em crédito para exportadores afetados por tarifas dos EUA",
+        "href": "https://barretos.net/lei-15569-credito-exportadores-tarifas-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/estoques-publicos-milho-arroz-el-nino-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "AGROINDÚSTRIA E FRIGORÍFICOS",
+        "href": "https://barretos.net/category/agroindustria-frigorificos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Governo acelera compras para estoques públicos de milho e arroz diante do El Niño",
+        "href": "https://barretos.net/estoques-publicos-milho-arroz-el-nino-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/agenda-copom-inflacao-semana-7-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Semana começa com expectativa pelas decisões de juros e inflação no Brasil",
+        "href": "https://barretos.net/agenda-copom-inflacao-semana-7-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/balanca-comercial-brasil-novembro-2026-superavit-766-bilhoes/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Balança comercial brasileira encerra novembro com superávit de US$ 7,66 bilhões",
+        "href": "https://barretos.net/balanca-comercial-brasil-novembro-2026-superavit-766-bilhoes/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/senado-audiencia-doencas-raras-sus-7-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SAÚDE",
+        "href": "https://barretos.net/category/saude/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Senado debate atendimento a pessoas com doenças raras nesta segunda-feira",
+        "href": "https://barretos.net/senado-audiencia-doencas-raras-sus-7-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/apab-barretos-final-four-sub14-tupa-6-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "ESPORTES",
+        "href": "https://barretos.net/category/esportes/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "APAB Barretos disputa última rodada do Paulista Sub-14 em Tupã neste domingo",
+        "href": "https://barretos.net/apab-barretos-final-four-sub14-tupa-6-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-varzeano-semifinais-adiadas-chuva-6-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "ESPORTES",
+        "href": "https://barretos.net/category/esportes/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Chuva adia semifinais do futebol amador de Barretos para o próximo domingo",
+        "href": "https://barretos.net/barretos-varzeano-semifinais-adiadas-chuva-6-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/palmeiras-tetracampeao-libertadores-2026-estudiantes/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "ESPORTES",
+        "href": "https://barretos.net/category/esportes/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Palmeiras vence Estudiantes por 1 a 0 e conquista tetracampeonato da Libertadores",
+        "href": "https://barretos.net/palmeiras-tetracampeao-libertadores-2026-estudiantes/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/bebedouro-futsal-sub21-final-liga-paulista-taboao-f9-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "ESPORTES",
+        "href": "https://barretos.net/category/esportes/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "REGIÃO",
+        "href": "https://barretos.net/category/noticias-da-regiao-de-barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Bebedouro decide final da Liga Paulista Sub-21 nesta quinta-feira",
+        "href": "https://barretos.net/bebedouro-futsal-sub21-final-liga-paulista-taboao-f9-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/copa-sao-paulo-ciclismo-barretos-parque-lagos-6-dezembro/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "ESPORTES",
+        "href": "https://barretos.net/category/esportes/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "EVENTOS",
+        "href": "https://barretos.net/category/eventos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Barretos terá final da Copa São Paulo de Ciclismo no Parque dos Lagos",
+        "href": "https://barretos.net/copa-sao-paulo-ciclismo-barretos-parque-lagos-6-dezembro/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/copinha-2027-olimpia-grupo-4-adversarios/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "ESPORTES",
+        "href": "https://barretos.net/category/esportes/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "REGIÃO",
+        "href": "https://barretos.net/category/noticias-da-regiao-de-barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Olímpia será sede da Copinha 2027 e recebe Goiás e Bragantino",
+        "href": "https://barretos.net/copinha-2027-olimpia-grupo-4-adversarios/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/barretos-fundeb-vaar-2027-risco-repasse-educacao/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "EDUCAÇÃO",
+        "href": "https://barretos.net/category/educacao/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "POLÍTICA",
+        "href": "https://barretos.net/category/politica/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Barretos pode ficar sem complemento VAAR do Fundeb em 2027; Prefeitura explica situação",
+        "href": "https://barretos.net/barretos-fundeb-vaar-2027-risco-repasse-educacao/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/bootcamp-healthtech-barretos-19-startups-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BARRETOS",
+        "href": "https://barretos.net/category/barretos/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "HOSPITAL DE AMOR",
+        "href": "https://barretos.net/category/hospital-de-amor/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SAÚDE",
+        "href": "https://barretos.net/category/saude/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Bootcamp HealthTech reúne 19 startups em Barretos e tem programação até quarta-feira",
+        "href": "https://barretos.net/bootcamp-healthtech-barretos-19-startups-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/lei-15566-bisfenol-a-mamadeiras-chupetas-junho-2027/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "SAÚDE",
+        "href": "https://barretos.net/category/saude/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Nova lei proíbe venda de mamadeiras, bicos e chupetas com bisfenol-A a partir de 2027",
+        "href": "https://barretos.net/lei-15566-bisfenol-a-mamadeiras-chupetas-junho-2027/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/lei-15569-credito-exportadores-tarifas-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "BRASIL E MUNDO",
+        "href": "https://barretos.net/category/noticias-do-brasil-e-do-mundo/",
+        "target": null,
+        "rel": "tag"
+      },
+      {
+        "texto": "Lei antecipa R$ 6,49 bilhões em crédito para exportadores afetados por tarifas dos EUA",
+        "href": "https://barretos.net/lei-15569-credito-exportadores-tarifas-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.net/olimpia-balanco-chuvas-126-mm-drenagem-dezembro-2026/",
+        "target": "_self",
+        "rel": null
+      },
+      {
+        "texto": "PREFEITURA",
+        "href": "https://barretos.net/category/prefeitura/",
+        "target": null,
+        "rel": "tag"
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://barretos.net/",
+        "method": "get",
+        "role": "search",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "s",
+            "placeholder": "Pesquisar assunto…",
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 32,
+        "amostra": [
+          {
+            "tag": "nav",
+            "classes": "has-text-color has-background-color is-responsive items-justified-right wp-block-navigation is-content-justification-right is-layout-flex wp-container-core-navigation-is-layout-35b94602 wp-block-navigation-is-layout-flex",
+            "texto": "Notícias Serviços Esportes Internet e TV Rádio TV ao vivo Sobre Mapa do portal FAQ Contato",
+            "imagens": 1,
+            "links": 10,
+            "botoes": 2
+          },
+          {
+            "tag": "ul",
+            "classes": "wp-block-navigation__container has-text-color has-background-color is-responsive items-justified-right wp-block-navigation",
+            "texto": "Notícias Serviços Esportes Internet e TV Rádio TV ao vivo Sobre Mapa do portal FAQ Contato",
+            "imagens": 0,
+            "links": 10,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-navigation-item wp-block-navigation-link",
+            "texto": "Notícias",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "wp-block-navigation-item__content",
+            "texto": "Notícias",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "wp-block-navigation-item__label",
+            "texto": "Notícias",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-navigation-item wp-block-navigation-link",
+            "texto": "Serviços",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "wp-block-navigation-item__content",
+            "texto": "Serviços",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "wp-block-navigation-item__label",
+            "texto": "Serviços",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-navigation-item wp-block-navigation-link",
+            "texto": "Esportes",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "wp-block-navigation-item__content",
+            "texto": "Esportes",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='grid'] > *",
+        "quantidadeDetectada": 40,
+        "amostra": [
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984710 post type-post status-publish format-standard has-post-thumbnail hentry category-noticias-da-regiao-de-barretos category-servicos",
+            "texto": "REGIÃO, SERVIÇOS Olímpia capacita 640 servidores municipais em primeira edição de workshop anual Primeiro ciclo de encontros ocorreu na Casa da Cultura em 24 de novembro e 2 de dezembro, com… 08/12/2026",
+            "imagens": 1,
+            "links": 4,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984709 post type-post status-publish format-standard has-post-thumbnail hentry category-barretos category-policia category-politica",
+            "texto": "BARRETOS, POLÍCIA, POLÍTICA Nova Central da Polícia Civil de Barretos tem projeto discutido com Secretaria de Segurança de SP 08/12/2026",
+            "imagens": 1,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984708 post type-post status-publish format-standard has-post-thumbnail hentry category-barretos category-policia category-politica",
+            "texto": "BARRETOS, POLÍCIA, POLÍTICA Câmara de Barretos encaminha ao Estado pedido de reforço de investigadores na Delegacia da Mulher 08/12/2026",
+            "imagens": 1,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984707 post type-post status-publish format-standard has-post-thumbnail hentry category-barretos category-politica category-servicos",
+            "texto": "BARRETOS, POLÍTICA, SERVIÇOS Câmara de Barretos aprova pedido de cobertura e bancos em ponto de ônibus na Avenida João Baroni 08/12/2026",
+            "imagens": 1,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984706 post type-post status-publish format-standard has-post-thumbnail hentry category-barretos category-politica category-servicos",
+            "texto": "BARRETOS, POLÍTICA, SERVIÇOS Câmara de Barretos cobra prazo para conclusão das obras na Rua 22 antes das festas de fim de ano 08/12/2026",
+            "imagens": 1,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984710 post type-post status-publish format-standard has-post-thumbnail hentry category-noticias-da-regiao-de-barretos category-servicos",
+            "texto": "REGIÃO, SERVIÇOS Olímpia capacita 640 servidores municipais em primeira edição de workshop anual Primeiro ciclo de encontros ocorreu na Casa da Cultura em 24 de novembro e 2 de dezembro, com… 08/12/2026",
+            "imagens": 1,
+            "links": 4,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984709 post type-post status-publish format-standard has-post-thumbnail hentry category-barretos category-policia category-politica",
+            "texto": "BARRETOS, POLÍCIA, POLÍTICA Nova Central da Polícia Civil de Barretos tem projeto discutido com Secretaria de Segurança de SP Prefeitura informou reunião para discutir ajustes no projeto executivo da futura unidade; cron",
+            "imagens": 1,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984708 post type-post status-publish format-standard has-post-thumbnail hentry category-barretos category-policia category-politica",
+            "texto": "BARRETOS, POLÍCIA, POLÍTICA Câmara de Barretos encaminha ao Estado pedido de reforço de investigadores na Delegacia da Mulher Moção aprovada em 7 de dezembro foi encaminhada ao governador e à Secretaria de Segurança Públ",
+            "imagens": 1,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984707 post type-post status-publish format-standard has-post-thumbnail hentry category-barretos category-politica category-servicos",
+            "texto": "BARRETOS, POLÍTICA, SERVIÇOS Câmara de Barretos aprova pedido de cobertura e bancos em ponto de ônibus na Avenida João Baroni Vereadores aprovaram solicitação para verificar a viabilidade da instalação de abrigo e assent",
+            "imagens": 1,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "wp-block-post post-984706 post type-post status-publish format-standard has-post-thumbnail hentry category-barretos category-politica category-servicos",
+            "texto": "BARRETOS, POLÍTICA, SERVIÇOS Câmara de Barretos cobra prazo para conclusão das obras na Rua 22 antes das festas de fim de ano Requerimento aprovado em 7 de dezembro pede esclarecimentos sobre o andamento das intervenções",
+            "imagens": 1,
+            "links": 5,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

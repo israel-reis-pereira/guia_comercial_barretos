@@ -1,0 +1,1463 @@
+{
+  "url": "https://www.encontrasp.com.br/cidade/barretos",
+  "titulo": "Barretos São Paulo - SP | Guia de bairros e cidades - Guia São Paulo",
+  "capturadoEm": "2026-12-08T22:23:12.440572+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "17.1429px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 8365
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(255, 153, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "2px",
+      "margin": "20px 0px 10px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1140,
+      "height": 30
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(113, 119, 124)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "lineHeight": "19.8px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "2px",
+      "margin": "10px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 237,
+      "height": 24
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(255, 153, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "lineHeight": "19.8px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "5px",
+      "margin": "20px 0px 10px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1140,
+      "height": 30
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.8571px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 10px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1140,
+      "height": 46
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "34.2857px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "inline",
+      "maxWidth": "none",
+      "width": 35,
+      "height": 23
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(246, 153, 13)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "lineHeight": "25.7143px",
+      "letterSpacing": "normal",
+      "borderRadius": "5px",
+      "boxShadow": "none",
+      "padding": "1px 6px",
+      "margin": "0px",
+      "display": "inline-block",
+      "maxWidth": "none",
+      "width": 165,
+      "height": 40
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "17.1429px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "20px 10px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1120,
+      "height": 82
+    },
+    "main": {
+      "encontrado": false
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "17.1429px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 239
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(51, 51, 51)",
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)",
+      "rgb(43, 41, 106)",
+      "rgb(255, 153, 0)",
+      "rgb(113, 119, 124)",
+      "rgb(113, 113, 113)",
+      "rgb(102, 102, 102)",
+      "rgb(146, 158, 160)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(43, 41, 106)",
+      "rgb(246, 153, 13)",
+      "rgb(254, 154, 0)",
+      "rgb(246, 249, 250)",
+      "rgb(255, 187, 0)"
+    ],
+    "fontes": [
+      "Arial, Helvetica, sans-serif",
+      "Arial, sans-serif",
+      "Impact, fonteencontra, Arial, sans-serif",
+      "\"Varela Round\", sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "menu-box-home",
+        "ariaLabel": null,
+        "texto": "Conheça Atraçoes O que Fazer Quando ir? Onde Ficar Onde Comer Passeio Agenda Dicas"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": "idfooter",
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "ENCONTRASP.COM.BR O encontrasp.com.br é o guia mais completo de comércios, serviços e empresas de São Paulo, reunindo informações, contatos e localização dos estabelecimentos da re"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "BARRETOS EXPLORE SUA REGIÃO"
+      },
+      {
+        "tag": "h3",
+        "texto": "Veja tudo sobre São Paulo"
+      },
+      {
+        "tag": "h2",
+        "texto": "Categorias no GUIA Barretos"
+      }
+    ],
+    "links": [
+      {
+        "texto": "Abrir menu",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "ENCONTRASP",
+        "href": "https://www.encontrasp.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Entrar",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "com destaque",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "grátis",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Conheça",
+        "href": "https://visite.encontrasp.com.br/categoria/conheca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Atraçoes",
+        "href": "https://visite.encontrasp.com.br/categoria/atracoes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "O que Fazer",
+        "href": "https://visite.encontrasp.com.br/categoria/o-que-fazer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Quando ir?",
+        "href": "https://visite.encontrasp.com.br/categoria/quando-ir",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Ficar",
+        "href": "https://visite.encontrasp.com.br/categoria/onde-ficar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Comer",
+        "href": "https://visite.encontrasp.com.br/categoria/onde-comer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Passeio",
+        "href": "https://visite.encontrasp.com.br/categoria/passeio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Agenda",
+        "href": "https://visite.encontrasp.com.br/categoria/agenda-de-sao-paulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Dicas",
+        "href": "https://visite.encontrasp.com.br/categoria/dicas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Academias",
+        "href": "https://www.encontrasp.com.br/academias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Alimentação",
+        "href": "https://www.encontrasp.com.br/restaurantes-alimentacao-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Beleza e Estética",
+        "href": "https://www.encontrasp.com.br/estetica-beleza-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bares",
+        "href": "https://www.encontrasp.com.br/bares-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Hotéis",
+        "href": "https://www.encontrasp.com.br/hoteis-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Imobiliárias",
+        "href": "https://www.encontrasp.com.br/imobiliarias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Prefeituras",
+        "href": "https://www.encontrasp.com.br/prefeituras-municipais-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Restaurantes",
+        "href": "https://www.encontrasp.com.br/restaurantes-alimentacao-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Mais Categorias",
+        "href": "https://www.encontrasp.com.br/#listaascategorias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guia Barretos",
+        "href": "https://www.encontrasp.com.br/cidade/barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "» Clique aqui para ver outros guias de São Paulo",
+        "href": "https://www.encontrasp.com.br/cidades-de-sao-paulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Concerto de Aquecedores",
+        "href": "https://www.encontrasp.com.br/sobre/concerto-de-aquecedores",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Restaurante e Conveniência Capelinha",
+        "href": "https://www.encontrasp.com.br/sobre/restaurante-e-conveniencia-capelinha",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Piska Auto Center",
+        "href": "https://www.encontrasp.com.br/sobre/piska-auto-center",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sonhar Com Cobra",
+        "href": "https://www.encontrasp.com.br/sobre/sonhar-com-cobra",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Skema Forros - Barretos",
+        "href": "https://www.encontrasp.com.br/sobre/skema-forros-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "JVV Personalizados",
+        "href": "https://www.encontrasp.com.br/sobre/jvv-personalizados",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Forro Barretos",
+        "href": "https://www.encontrasp.com.br/sobre/forro-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pereiras",
+        "href": "https://www.encontrasp.com.br/sobre/pereiras",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Serralheria Metalzaque",
+        "href": "https://www.encontrasp.com.br/sobre/serralheria-metalzaque",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Paulo Cesar Peixoto",
+        "href": "https://www.encontrasp.com.br/sobre/paulo-cesar-peixoto",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Toque de Deus",
+        "href": "https://www.encontrasp.com.br/sobre/toque-de-deus",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Loja Evangélica Toque de Deus",
+        "href": "https://www.encontrasp.com.br/sobre/loja-evangelica-toque-de-deus",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Hydrus Irrigação",
+        "href": "https://www.encontrasp.com.br/sobre/hydrus-irrigacao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Concerto de Aquecedores",
+        "href": "https://www.encontrasp.com.br/sobre/concerto-de-aquecedores",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estivanelli",
+        "href": "https://www.encontrasp.com.br/sobre/estivanelli",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Toque de Deus",
+        "href": "https://www.encontrasp.com.br/sobre/toque-de-deus",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Esfiha e Cia Barretos",
+        "href": "https://www.encontrasp.com.br/sobre/esfiha-e-cia-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos Country Hotel e Acquapark",
+        "href": "https://www.encontrasp.com.br/sobre/barretos-country-hotel-e-acquapark",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Banco Bradesco Barretos",
+        "href": "https://www.encontrasp.com.br/sobre/banco-bradesco-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Eco Comunicação Visual",
+        "href": "https://www.encontrasp.com.br/sobre/eco-comunicacao-visual",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Maison Marie",
+        "href": "https://www.encontrasp.com.br/sobre/maison-marie",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Farmacia Sao Francisco",
+        "href": "https://www.encontrasp.com.br/sobre/farmacia-sao-francisco",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rogerio Prado Pereira",
+        "href": "https://www.encontrasp.com.br/sobre/rogerio-prado-pereira",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Piska Auto Center",
+        "href": "https://www.encontrasp.com.br/sobre/piska-auto-center",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sanitas Integratis Humanus",
+        "href": "https://www.encontrasp.com.br/sobre/sanitas-integratis-humanus",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Giom Clínica Médica",
+        "href": "https://www.encontrasp.com.br/sobre/giom-clinica-medica",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Center Chaves",
+        "href": "https://www.encontrasp.com.br/sobre/center-chaves",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Banco Bradesco Barretos",
+        "href": "https://www.encontrasp.com.br/sobre/banco-bradesco-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "J Gesso Barretos",
+        "href": "https://www.encontrasp.com.br/sobre/j-gesso-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bl Transportes",
+        "href": "https://www.encontrasp.com.br/sobre/bl-transportes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Esfiha e Cia Barretos",
+        "href": "https://www.encontrasp.com.br/sobre/esfiha-e-cia-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Prefeitura de Barretos",
+        "href": "https://www.encontrasp.com.br/sobre/prefeitura-de-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rq Tecnologia",
+        "href": "https://www.encontrasp.com.br/sobre/rq-tecnologia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pneu Center",
+        "href": "https://www.encontrasp.com.br/sobre/pneu-center",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Academia do Torão",
+        "href": "https://www.encontrasp.com.br/sobre/academia-do-torao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Corpus Fit Academia",
+        "href": "https://www.encontrasp.com.br/sobre/corpus-fit-academia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Alimentação",
+        "href": "https://www.encontrasp.com.br/categoria/alimentacao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Alimentação",
+        "href": "https://www.encontrasp.com.br/alimentacao-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pizzarias",
+        "href": "https://www.encontrasp.com.br/pizzarias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Produtos Naturais",
+        "href": "https://www.encontrasp.com.br/produtos-naturais-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Animais",
+        "href": "https://www.encontrasp.com.br/categoria/animais",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Adestramento",
+        "href": "https://www.encontrasp.com.br/adestramento-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa e Construção",
+        "href": "https://www.encontrasp.com.br/categoria/casa-e-construcao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Forros e Divisórias",
+        "href": "https://www.encontrasp.com.br/forros-e-divisorias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Serralherias",
+        "href": "https://www.encontrasp.com.br/serralherias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa e Decoração",
+        "href": "https://www.encontrasp.com.br/categoria/casa-e-decoracao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Decoração",
+        "href": "https://www.encontrasp.com.br/decoracao-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Gesso",
+        "href": "https://www.encontrasp.com.br/gesso-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tecidos",
+        "href": "https://www.encontrasp.com.br/tecidos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Consultoria",
+        "href": "https://www.encontrasp.com.br/categoria/consultoria",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Consultoria Empresarial",
+        "href": "https://www.encontrasp.com.br/consultoria-empresarial-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cultura e Lazer",
+        "href": "https://www.encontrasp.com.br/categoria/cultura-e-lazer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barzinhos",
+        "href": "https://www.encontrasp.com.br/barzinhos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Centros Culturais",
+        "href": "https://www.encontrasp.com.br/centros-culturais-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cursos",
+        "href": "https://www.encontrasp.com.br/categoria/cursos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cursos Profissionalizantes",
+        "href": "https://www.encontrasp.com.br/cursos-profissionalizantes-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Educação",
+        "href": "https://www.encontrasp.com.br/categoria/educacao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Escolas Infantis",
+        "href": "https://www.encontrasp.com.br/escolas-infantis-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Escolas Municipais e Estaduais",
+        "href": "https://www.encontrasp.com.br/escolas-municipais-e-estaduais-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Escolas Particulares",
+        "href": "https://www.encontrasp.com.br/escolas-particulares-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Espiritualidade",
+        "href": "https://www.encontrasp.com.br/categoria/espiritualidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Artigos Religiosos",
+        "href": "https://www.encontrasp.com.br/artigos-religiosos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Igrejas e Templos",
+        "href": "https://www.encontrasp.com.br/igrejas-e-templos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Esporte e Dança",
+        "href": "https://www.encontrasp.com.br/categoria/esporte-e-danca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Academias",
+        "href": "https://www.encontrasp.com.br/academias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estética e Beleza",
+        "href": "https://www.encontrasp.com.br/categoria/estetica-e-beleza",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cabeleireiros",
+        "href": "https://www.encontrasp.com.br/cabeleireiros-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Salão de Beleza",
+        "href": "https://www.encontrasp.com.br/salao-de-beleza-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Imóveis",
+        "href": "https://www.encontrasp.com.br/categoria/imoveis",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Imobiliárias",
+        "href": "https://www.encontrasp.com.br/imobiliarias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Informática",
+        "href": "https://www.encontrasp.com.br/categoria/informatica",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Criação de Sites",
+        "href": "https://www.encontrasp.com.br/criacao-de-sites-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Informática",
+        "href": "https://www.encontrasp.com.br/informatica-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Máquinas e Equipamentos",
+        "href": "https://www.encontrasp.com.br/categoria/maquinas-e-equipamentos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Irrigação",
+        "href": "https://www.encontrasp.com.br/irrigacao-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Profissionais Liberais",
+        "href": "https://www.encontrasp.com.br/categoria/profissionais-liberais",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Advogados e Escritórios de Advocacia",
+        "href": "https://www.encontrasp.com.br/advogados-e-escritorios-de-advocacia-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Restaurantes",
+        "href": "https://www.encontrasp.com.br/categoria/restaurantes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Restaurantes",
+        "href": "https://www.encontrasp.com.br/restaurantes-alimentacao-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Saúde",
+        "href": "https://www.encontrasp.com.br/categoria/saude",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Acupuntura",
+        "href": "https://www.encontrasp.com.br/acupuntura-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Drogarias e Farmácias",
+        "href": "https://www.encontrasp.com.br/drogarias-e-farmacias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ginecologistas",
+        "href": "https://www.encontrasp.com.br/ginecologistas-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Medicina e Segurança do Trabalho",
+        "href": "https://www.encontrasp.com.br/medicina-e-seguranca-do-trabalho-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Serviços",
+        "href": "https://www.encontrasp.com.br/categoria/servicos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Afiação de Facas e Tesouras",
+        "href": "https://www.encontrasp.com.br/afiacao-de-facas-e-tesouras-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bancos",
+        "href": "https://www.encontrasp.com.br/bancos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Chaveiros",
+        "href": "https://www.encontrasp.com.br/chaveiros-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Convites",
+        "href": "https://www.encontrasp.com.br/convites-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Transportes",
+        "href": "https://www.encontrasp.com.br/categoria/transportes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Transportes",
+        "href": "https://www.encontrasp.com.br/transportes-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Turismo",
+        "href": "https://www.encontrasp.com.br/categoria/turismo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Agências de Turismo",
+        "href": "https://www.encontrasp.com.br/agencias-de-turismo-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Hotéis",
+        "href": "https://www.encontrasp.com.br/hoteis-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Veículos",
+        "href": "https://www.encontrasp.com.br/categoria/veiculos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Concessionárias de Motos",
+        "href": "https://www.encontrasp.com.br/concessionarias-de-motos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pneus",
+        "href": "https://www.encontrasp.com.br/pneus-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vestuário",
+        "href": "https://www.encontrasp.com.br/categoria/vestuario",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aluguel de Roupas",
+        "href": "https://www.encontrasp.com.br/aluguel-de-roupas-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Moda Masculina",
+        "href": "https://www.encontrasp.com.br/moda-masculina-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Quero Cadastrar!",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrasp.com.br/www.facebook.com/encontrasp",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrasp.com.br/twitter.com/encontrasp",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrasp.com.br/",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Sobre encontrasp.com.br",
+        "href": "https://www.encontrasp.com.br/tudo-sobre/sobre-guia-sao-paulo",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Fale Conosco",
+        "href": "https://www.encontrasp.com.br/tudo-sobre/contato",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Anuncie",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Termos de Uso",
+        "href": "https://www.encontrasp.com.br/tudo-sobre/termos-de-uso",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Política de Privacidade",
+        "href": "https://www.encontrasp.com.br/tudo-sobre/politica-de-privacidade",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Cadastrar",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aguarde...",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Já tenho minha conta",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Entrar",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aguarde...",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ainda não tenho conta",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Esqueci minha senha",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Enviar",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "voltar",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Close",
+        "href": "javascript:void(0)",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrasp.com.br/mynewurl",
+        "target": "_blank",
+        "rel": null
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://www.encontrasp.com.br/busca.php",
+        "method": "get",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "q",
+            "placeholder": "O que procura?",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/registresegrv.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "apelido",
+            "placeholder": "Nome",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email",
+            "placeholder": "E-mail",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "password",
+            "name": "senha",
+            "placeholder": "Senha",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/autenticacao.php",
+        "method": "post",
+        "role": "presentation",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "login",
+            "placeholder": "E-mail",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "password",
+            "name": "senha",
+            "placeholder": "Senha",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/esquecisenhaenviar.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "login",
+            "placeholder": "Digite seu e-mail",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/mandacontato.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "idempresa",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "linkcompleto",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "nomedositezap",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "seu_nome",
+            "placeholder": "Digite seu nome aqui...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "seu_telefone",
+            "placeholder": "Digite seu telefone aqui...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "sua_cidade",
+            "placeholder": "Digite sua cidade aqui...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "mensagem",
+            "placeholder": "Digite sua mensagem aqui...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "button",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/cidade/barretos",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "idempresareivindi",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "idempresasuggeedit",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "button",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "button",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 21,
+        "amostra": [
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Home",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Anuncie",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Fale Conosco",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Cadastre sua Empresa",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Login",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Cadastre-se",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Conheça",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Atraçoes",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "O que Fazer",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Quando ir?",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='grid'] > *",
+        "quantidadeDetectada": 9,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Conheça",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Atraçoes",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "O que Fazer",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Quando ir?",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Onde Ficar",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Onde Comer",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Passeio",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Agenda",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "menu-item bloco",
+            "texto": "Dicas",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,840 @@
+{
+  "url": "https://www.solutudo.com.br/empregos/sp/barretos/vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+  "titulo": "Vaga de emprego para Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP em Barretos, SP | Solutudo Brasil",
+  "capturadoEm": "2026-12-09T14:04:13.094932+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(33, 37, 41)",
+      "backgroundColor": "rgb(242, 242, 242)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 2897
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(21, 21, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "30px",
+      "fontWeight": "600",
+      "lineHeight": "36px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 647,
+      "height": 108
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(21, 21, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "600",
+      "lineHeight": "21.6px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 8px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 647,
+      "height": 22
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(21, 21, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "600",
+      "lineHeight": "28.8px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(21, 21, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "18px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 473,
+      "height": 36
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(13, 110, 253)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "none",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(167, 1, 253)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "lineHeight": "21px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "800px",
+      "boxShadow": "none",
+      "padding": "7px 15px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 73,
+      "height": 35
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(33, 37, 41)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 136,
+      "height": 43
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(33, 37, 41)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "50px 0px 100px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 2184
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(33, 37, 41)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "90px 30px 160px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 645
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(33, 37, 41)",
+      "rgb(13, 110, 253)",
+      "rgb(21, 21, 21)",
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0)",
+      "rgb(168, 168, 168)",
+      "rgb(119, 119, 119)",
+      "rgb(167, 1, 253)",
+      "rgb(0, 0, 0)",
+      "rgb(105, 105, 105)",
+      "rgb(88, 88, 88)",
+      "rgb(0, 157, 141)",
+      "rgb(127, 127, 127)",
+      "rgb(79, 79, 79)",
+      "rgb(172, 172, 172)",
+      "rgb(107, 107, 107)",
+      "rgb(26, 206, 188)",
+      "rgb(64, 64, 64)",
+      "rgb(188, 188, 188)",
+      "rgb(88, 21, 28)"
+    ],
+    "coresFundo": [
+      "rgb(242, 242, 242)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)",
+      "rgb(167, 1, 253)",
+      "rgb(240, 240, 240)",
+      "rgba(255, 255, 255, 0)",
+      "rgb(65, 119, 241)",
+      "rgb(248, 235, 255)",
+      "rgb(232, 255, 253)",
+      "rgb(244, 243, 248)",
+      "rgb(243, 255, 254)",
+      "rgb(21, 21, 21)",
+      "rgb(77, 77, 77)",
+      "rgb(248, 215, 218)"
+    ],
+    "fontes": [
+      "Poppins, sans-serif",
+      "\"Material Symbols Outlined\""
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "internal bg-white",
+        "ariaLabel": null,
+        "texto": "Buscar storefront Empresas Barretos SP Acessar Área do Empresário"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "d-flex align-items-center gap-2",
+        "ariaLabel": null,
+        "texto": "storefront Empresas"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": null,
+        "classes": "jobs-details",
+        "ariaLabel": null,
+        "texto": "Barretos, SP » Vagas de emprego » Comercial e Vendas » Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP Contato do responsável: VIVARA Vendedor (A) Life By Vivar"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "crumb",
+        "ariaLabel": null,
+        "texto": "Barretos, SP » Vagas de emprego » Comercial e Vendas » Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "O maior guia de empresas do Brasil. Sobre nós Cadastre grátis Anuncie com vantagens Redes sociais Baixe grátis o App Solutudo: Institucional Fale com a Solutudo Trabalhe na Solutud"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h3",
+        "texto": "Menu"
+      },
+      {
+        "tag": "h2",
+        "texto": "Contato do responsável:"
+      },
+      {
+        "tag": "h3",
+        "texto": "VIVARA"
+      },
+      {
+        "tag": "h1",
+        "texto": "Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP em Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Detalhes da vaga"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pré-requisitos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Vagas relacionadas"
+      }
+    ],
+    "links": [
+      {
+        "texto": "",
+        "href": "https://www.solutudo.com.br/cdn-cgi/content?id=NgMClKNMuIj5Gw6bq7ZExOsBYW3BEVnNag2MMkkahN8-1796825135.548836-1.2.1.1-bBD4JEUYWWutgNbZaGClBJw8OLXZrCF5ovoIu3Bw43HVt2W_e2hgk6yvleJqTOAx",
+        "target": null,
+        "rel": "nofollow noopener"
+      },
+      {
+        "texto": "Política de Privacidade",
+        "href": "https://www.solutudo.com.br/politica-de-privacidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Solutudo reconhecida no Prêmio Reclame AQUI 2026",
+        "href": "https://www.solutudo.com.br/premio-reclame-aqui-2026",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Ir para página inicial Solutudo",
+        "href": "https://www.solutudo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "storefront Empresas",
+        "href": "https://www.solutudo.com.br/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Acessar Área do Empresário",
+        "href": "https://www.solutudo.com.br/area-do-empresario",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Esqueci minha senha",
+        "href": "https://www.solutudo.com.br/usuarios/esqueci-senha",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Crie sua conta aqui",
+        "href": "https://www.solutudo.com.br/usuarios/cadastrar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empresas",
+        "href": "https://www.solutudo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empregos",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastrar minha empresa",
+        "href": "https://www.solutudo.com.br/sp/barretos/cadastro-gratuito",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conheça a Solutudo",
+        "href": "https://www.solutudo.com.br/sobre-a-solutudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Suporte Solutudo",
+        "href": "https://wa.me/5514996340966",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Barretos, SP",
+        "href": "https://www.solutudo.com.br/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vagas de emprego",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Comercial e Vendas",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos/comercial+e+vendas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos/vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Comercial e Vendas",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos/busca?category_id=4",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Candidatar-se",
+        "href": "https://www.infojobs.com.br/vaga-de-vendedor-life-by-vivara-north-shopping-barretos-barretos-sp-em-sao-paulo__12186812.aspx?Origenvisita=917&xtor=AL-985313565&utm_source=solutudo&utm_medium=referral&utm_campaign=feed_solutudo&utm_term=organic&utm_content=full",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "WhatsApp",
+        "href": "https://wa.me/?text=https://www.solutudo.com.br/empregos/sp/barretos/vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Instagram",
+        "href": "https://www.facebook.com/sharer.php?u=https://www.solutudo.com.br/empregos/sp/barretos/vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Facebook",
+        "href": "https://www.facebook.com/sharer.php?u=https://www.solutudo.com.br/empregos/sp/barretos/vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "X / Twitter",
+        "href": "https://twitter.com/intent/tweet?url=https://www.solutudo.com.br/empregos/sp/barretos/vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "LinkedIn",
+        "href": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.solutudo.com.br/empregos/sp/barretos/vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Ver todas",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos/busca?category_id=4",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ir para página inicial Solutudo",
+        "href": "https://www.solutudo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sobre nós",
+        "href": "https://www.solutudo.com.br/sobre-a-solutudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastre grátis",
+        "href": "https://www.solutudo.com.br/sp/barretos/cadastro-gratuito?utm_source=site&utm_medium=desktop&utm_campaign=cadastro_gratuito&utm_content=footer_home_v3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Anuncie com vantagens",
+        "href": "https://www.solutudo.com.br/sp/barretos/anuncie-na-solutudo?id=2920037&idh=d17603d62a97eb77860730d02cbc6cb8&utm_source=site&utm_medium=desktop&utm_campaign=anuncie_na_solutudo&utm_content=footer_home_v3&origin_click=footer_home_v3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Instagram da Solutudo",
+        "href": "https://www.instagram.com/solutudobrasil/",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Facebook da Solutudo",
+        "href": "https://www.facebook.com/solutudobrasil",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Youtube da Solutudo",
+        "href": "https://www.youtube.com/user/solutudo",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Baixe o APP Solutudo na Google Play",
+        "href": "https://play.google.com/store/apps/details?id=br.com.solutudo.app",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Baixe o APP Solutudo na App Store",
+        "href": "https://itunes.apple.com/br/app/solutudo/id534519120?mt=8",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Fale com a Solutudo",
+        "href": "https://www.solutudo.com.br/fale-conosco",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Trabalhe na Solutudo",
+        "href": "https://www.solutudo.com.br/trabalhe-na-solutudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Termos de uso",
+        "href": "https://www.solutudo.com.br/termos-de-uso",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Política de privacidade",
+        "href": "https://www.solutudo.com.br/politica-de-privacidade",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Sobre nós",
+        "href": "https://www.solutudo.com.br/sobre-a-solutudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "A franquia",
+        "href": "https://www.solutudo.com.br/franquia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aplicativos",
+        "href": "https://www.solutudo.com.br/aplicativos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empresas e autônomos",
+        "href": "https://www.solutudo.com.br/sp/barretos/empresas/categorias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vagas de emprego",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "CEP",
+        "href": "https://www.solutudo.com.br/cep/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cidades",
+        "href": "https://www.solutudo.com.br/cidades",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastre grátis",
+        "href": "https://www.solutudo.com.br/sp/barretos/cadastro-gratuito?utm_source=site&utm_medium=desktop&utm_campaign=cadastro_gratuito&utm_content=footer_home_v3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Anuncie com vantagens",
+        "href": "https://www.solutudo.com.br/sp/barretos/anuncie-na-solutudo?id=2920037&idh=d17603d62a97eb77860730d02cbc6cb8&utm_source=site&utm_medium=desktop&utm_campaign=anuncie_na_solutudo&utm_content=footer_home_v3&origin_click=footer_home_v3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Área do Empresário",
+        "href": "https://www.solutudo.com.br/area-do-empresario",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Prêmio Reclame AQUI 2026",
+        "href": "https://www.solutudo.com.br/premio-reclame-aqui-2026",
+        "target": "_blank",
+        "rel": "noopener"
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://www.solutudo.com.br/empregos/sp/barretos/busca",
+        "method": "get",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "q",
+            "placeholder": "Busque vagas de emprego",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.solutudo.com.br/empresas/sp/barretos/busca",
+        "method": "get",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "q",
+            "placeholder": "Buscar empresas",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.solutudo.com.br/user/usr_users/login?inUrl=%2Fempregos%2Fsp%2Fbarretos%2Fvendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037&inHash=4d906472d10c4485dbaaa7a09f526d0b",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_method",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "actionAfter",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "actionAfterValue",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "UsrUser[user]",
+            "placeholder": "Email de login...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "password",
+            "name": "UsrUser[password]",
+            "placeholder": "Senha de acesso...",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.solutudo.com.br/v5/ReportError/index",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_method",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "data[id]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "data[model]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "data[description]",
+            "placeholder": "O que tem de errado aqui?",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "submit",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 2,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "main-block-card",
+            "texto": "Barretos, SP » Vagas de emprego » Comercial e Vendas » Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP Contato do responsável: VIVARA Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/S",
+            "imagens": 0,
+            "links": 11,
+            "botoes": 2
+          },
+          {
+            "tag": "div",
+            "classes": "main-card bg-white",
+            "texto": "Contato do responsável: VIVARA Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP em Barretos Comercial e Vendas Candidatar-se Compartilhar Número de vagas: 1 vaga Vaga válida até: 16.12.2026, 23:59 Loca",
+            "imagens": 0,
+            "links": 7,
+            "botoes": 1
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 29,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center gap-2",
+            "texto": "",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center justify-content-between",
+            "texto": "storefront Empresas Barretos SP Acessar Área do Empresário",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 2
+          },
+          {
+            "tag": "nav",
+            "classes": "d-flex align-items-center gap-2",
+            "texto": "storefront Empresas",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center gap-3",
+            "texto": "Barretos SP Acessar Área do Empresário",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 2
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center gap-2",
+            "texto": "Acessar Área do Empresário",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 1
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center rounded-pill",
+            "texto": "Acessar Área do Empresário",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex flex-column align-items-center",
+            "texto": "Utilizar minha localização atual",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 1
+          },
+          {
+            "tag": "div",
+            "classes": "search d-flex align-items-center",
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "get-geolocation-btn p-2 d-flex align-items-center gap-2 border-0 bg-transparent",
+            "texto": "Utilizar minha localização atual",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "container d-flex align-items-start justify-content-center",
+            "texto": "Barretos, SP » Vagas de emprego » Comercial e Vendas » Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP Contato do responsável: VIVARA Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/S",
+            "imagens": 0,
+            "links": 12,
+            "botoes": 2
+          }
+        ]
+      }
+    ]
+  }
+}

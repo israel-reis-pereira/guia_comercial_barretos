@@ -1,0 +1,14 @@
+{
+  "url": "https://www.encontrasp.com.br/sobre/piska-auto-center",
+  "titulo": "Piska Auto Center em Barretos - SP | Guia São Paulo",
+  "capturadoEm": "2026-12-08T22:23:50.224819+00:00",
+  "pasta": "referencias_ia\\www-encontrasp-com-br__sobre-piska-auto-center",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

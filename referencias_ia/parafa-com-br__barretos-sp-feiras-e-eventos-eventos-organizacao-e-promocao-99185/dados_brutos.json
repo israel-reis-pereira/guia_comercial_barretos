@@ -1,0 +1,621 @@
+{
+  "url": "https://parafa.com.br/barretos-sp/feiras-e-eventos/eventos-organizacao-e-promocao/99185/f-k-organizacao-de-eventos-e-servicos-de-decoracoes",
+  "titulo": "F K Organização de Eventos e Serviços de Decorações | Parafa",
+  "capturadoEm": "2026-12-08T22:38:46.772898+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "oklch(1 0 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 1375
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "oklch(0.99 0.005 250)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "36px",
+      "fontWeight": "800",
+      "lineHeight": "40px",
+      "letterSpacing": "-0.9px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 893,
+      "height": 40
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "lineHeight": "28px",
+      "letterSpacing": "-0.5px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 16px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 681,
+      "height": 28
+    },
+    "h3": {
+      "encontrado": false
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "oklch(0.53 0.03 258)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 681,
+      "height": 26
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 95,
+      "height": 32
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "oklch(0.99 0.005 250)",
+      "backgroundColor": "oklch(0.45 0.22 264)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "14px",
+      "boxShadow": "none",
+      "padding": "12px 16px",
+      "margin": "20px 0px 0px",
+      "display": "inline-block",
+      "maxWidth": "none",
+      "width": 299,
+      "height": 48
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "oklch(0.53 0.03 258)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 368,
+      "height": 20
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 1225
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 85
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "oklch(0.22 0.05 264)",
+      "oklch(0.99 0.005 250)",
+      "oklch(0.31 0.16 264)",
+      "oklch(0.53 0.03 258)",
+      "oklch(0.26 0.06 264)",
+      "rgb(249, 252, 255)",
+      "oklch(0.45 0.22 264)",
+      "rgb(74, 74, 74)",
+      "rgb(60, 64, 67)",
+      "rgb(255, 255, 255)"
+    ],
+    "coresFundo": [
+      "oklch(1 0 0)",
+      "rgba(0, 0, 0, 0)",
+      "oklch(0.45 0.22 264)",
+      "oklch(0.84 0.17 87)",
+      "rgb(248, 249, 250)",
+      "rgb(232, 240, 254)",
+      "rgb(255, 255, 255)",
+      "rgb(218, 220, 224)",
+      "rgb(11, 87, 208)"
+    ],
+    "fontes": [
+      "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "\"Google Sans\", Roboto, Arial, sans-serif",
+      "Roboto"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur",
+        "ariaLabel": null,
+        "texto": "parafa Empresas Categorias Estados Blog Contato Cadastro de empresas"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "flex items-center gap-2 text-sm font-medium text-muted-foreground sm:gap-3 md:gap-7",
+        "ariaLabel": null,
+        "texto": "Empresas Categorias Estados Blog Contato"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Início Barretos, SP Feiras e Eventos Eventos - Organização e Promoção F K Organização de Eventos e Serviços de Decorações F K Organização de Eventos e Serviços de Decorações Sobre "
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "hero-surface",
+        "ariaLabel": null,
+        "texto": "Início Barretos, SP Feiras e Eventos Eventos - Organização e Promoção F K Organização de Eventos e Serviços de Decorações F K Organização de Eventos e Serviços de Decorações"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "flex items-center gap-1.5 text-sm text-primary-foreground/70",
+        "ariaLabel": null,
+        "texto": "Início Barretos, SP Feiras e Eventos Eventos - Organização e Promoção F K Organização de Eventos e Serviços de Decorações"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "rounded-2xl border border-border bg-card p-6",
+        "ariaLabel": null,
+        "texto": "Você é dono desta empresa? Encontrou um erro ou quer retirar o anúncio? Envie uma solicitação para nossa equipe analisar. Entrar em contato"
+      },
+      {
+        "tag": "aside",
+        "role": null,
+        "id": null,
+        "classes": "mx-auto flex w-full flex-col items-center gap-2 ",
+        "ariaLabel": "Publicidade",
+        "texto": "PUBLICIDADE"
+      },
+      {
+        "tag": "aside",
+        "role": null,
+        "id": null,
+        "classes": "mx-auto flex w-full flex-col items-center gap-2 ",
+        "ariaLabel": "Publicidade",
+        "texto": "PUBLICIDADE Descobrir mais Pecuária e Gado Ver Tratores Consultar Atlas"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "border-t border-border",
+        "ariaLabel": null,
+        "texto": "parafa © 2026 Parafa. Todos os direitos reservados.Pecuária e Gado"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "F K Organização de Eventos e Serviços de Decorações"
+      },
+      {
+        "tag": "h2",
+        "texto": "Sobre"
+      },
+      {
+        "tag": "h2",
+        "texto": "Endereço"
+      },
+      {
+        "tag": "h2",
+        "texto": "Contato"
+      },
+      {
+        "tag": "h2",
+        "texto": "Outras Cidades"
+      },
+      {
+        "tag": "h2",
+        "texto": "Informações"
+      },
+      {
+        "tag": "h2",
+        "texto": "Você é dono desta empresa?"
+      }
+    ],
+    "links": [
+      {
+        "texto": "parafa",
+        "href": "https://parafa.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empresas",
+        "href": "https://parafa.com.br/empresas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Categorias",
+        "href": "https://parafa.com.br/categorias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estados",
+        "href": "https://parafa.com.br/estados",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Blog",
+        "href": "https://parafa.com.br/blog",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://parafa.com.br/contato",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastro de empresas",
+        "href": "https://parafa.com.br/anuncie",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Início",
+        "href": "https://parafa.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos, SP",
+        "href": "https://parafa.com.br/barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Feiras e Eventos",
+        "href": "https://parafa.com.br/barretos-sp/feiras-e-eventos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Eventos - Organização e Promoção",
+        "href": "https://parafa.com.br/barretos-sp/feiras-e-eventos/eventos-organizacao-e-promocao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Serviços",
+        "href": "https://parafa.com.br/barretos-sp/feiras-e-eventos/eventos-organizacao-e-promocao/99185/f-k-organizacao-de-eventos-e-servicos-de-decoracoes#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "(017) 3325-5336",
+        "href": "tel:1733255336",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos/SP",
+        "href": "https://parafa.com.br/barretos-sp",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 16,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "rounded-2xl border border-border bg-card p-6",
+            "texto": "Sobre Sem descrição disponível.",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mb-4 text-xl font-bold tracking-tight text-card-foreground",
+            "texto": "Sobre",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "rounded-2xl border border-border bg-card p-6",
+            "texto": "Endereço R. Dr Riolando Prado, 29 - Nogueira - Barretos/SP - CEP 14783-254 Nogueira — Barretos/SP CEP: 14783-254",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mb-4 text-xl font-bold tracking-tight text-card-foreground",
+            "texto": "Endereço",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "p",
+            "classes": "font-medium text-card-foreground",
+            "texto": "R. Dr Riolando Prado, 29 - Nogueira - Barretos/SP - CEP 14783-254",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "rounded-2xl border border-border bg-card p-6",
+            "texto": "Contato (017) 3325-5336",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mb-4 text-xl font-bold tracking-tight text-card-foreground",
+            "texto": "Contato",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "font-medium text-card-foreground hover:text-primary transition-colors",
+            "texto": "(017) 3325-5336",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "rounded-2xl border border-border bg-card p-6",
+            "texto": "Outras Cidades Barretos/SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mb-4 text-xl font-bold tracking-tight text-card-foreground",
+            "texto": "Outras Cidades",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 19,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-3 sm:px-5",
+            "texto": "parafa Empresas Categorias Estados Blog Contato Cadastro de empresas",
+            "imagens": 0,
+            "links": 7,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "flex shrink-0 items-center gap-2",
+            "texto": "parafa",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground",
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "nav",
+            "classes": "flex items-center gap-2 text-sm font-medium text-muted-foreground sm:gap-3 md:gap-7",
+            "texto": "Empresas Categorias Estados Blog Contato",
+            "imagens": 0,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "nav",
+            "classes": "flex items-center gap-1.5 text-sm text-primary-foreground/70",
+            "texto": "Início Barretos, SP Feiras e Eventos Eventos - Organização e Promoção F K Organização de Eventos e Serviços de Decorações",
+            "imagens": 0,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "mt-6 flex items-start justify-between gap-4",
+            "texto": "F K Organização de Eventos e Serviços de Decorações",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "flex items-center gap-3",
+            "texto": "F K Organização de Eventos e Serviços de Decorações",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "flex items-start gap-3",
+            "texto": "R. Dr Riolando Prado, 29 - Nogueira - Barretos/SP - CEP 14783-254 Nogueira — Barretos/SP CEP: 14783-254",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "flex items-center gap-3",
+            "texto": "(017) 3325-5336",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "inline-flex items-center gap-2 text-muted-foreground hover:text-primary",
+            "texto": "Barretos/SP",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='grid'] > *",
+        "quantidadeDetectada": 4,
+        "amostra": [
+          {
+            "tag": "svg",
+            "classes": {},
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "lg:col-span-2 space-y-6",
+            "texto": "Sobre Sem descrição disponível. Endereço R. Dr Riolando Prado, 29 - Nogueira - Barretos/SP - CEP 14783-254 Nogueira — Barretos/SP CEP: 14783-254 Contato (017) 3325-5336 Outras Cidades Barretos/SP",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "",
+            "texto": "Barretos/SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "space-y-6",
+            "texto": "Informações Categoria Eventos - Organização e Promoção Departamento Feiras e Eventos Status Verificada Você é dono desta empresa? Encontrou um erro ou quer retirar o anúncio? Envie uma solicitação para nossa equipe anali",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 1
+          }
+        ]
+      }
+    ]
+  }
+}

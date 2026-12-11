@@ -1,0 +1,66 @@
+/**
+ * Tokens visuais do módulo IES Studio (Astro-Rocket Studio Dark).
+ * Paleta OKLCH com cinzas azulados profundos e acento índigo elétrico,
+ * combinada com tipografia Outfit (display), Manrope (corpo) e JetBrains Mono.
+ */
+:root {
+  --brand-300: oklch(77.2% 0.121 250);
+  --brand-400: oklch(67.7% 0.175 253);
+  --brand-500: oklch(62.1% 0.207 255);
+  --brand-600: oklch(53.2% 0.19 255);
+
+  --background: oklch(10% 0.015 255);
+  --background-secondary: oklch(15.5% 0.012 255);
+  --background-tertiary: oklch(20.5% 0.01 255);
+  --background-elevated: oklch(15.5% 0.012 255);
+
+  --foreground: oklch(91% 0.008 255);
+  --foreground-secondary: oklch(82% 0.012 255);
+  --foreground-muted: oklch(68% 0.01 255);
+  --foreground-subtle: oklch(62% 0.008 255);
+
+  --border: oklch(20% 0.012 255);
+  --border-strong: oklch(28% 0.01 255);
+  --border-subtle: oklch(14% 0.012 255);
+
+  --accent: var(--brand-400);
+  --accent-hover: var(--brand-500);
+  --accent-light: oklch(18% 0.06 255);
+
+  --card: oklch(15.5% 0.012 255);
+  --card-border: oklch(23% 0.012 255);
+  --input-bg: oklch(12.5% 0.014 255);
+  --input-border: oklch(28% 0.01 255);
+
+  --success: oklch(72% 0.15 145);
+  --success-bg: oklch(18% 0.05 145);
+  --warning: oklch(78% 0.14 85);
+  --warning-bg: oklch(18% 0.05 85);
+  --danger: oklch(65% 0.22 25);
+
+  --shadow-sm: 0 1px 3px oklch(10% 0.02 255 / 0.35);
+  --shadow-md: 0 4px 12px oklch(10% 0.02 255 / 0.4), 0 0 1px oklch(10% 0.02 255 / 0.15);
+  --shadow-lg: 0 12px 32px oklch(10% 0.02 255 / 0.5), 0 1px 2px oklch(50% 0.15 255 / 0.08);
+  --glow-brand: 0 0 24px oklch(62.1% 0.207 255 / 0.22);
+
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

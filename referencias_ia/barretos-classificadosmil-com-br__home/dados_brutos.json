@@ -1,0 +1,1238 @@
+{
+  "url": "https://barretos.classificadosmil.com.br/",
+  "titulo": "Classificados em Barretos. Classificados gratis em Barretos",
+  "capturadoEm": "2026-12-08T22:27:26.161090+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Times New Roman\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "8px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1424,
+      "height": 7424
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(128, 128, 128)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Verdana, Arial, Helvetica, sans-serif",
+      "fontSize": "10px",
+      "fontWeight": "100",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 0px 50px",
+      "display": "inline",
+      "maxWidth": "none",
+      "width": 161,
+      "height": 12
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "18px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 754,
+      "height": 18
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 732,
+      "height": 16
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "20.8px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "5px 0px 6px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 439,
+      "height": 42
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(0, 0, 238)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Verdana, Arial, Helvetica, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 8px",
+      "display": "inline",
+      "maxWidth": "none",
+      "width": 63,
+      "height": 15
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(240, 240, 240)",
+      "fontFamily": "Arial",
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "1px 6px",
+      "margin": "0px",
+      "display": "inline-block",
+      "maxWidth": "none",
+      "width": 24,
+      "height": 21
+    },
+    "nav": {
+      "encontrado": false
+    },
+    "main": {
+      "encontrado": false
+    },
+    "footer": {
+      "encontrado": false
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(0, 0, 0)",
+      "rgb(128, 128, 128)",
+      "rgb(0, 0, 238)",
+      "rgb(119, 119, 119)",
+      "rgb(191, 193, 196)",
+      "rgb(0, 0, 204)",
+      "rgb(76, 63, 22)",
+      "rgb(255, 204, 0)",
+      "rgb(255, 255, 255)"
+    ],
+    "coresFundo": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 204, 51)",
+      "rgb(255, 255, 255)",
+      "rgb(223, 223, 223)",
+      "rgb(255, 255, 0)",
+      "rgb(255, 234, 170)",
+      "rgb(240, 240, 240)",
+      "rgb(255, 237, 160)",
+      "rgb(255, 153, 52)",
+      "rgb(223, 67, 0)"
+    ],
+    "fontes": [
+      "\"Times New Roman\"",
+      "Arial, Helvetica, sans-serif",
+      "Verdana, Arial, Helvetica, sans-serif",
+      "Arial",
+      "arial, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Classificados gratis em Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Brasil > São Paulo > Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Últimos Classificados em Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Outros Países"
+      }
+    ],
+    "links": [
+      {
+        "texto": "| Entrar |",
+        "href": "https://mi.classificadosmil.com.br/usuarios",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.classificadosmil.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Publicar Gratis",
+        "href": "https://classificadosmil.com.br/publicar-anuncio/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Brasil",
+        "href": "https://classificadosmil.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Paulo",
+        "href": "https://saopauloe.classificadosmil.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Imóveis",
+        "href": "https://barretos.classificadosmil.com.br/imoveis-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aluguel por temporada",
+        "href": "https://barretos.classificadosmil.com.br/aluguel-por-temporada-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Apartamento - Casa à venda",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa - Apartamento para aluguel",
+        "href": "https://barretos.classificadosmil.com.br/casa-apartamento-para-aluguel-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casas para trocar",
+        "href": "https://barretos.classificadosmil.com.br/casas-para-trocar-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Escritórios - Locais de comércio",
+        "href": "https://barretos.classificadosmil.com.br/escritorios-locais-de-comercio-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pontos Comerciais para Alugar - Vender",
+        "href": "https://barretos.classificadosmil.com.br/pontos-comerciais-para-alugar-vender-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Quartos em aluguel - Companheiros de quarto",
+        "href": "https://barretos.classificadosmil.com.br/quartos-em-aluguel-companheiros-de-quarto-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terrenos",
+        "href": "https://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vagas de estacionamento",
+        "href": "https://barretos.classificadosmil.com.br/vagas-de-estacionamento-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Compra - Venda",
+        "href": "https://barretos.classificadosmil.com.br/compra-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Animais domésticos - Estimação",
+        "href": "https://barretos.classificadosmil.com.br/animais-domesticos-estimacao-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Arte - Coleções - Antigüidades",
+        "href": "https://barretos.classificadosmil.com.br/arte-colecoes-antiguidades-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Artigos esportivos - Bicicletas",
+        "href": "https://barretos.classificadosmil.com.br/artigos-esportivos-bicicletas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Brechó",
+        "href": "https://barretos.classificadosmil.com.br/brecho-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa - Jardim - Móveis",
+        "href": "https://barretos.classificadosmil.com.br/casa-jardim-moveis-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Celulares - Acessórios",
+        "href": "https://barretos.classificadosmil.com.br/celulares-acessorios-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Computadores - Informática",
+        "href": "https://barretos.classificadosmil.com.br/computadores-informatica-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Discos vinil - CDs - Música",
+        "href": "https://barretos.classificadosmil.com.br/discos-vinil-cds-musica-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DVD - Filmes",
+        "href": "https://barretos.classificadosmil.com.br/dvd-filmes-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Eletrônica",
+        "href": "https://barretos.classificadosmil.com.br/eletronica-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Entradas",
+        "href": "https://barretos.classificadosmil.com.br/entradas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fotografia - Imagem - Som",
+        "href": "https://barretos.classificadosmil.com.br/fotografia-imagem-som-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Instrumentos Musicais",
+        "href": "https://barretos.classificadosmil.com.br/instrumentos-musicais-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Jogos - Brinquedos",
+        "href": "https://barretos.classificadosmil.com.br/jogos-brinquedos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Jóias - Bijuteria - Relógios",
+        "href": "https://barretos.classificadosmil.com.br/joias-bijuteria-relogios-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Livros - Revistas",
+        "href": "https://barretos.classificadosmil.com.br/livros-revistas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Para Bebês - Crianças",
+        "href": "https://barretos.classificadosmil.com.br/para-bebes-criancas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Roupa - Acessórios - Moda",
+        "href": "https://barretos.classificadosmil.com.br/roupa-acessorios-moda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Saúde - Beleza",
+        "href": "https://barretos.classificadosmil.com.br/saude-beleza-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Videogames - Consoles",
+        "href": "https://barretos.classificadosmil.com.br/videogames-consoles-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Outras vendas",
+        "href": "https://barretos.classificadosmil.com.br/outras-vendas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "veículos",
+        "href": "https://barretos.classificadosmil.com.br/carros-motos-e-barcos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barcos - Lanchas",
+        "href": "https://barretos.classificadosmil.com.br/barcos-lanchas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Caminhões - Veículos comerciais",
+        "href": "https://barretos.classificadosmil.com.br/caminhoes-veiculos-comerciais-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Carros",
+        "href": "https://barretos.classificadosmil.com.br/carros-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Motocicletas - Scooters",
+        "href": "https://barretos.classificadosmil.com.br/motocicletas-scooters-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Peças e acessórios carros",
+        "href": "https://barretos.classificadosmil.com.br/pecas-e-acessorios-carros-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Trailers - Reboques - Caravanas",
+        "href": "https://barretos.classificadosmil.com.br/trailers-reboques-caravanas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Outros veículos",
+        "href": "https://barretos.classificadosmil.com.br/outros-veiculos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cursos - Aulas",
+        "href": "https://barretos.classificadosmil.com.br/cursos-aulas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cursos de línguas",
+        "href": "https://barretos.classificadosmil.com.br/cursos-de-linguas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Música - Teatro - Dança",
+        "href": "https://barretos.classificadosmil.com.br/musica-teatro-danca-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Reforço - Aulas Particulares",
+        "href": "https://barretos.classificadosmil.com.br/reforco-aulas-particulares-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Web design - Multimídia",
+        "href": "https://barretos.classificadosmil.com.br/web-design-multimidia-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Outras aulas",
+        "href": "https://barretos.classificadosmil.com.br/outras-aulas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Comunidade",
+        "href": "https://barretos.classificadosmil.com.br/comunidade-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Achados e Perdidos",
+        "href": "https://barretos.classificadosmil.com.br/achados-e-perdidos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Caronas",
+        "href": "https://barretos.classificadosmil.com.br/caronas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Comunidade - Vários",
+        "href": "https://barretos.classificadosmil.com.br/comunidade-varios-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Eventos",
+        "href": "https://barretos.classificadosmil.com.br/eventos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Músicos - Artistas - Bandas",
+        "href": "https://barretos.classificadosmil.com.br/musicos-artistas-bandas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Voluntários",
+        "href": "https://barretos.classificadosmil.com.br/voluntarios-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Encontros",
+        "href": "https://barretos.classificadosmil.com.br/encontros-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Amizade",
+        "href": "https://barretos.classificadosmil.com.br/amizade-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Desencontros - Perda de contato",
+        "href": "https://barretos.classificadosmil.com.br/desencontros-perda-de-contato-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Homem procura homem",
+        "href": "https://barretos.classificadosmil.com.br/homem-procura-homem-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Homem procura mulher",
+        "href": "https://barretos.classificadosmil.com.br/homem-procura-mulher-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Mulher procura homem",
+        "href": "https://barretos.classificadosmil.com.br/mulher-procura-homem-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Mulher procura mulher",
+        "href": "https://barretos.classificadosmil.com.br/mulher-procura-mulher-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empregos",
+        "href": "https://barretos.classificadosmil.com.br/empregos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Administração - Secretária - Setor público",
+        "href": "https://barretos.classificadosmil.com.br/administracao-secretaria-setor-publico-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Animador para festas e eventos - Ator",
+        "href": "https://barretos.classificadosmil.com.br/animador-para-festas-e-eventos-ator-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Atendimento ao cliente",
+        "href": "https://barretos.classificadosmil.com.br/atendimento-ao-cliente-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Construção civil",
+        "href": "https://barretos.classificadosmil.com.br/construcao-civil-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contabilidade - Finanças",
+        "href": "https://barretos.classificadosmil.com.br/contabilidade-financas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Direito - Advocacia",
+        "href": "https://barretos.classificadosmil.com.br/direito-advocacia-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Educação - Professores",
+        "href": "https://barretos.classificadosmil.com.br/educacao-professores-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empregos em Hotelaria - Empregos em Viagens",
+        "href": "https://barretos.classificadosmil.com.br/empregos-em-hotelaria-empregos-em-viagens-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Engenharia - Arquitetura",
+        "href": "https://barretos.classificadosmil.com.br/engenharia-arquitetura-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Hotelaria - Turismo - Restaurante",
+        "href": "https://barretos.classificadosmil.com.br/hotelaria-turismo-restaurante-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Imobiliária",
+        "href": "https://barretos.classificadosmil.com.br/imobiliaria-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Industrial",
+        "href": "https://barretos.classificadosmil.com.br/industrial-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Internet - Multimídia",
+        "href": "https://barretos.classificadosmil.com.br/internet-multimidia-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Marketing - Publicidade",
+        "href": "https://barretos.classificadosmil.com.br/marketing-publicidade-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Medicina - Enfermaria",
+        "href": "https://barretos.classificadosmil.com.br/medicina-enfermaria-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Publicidade - Relações públicas",
+        "href": "https://barretos.classificadosmil.com.br/publicidade-relacoes-publicas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Recursos Humanos",
+        "href": "https://barretos.classificadosmil.com.br/recursos-humanos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tecnologia - Informática - Programação",
+        "href": "https://barretos.classificadosmil.com.br/tecnologia-informatica-programacao-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Trabalho Voluntário",
+        "href": "https://barretos.classificadosmil.com.br/trabalho-voluntario-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Varejo",
+        "href": "https://barretos.classificadosmil.com.br/varejo-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vendas",
+        "href": "https://barretos.classificadosmil.com.br/vendas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Outros empregos",
+        "href": "https://barretos.classificadosmil.com.br/outros-empregos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Serviços",
+        "href": "https://barretos.classificadosmil.com.br/servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Babá",
+        "href": "https://barretos.classificadosmil.com.br/baba-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Modelos - Casting",
+        "href": "https://barretos.classificadosmil.com.br/modelos-casting-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Organização de Eventos",
+        "href": "https://barretos.classificadosmil.com.br/organizao-de-eventos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Reparação",
+        "href": "https://barretos.classificadosmil.com.br/reparacao-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Saúde - Beleza",
+        "href": "https://barretos.classificadosmil.com.br/saude-beleza-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Serviços de informática",
+        "href": "https://barretos.classificadosmil.com.br/servicos-de-informatica-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Serviços Domésticos",
+        "href": "https://barretos.classificadosmil.com.br/servicos-domesticos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tradução",
+        "href": "https://barretos.classificadosmil.com.br/traducao-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Transporte - Mudanças",
+        "href": "https://barretos.classificadosmil.com.br/transporte-mudancas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Outros serviços",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Venda de casa em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/venda-de-casa-em-barretos-o6ej",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Casa - Jardim - Móveis em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/casa-jardim-moveis-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Instalação e manutenção... em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/instala-o-e-manuten-o-em-barretos-lIge",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outros serviços em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "RESIDENCIAL JARDIM EUROPA em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/residencial-jardim-europa-em-barretos-pbpw",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://.classificadosmil.com.br//perfil",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Terrenos em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "TROCO CASA POR CHACARA em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/troco-casa-por-chacara-em-barretos-SXk2",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Casas para trocar em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/casas-para-trocar-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "VENDA em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/venda-em-barretos-dTns",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Terrenos em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notbook em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/notbook-em-barretos-k1zS",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Computadores - Informática em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/computadores-informatica-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Capitação de imoveis em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/capita-o-de-imoveis-em-barretos-juZi",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Imobiliária em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/imobiliaria-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vendo Casa no Jardim Califórnia II em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/vendo-casa-no-jardim-calif-rnia-ii-em-barretos-qGP2",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Casa - Jardim - Móveis em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/casa-jardim-moveis-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DENTISTA em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/dentista-em-barretos-ht5g",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Saúde - Beleza em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/saude-beleza-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "pintor residencial em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/pintor-residencial-em-barretos-ZXEN",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outros serviços em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "MONTADORES DE MOVEIS TAREFEIRO em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/montadores-de-moveis-tarefeiro-em-barretos-epm9",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outros serviços em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Kit higiene para bebê com 8peças em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/kit-higiene-para-beb-com-8pe-as-em-barretos-jHWk",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outros serviços em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "REFORMAS E PINTURA EM GERAL em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/reformas-e-pintura-em-geral-em-barretos-e5LF",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outros serviços em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Eletricista em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/eletricista-em-barretos-zDYG",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outros serviços em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Chácara/reveillon em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/ch-cara-reveillon-em-barretos-JdcR",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Aluguel por temporada em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/aluguel-por-temporada-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "CORSA SEDAN GL 99 em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/corsa-sedan-gl-99-em-barretos-yPPY",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Carros em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/carros-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "HONDA CIVIC 98 em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/honda-civic-98-em-barretos-i4dD",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Carros em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/carros-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "TM Consultoria em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/tm-consultoria-em-barretos-wNpG",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outros serviços em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Churrasqueira Grill A Álcool Ecogrill Completa Sem... em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/churrasqueira-grill-a-lcool-ecogrill-completa-sem-em-barretos-z4yI",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outras vendas em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outras-vendas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "VENDO CASA EM BARRETOS em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/vendo-casa-em-barretos-em-barretos-hBwu",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Casa - Jardim - Móveis em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/casa-jardim-moveis-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aposentadoria c/ ou s/ contribuição ao INSS em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/aposentadoria-c-ou-s-contribui-o-ao-inss-em-barretos-1Ys6",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outros serviços em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outros-servicos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "CB 500 Vermelha em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/cb-500-vermelha-em-barretos-9MhU",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Motocicletas - Scooters em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/motocicletas-scooters-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Chacara para festa do peao em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/chacara-para-festa-do-peao-em-barretos-wFYe",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Aluguel por temporada em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/aluguel-por-temporada-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sistema de Emagrecimento Queima de 48 Horas em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/sistema-de-emagrecimento-queima-de-48-horas-em-barretos-J3hG",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outras aulas em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outras-aulas-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "VENDO SOFÁ DE MADEIRA RÚSTICO COM COURO em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/vendo-sof-de-madeira-r-stico-com-couro-em-barretos-h8eC",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Outras vendas em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/outras-vendas-em-barretos",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://1.classificadosmil.com.br/an-sl.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "keywords",
+            "placeholder": "Casa, Carros, etc.",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "locSearch",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iRb",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iLs",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "chn",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "opnd",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "locSearchNa",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "submit",
+            "name": "go",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://1.classificadosmil.com.br/an-sl.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "locSearchGo",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iRb",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iLocSearch",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iKey",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "lchn",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "lopnd",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": []
+  }
+}

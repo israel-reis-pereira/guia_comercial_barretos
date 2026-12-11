@@ -1,0 +1,690 @@
+{
+  "url": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso/contratar",
+  "titulo": "Contratar passeio | Barretos MobTur",
+  "capturadoEm": "2026-12-08T22:19:20.390133+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(32, 38, 51)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 2732
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Montserrat, Inter, ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "36px",
+      "fontWeight": "800",
+      "lineHeight": "40px",
+      "letterSpacing": "-1.62px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "12px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 498,
+      "height": 40
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(27, 45, 88)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Montserrat, Inter, ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "30px",
+      "fontWeight": "800",
+      "lineHeight": "36px",
+      "letterSpacing": "-1.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "8px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 698,
+      "height": 36
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(27, 45, 88)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Montserrat, Inter, ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "800",
+      "lineHeight": "28px",
+      "letterSpacing": "-0.81px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "4px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 194,
+      "height": 28
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "oklch(0.837 0.128 66.29)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "2.16px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 498,
+      "height": 16
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(32, 38, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 129,
+      "height": 48
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(27, 45, 88)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "18.4px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "inline-flex",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(32, 38, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 966,
+      "height": 34
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(32, 38, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 2178
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(27, 45, 88)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 477
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(32, 38, 51)",
+      "oklch(0.446 0.043 257.281)",
+      "rgb(27, 45, 88)",
+      "rgb(255, 255, 255)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+      "oklch(0.837 0.128 66.29)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.75)",
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+      "rgb(255, 101, 0)",
+      "rgb(105, 115, 134)",
+      "oklch(0.554 0.046 257.417)",
+      "oklch(0.704 0.04 256.788)",
+      "oklch(0.414 0.112 45.904)",
+      "oklch(0.282 0.091 267.935)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.55)",
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.9)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.65)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.45)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.25)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "oklch(0.97 0.014 254.604)",
+      "rgb(242, 245, 250)",
+      "oklab(0.837 0.0514698 0.117196 / 0.35)",
+      "oklch(0.987 0.022 95.277)",
+      "rgb(255, 101, 0)",
+      "rgb(27, 45, 88)"
+    ],
+    "fontes": [
+      "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "Montserrat, Inter, ui-sans-serif, system-ui, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "sticky top-0 z-40 w-full border-b border-slate-200/80 bg-white/95 shadow-sm backdrop-blur-md",
+        "ariaLabel": null,
+        "texto": "Início Conheça Barretos Pontos Turísticos Barretos MobTur Onde Ficar Onde Comer Guia Comercial Notícias e Eventos Contato"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "hidden items-center gap-1 xl:flex",
+        "ariaLabel": "Menu principal",
+        "texto": "Início Conheça Barretos Pontos Turísticos Barretos MobTur Onde Ficar Onde Comer Guia Comercial Notícias e Eventos Contato"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": null,
+        "classes": "flex-1",
+        "ariaLabel": null,
+        "texto": "Voltar para o passeio TURISMO RELIGIOSO CONTRATAR PASSEIO Turismo Religioso Um roteiro voltado à fé, à tradição e aos espaços religiosos marcantes da cidade. 2 horas Embarque no ho"
+      },
+      {
+        "tag": "aside",
+        "role": null,
+        "id": null,
+        "classes": "overflow-hidden rounded-2xl border border-blue-100 bg-[#1b2d58] text-white shadow-xl",
+        "ariaLabel": null,
+        "texto": "TURISMO RELIGIOSO CONTRATAR PASSEIO Turismo Religioso Um roteiro voltado à fé, à tradição e aos espaços religiosos marcantes da cidade. 2 horas Embarque no hotel de hospedagem ou e"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "rounded-2xl border border-blue-100 bg-white p-4 shadow-sm sm:p-5",
+        "ariaLabel": null,
+        "texto": "ESCOLHA A DATA DO PASSEIO Dezembro De 2026 Dom Seg Ter Qua Qui Sex Sáb 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 Clique em uma data destac"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "mt-auto bg-[#1B2D58] text-white",
+        "ariaLabel": null,
+        "texto": "Turismo em Barretos PORTAL TURÍSTICO Descubra a cultura, os sabores, as experiências e a hospitalidade que fazem de Barretos um destino especial no interior paulista. NAVEGAÇÃO Iní"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Turismo Religioso"
+      },
+      {
+        "tag": "h2",
+        "texto": "Planeje seu passeio"
+      },
+      {
+        "tag": "h3",
+        "texto": "Dezembro De 2026"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pagamento pelo Pagar.me"
+      }
+    ],
+    "links": [
+      {
+        "texto": "",
+        "href": "https://www.turismoembarretos.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Início",
+        "href": "https://www.turismoembarretos.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conheça Barretos",
+        "href": "https://www.turismoembarretos.com.br/conheca-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pontos Turísticos",
+        "href": "https://www.turismoembarretos.com.br/pontos-turisticos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos MobTur",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Ficar",
+        "href": "https://www.turismoembarretos.com.br/onde-ficar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Comer",
+        "href": "https://www.turismoembarretos.com.br/onde-comer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guia Comercial",
+        "href": "https://www.turismoembarretos.com.br/guia-comercial",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notícias e Eventos",
+        "href": "https://www.turismoembarretos.com.br/noticias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://www.turismoembarretos.com.br/contato",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Voltar para o passeio",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Início",
+        "href": "https://www.turismoembarretos.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conheça Barretos",
+        "href": "https://www.turismoembarretos.com.br/conheca-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pontos Turísticos",
+        "href": "https://www.turismoembarretos.com.br/pontos-turisticos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos MobTur",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Ficar",
+        "href": "https://www.turismoembarretos.com.br/onde-ficar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Comer",
+        "href": "https://www.turismoembarretos.com.br/onde-comer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Painel Administrativo",
+        "href": "https://www.turismoembarretos.com.br/admin",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Instagram",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso/contratar#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Facebook",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso/contratar#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "YouTube",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso/contratar#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Desenvolvido por Made in Barretos",
+        "href": "https://madeinbarretos.com.br/",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso/contratar",
+        "method": "get",
+        "role": null,
+        "campos": [
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "number",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "name",
+            "placeholder": "Como podemos chamar você?",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email",
+            "placeholder": "voce@exemplo.com",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "tel",
+            "name": "phone",
+            "placeholder": "(00) 00000-0000",
+            "ariaLabel": null
+          },
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": "pickup",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "notes",
+            "placeholder": "Conte alguma necessidade ou informação importante.",
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 61,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "mx-auto flex min-h-[4.75rem] w-full max-w-[1440px] items-center justify-between gap-6 px-5 sm:px-8 lg:px-10",
+            "texto": "Início Conheça Barretos Pontos Turísticos Barretos MobTur Onde Ficar Onde Comer Guia Comercial Notícias e Eventos Contato",
+            "imagens": 1,
+            "links": 10,
+            "botoes": 1
+          },
+          {
+            "tag": "a",
+            "classes": "flex min-w-0 items-center gap-3",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "nav",
+            "classes": "hidden items-center gap-1 xl:flex",
+            "texto": "Início Conheça Barretos Pontos Turísticos Barretos MobTur Onde Ficar Onde Comer Guia Comercial Notícias e Eventos Contato",
+            "imagens": 0,
+            "links": 9,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-[#1B2D58] transition hover:bg-blue-50",
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "inline-flex items-center gap-2 text-sm font-semibold text-[#1b2d58] hover:text-[#ff6500] active",
+            "texto": "Voltar para o passeio",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "mt-8 grid gap-8 lg:grid-cols-[.85fr_1.15fr] lg:items-start",
+            "texto": "TURISMO RELIGIOSO CONTRATAR PASSEIO Turismo Religioso Um roteiro voltado à fé, à tradição e aos espaços religiosos marcantes da cidade. 2 horas Embarque no hotel de hospedagem ou em local combinado antes do passeio. De 1",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 45
+          },
+          {
+            "tag": "div",
+            "classes": "relative flex h-full w-full items-end overflow-hidden bg-gradient-to-br from-[#1B2D58] via-[#2463EB] to-[#FF6500] p-5 text-white",
+            "texto": "TURISMO RELIGIOSO",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "relative flex items-center gap-3",
+            "texto": "TURISMO RELIGIOSO",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "flex items-center justify-between gap-2 border-b pb-4",
+            "texto": "ESCOLHA A DATA DO PASSEIO Dezembro De 2026",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 2
+          },
+          {
+            "tag": "button",
+            "classes": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-9 w-9",
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='grid'] > *",
+        "quantidadeDetectada": 69,
+        "amostra": [
+          {
+            "tag": "aside",
+            "classes": "overflow-hidden rounded-2xl border border-blue-100 bg-[#1b2d58] text-white shadow-xl",
+            "texto": "TURISMO RELIGIOSO CONTRATAR PASSEIO Turismo Religioso Um roteiro voltado à fé, à tradição e aos espaços religiosos marcantes da cidade. 2 horas Embarque no hotel de hospedagem ou em local combinado antes do passeio. De 1",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "form",
+            "classes": "rounded-2xl border border-blue-100 bg-white p-6 shadow-xl sm:p-8",
+            "texto": "FORMULÁRIO DE INTERESSE Planeje seu passeio Escolha uma opção disponível e informe seus dados para continuar. ESCOLHA A DATA DO PASSEIO Dezembro De 2026 Dom Seg Ter Qua Qui Sex Sáb 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 ",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 45
+          },
+          {
+            "tag": "span",
+            "classes": "",
+            "texto": "Dom",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "",
+            "texto": "Seg",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "",
+            "texto": "Ter",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "",
+            "texto": "Qua",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "",
+            "texto": "Qui",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "",
+            "texto": "Sex",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "",
+            "texto": "Sáb",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "flex aspect-square min-h-9 items-center justify-center rounded-lg border text-sm font-semibold transition sm:min-h-12 border-transparent text-slate-400 opacity-50 invisible",
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

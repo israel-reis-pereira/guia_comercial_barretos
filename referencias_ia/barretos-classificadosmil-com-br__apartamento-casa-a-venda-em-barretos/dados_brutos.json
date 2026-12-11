@@ -1,0 +1,853 @@
+{
+  "url": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+  "titulo": "Apartamento - Casa à venda em Barretos",
+  "capturadoEm": "2026-12-08T22:27:46.226813+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Times New Roman\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "8px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1424,
+      "height": 2282
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(128, 128, 128)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Verdana, Arial, Helvetica, sans-serif",
+      "fontSize": "10px",
+      "fontWeight": "100",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 0px 50px",
+      "display": "inline",
+      "maxWidth": "none",
+      "width": 210,
+      "height": 12
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "18px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 754,
+      "height": 18
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px 10px 5px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 219,
+      "height": 19
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "20.8px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "5px 0px 6px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 439,
+      "height": 42
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(0, 0, 238)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Verdana, Arial, Helvetica, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 8px",
+      "display": "inline",
+      "maxWidth": "none",
+      "width": 63,
+      "height": 15
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(240, 240, 240)",
+      "fontFamily": "Arial",
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "1px 6px",
+      "margin": "0px",
+      "display": "inline-block",
+      "maxWidth": "none",
+      "width": 24,
+      "height": 21
+    },
+    "nav": {
+      "encontrado": false
+    },
+    "main": {
+      "encontrado": false
+    },
+    "footer": {
+      "encontrado": false
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(0, 0, 0)",
+      "rgb(128, 128, 128)",
+      "rgb(0, 0, 238)",
+      "rgb(119, 119, 119)",
+      "rgb(191, 193, 196)",
+      "rgb(0, 0, 255)",
+      "rgb(223, 67, 0)",
+      "rgb(255, 204, 0)",
+      "rgb(255, 255, 255)"
+    ],
+    "coresFundo": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 204, 51)",
+      "rgb(255, 255, 255)",
+      "rgb(223, 223, 223)",
+      "rgb(255, 255, 0)",
+      "rgb(255, 234, 170)",
+      "rgb(240, 240, 240)",
+      "rgb(223, 67, 0)"
+    ],
+    "fontes": [
+      "\"Times New Roman\"",
+      "Arial, Helvetica, sans-serif",
+      "Verdana, Arial, Helvetica, sans-serif",
+      "Arial",
+      "arial, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Apartamento - Casa à venda em Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Brasil > São Paulo > Barretos > Imóveis > Apartamento - Casa à venda"
+      },
+      {
+        "tag": "h3",
+        "texto": "Outras Localidades"
+      }
+    ],
+    "links": [
+      {
+        "texto": "| Entrar |",
+        "href": "https://mi.classificadosmil.com.br/usuarios",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.classificadosmil.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Publicar Gratis",
+        "href": "https://classificadosmil.com.br/publicar-anuncio/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Brasil",
+        "href": "https://classificadosmil.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Paulo",
+        "href": "https://saopauloe.classificadosmil.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos",
+        "href": "https://barretos.classificadosmil.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Imóveis",
+        "href": "https://barretos.classificadosmil.com.br/imoveis-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Brasil",
+        "href": "https://classificadosmil.com.br/apartamento-casa-a-venda-em-brasil",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Paulo",
+        "href": "https://saopauloe.classificadosmil.com.br/apartamento-casa-a-venda-em-saopaulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aluguel por temporada",
+        "href": "https://barretos.classificadosmil.com.br/aluguel-por-temporada-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terrenos",
+        "href": "https://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Apartamento - Casa",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa - Apartamento",
+        "href": "https://barretos.classificadosmil.com.br/casa-apartamento-para-aluguel-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Quartos em aluguel",
+        "href": "https://barretos.classificadosmil.com.br/quartos-em-aluguel-companheiros-de-quarto-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casas para trocar",
+        "href": "https://barretos.classificadosmil.com.br/casas-para-trocar-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Escritórios - Locais de comérc",
+        "href": "https://barretos.classificadosmil.com.br/escritorios-locais-de-comercio-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pontos Comerciais",
+        "href": "https://barretos.classificadosmil.com.br/pontos-comerciais-para-alugar-vender-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vagas de estacionamento",
+        "href": "https://barretos.classificadosmil.com.br/vagas-de-estacionamento-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Paulo",
+        "href": "https://saopaulo.classificadosmil.com.br/apartamento-casa-a-venda-em-saopaulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guarulhos",
+        "href": "https://guarulhos.classificadosmil.com.br/apartamento-casa-a-venda-em-guarulhos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Praia Grande",
+        "href": "https://praiagrande-saopaulo.classificadosmil.com.br/apartamento-casa-a-venda-em-praiagrande-saopaulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Santo André",
+        "href": "https://santoandre.classificadosmil.com.br/apartamento-casa-a-venda-em-santoandre",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Bernardo do Campo",
+        "href": "https://saobernardodocampo.classificadosmil.com.br/apartamento-casa-a-venda-em-saobernardodocampo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Mais...",
+        "href": "https://saopauloe.classificadosmil.com.br/todas-kh",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Paulo",
+        "href": "https://saopaulo.classificadosmil.com.br/apartamento-casa-a-venda-em-saopaulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Florianópolis",
+        "href": "https://florianopolis.classificadosmil.com.br/apartamento-casa-a-venda-em-florianopolis",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rio de Janeiro",
+        "href": "https://riodejaneiro.classificadosmil.com.br/apartamento-casa-a-venda-em-riodejaneiro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guarulhos",
+        "href": "https://guarulhos.classificadosmil.com.br/apartamento-casa-a-venda-em-guarulhos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Recife",
+        "href": "https://recife.classificadosmil.com.br/apartamento-casa-a-venda-em-recife",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Paulo",
+        "href": "https://saopauloe.classificadosmil.com.br/apartamento-casa-a-venda-em-saopaulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rio de Janeiro",
+        "href": "https://riodejaneiroe.classificadosmil.com.br/apartamento-casa-a-venda-em-riodejaneiro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Santa Catarina",
+        "href": "https://santacatarina.classificadosmil.com.br/apartamento-casa-a-venda-em-santacatarina",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Minas Gerais",
+        "href": "https://minasgerais.classificadosmil.com.br/apartamento-casa-a-venda-em-minasgerais",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pernambuco",
+        "href": "https://pernambuco.classificadosmil.com.br/apartamento-casa-a-venda-em-pernambuco",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aluguel por temporada",
+        "href": "https://barretos.classificadosmil.com.br/aluguel-por-temporada-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terrenos",
+        "href": "https://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Apartamento - Casa",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa - Apartamento",
+        "href": "https://barretos.classificadosmil.com.br/casa-apartamento-para-aluguel-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Quartos em aluguel",
+        "href": "https://barretos.classificadosmil.com.br/quartos-em-aluguel-companheiros-de-quarto-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cartas de Créditos para compra de IMÓVEIS em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/cartas-de-creditos-para-compra-de-im-veis-em-barretos-qePh",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Apartamento - Casa à venda em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vendo apartamento em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/vendo-apartamento-em-barretos-5l7K",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Apartamento - Casa à venda em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "troco casa em barretos por ap no litoral em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/troco-casa-em-barretos-por-ap-no-litoral-em-barretos-bKJj",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Apartamento - Casa à venda em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aluguel por temporada",
+        "href": "https://barretos.classificadosmil.com.br/aluguel-por-temporada-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terrenos",
+        "href": "https://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Apartamento - Casa à venda",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa - Apartamento para aluguel",
+        "href": "https://barretos.classificadosmil.com.br/casa-apartamento-para-aluguel-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Quartos em aluguel - Companheiros de quarto",
+        "href": "https://barretos.classificadosmil.com.br/quartos-em-aluguel-companheiros-de-quarto-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "apartamento no golden dolphin barretos thermas park dentro do parque do... em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-no-golden-dolphin-barretos-thermas-park-dentro-do-parque-do-pe-o-em-barretos-9EA6",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Apartamento - Casa à venda em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "VENDE-SE CASA em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/vende-se-casa-em-barretos-K2M3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Apartamento - Casa à venda em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "apartamentos no golden dolphin barretos dentro do parque do do... em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamentos-no-golden-dolphin-barretos-dentro-do-parque-do-do-pe-o-em-barretos-X1fp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver somente Apartamento - Casa à venda em Barretos",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aluguel por temporada",
+        "href": "https://barretos.classificadosmil.com.br/aluguel-por-temporada-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terrenos",
+        "href": "https://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Apartamento - Casa à venda",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Casa - Apartamento para aluguel",
+        "href": "https://barretos.classificadosmil.com.br/casa-apartamento-para-aluguel-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Quartos em aluguel - Companheiros de quarto",
+        "href": "https://barretos.classificadosmil.com.br/quartos-em-aluguel-companheiros-de-quarto-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "vivendas da glória",
+        "href": "http://macae.classificadosmil.com.br/condominio-vivendas-da-gloria-em-macae-NfHp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "terrenos em barretos",
+        "href": "http://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "casas a venda em conceicao de macabu",
+        "href": "http://conceizaodamacabu.classificadosmil.com.br/apartamento-casa-a-venda-em-conceizaodamacabu",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "ver sitios a venda em itabaiana sergipe",
+        "href": "http://itabaiana-sergipe.classificadosmil.com.br/apartamento-casa-a-venda-em-itabaiana-sergipe",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "terrenos em barretos",
+        "href": "http://barretos.classificadosmil.com.br/terrenos-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "aluguel apartamento porto venere ubatuba",
+        "href": "http://ubatuba.classificadosmil.com.br/apartamento-casa-a-venda-em-ubatuba",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "casas a venda em muribeca",
+        "href": "http://muribeca.classificadosmil.com.br/apartamento-casa-a-venda-em-muribeca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "josianeimoveis.com.br",
+        "href": "http://itaborai.classificadosmil.com.br/casa-de-2-qts-manilha-110-mil-reais-cef-carta-fgts-em-itaborai-rUe2",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "apartamento hermano pedrosa",
+        "href": "http://maceio.classificadosmil.com.br/edificio-hermano-pedrosa-em-maceio-fktH",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "escolas em são gabriel da palha",
+        "href": "http://saogabrieldapalha.classificadosmil.com.br/apartamento-casa-a-venda-em-saogabrieldapalha",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Classificados Gratis en Brasil",
+        "href": "https://classificadosmil.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Termos de Uso",
+        "href": "https://classificadosmil.com.br/phpdecondiciones",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://classificadosmil.com.br/formcontacto",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Publicar Classificado Gratis",
+        "href": "https://barretos.classificadosmil.com.br/publicar-anuncio/apartamento-casa-a-venda-em-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "| Entrar |",
+        "href": "https://mi.classificadosmil.com.br/usuarios",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://1.classificadosmil.com.br/an-sl.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "keywords",
+            "placeholder": "Casa, Carros, etc.",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "locSearch",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iRb",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iLs",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "chn",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "opnd",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "locSearchNa",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "submit",
+            "name": "go",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://1.classificadosmil.com.br/an-sl.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "locSearchGo",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iRb",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iLocSearch",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "iKey",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "lchn",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "lopnd",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://1.classificadosmil.com.br/an-sl.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "idRubro",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "cambio",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": "provincias",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": "localidades",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": []
+  }
+}

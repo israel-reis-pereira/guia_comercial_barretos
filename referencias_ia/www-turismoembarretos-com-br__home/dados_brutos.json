@@ -1,0 +1,1008 @@
+{
+  "url": "https://www.turismoembarretos.com.br/",
+  "titulo": "Turismo em Barretos | O portal turístico de Barretos - SP",
+  "capturadoEm": "2026-12-08T22:17:26.085636+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(32, 38, 51)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 6952
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Montserrat, Inter, ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "89.6px",
+      "fontWeight": "800",
+      "lineHeight": "87.808px",
+      "letterSpacing": "-4.032px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "28px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 680,
+      "height": 263
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(27, 45, 88)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Montserrat, Inter, ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "48px",
+      "fontWeight": "800",
+      "lineHeight": "60px",
+      "letterSpacing": "-2.16px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "12px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 736,
+      "height": 120
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(27, 45, 88)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Montserrat, Inter, ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "20px",
+      "fontWeight": "800",
+      "lineHeight": "28px",
+      "letterSpacing": "-0.9px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 387,
+      "height": 28
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.75)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "32px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "28px 0px 0px",
+      "display": "block",
+      "maxWidth": "576px",
+      "width": 576,
+      "height": 64
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(32, 38, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 129,
+      "height": 48
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(27, 45, 88)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "18.4px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "inline-flex",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(32, 38, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 966,
+      "height": 34
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(32, 38, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 6398
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(27, 45, 88)",
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 477
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(32, 38, 51)",
+      "oklch(0.446 0.043 257.281)",
+      "rgb(27, 45, 88)",
+      "rgb(255, 255, 255)",
+      "oklch(0.901 0.076 70.697)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.75)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.55)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+      "rgb(255, 101, 0)",
+      "oklch(0.704 0.04 256.788)",
+      "oklch(0.837 0.128 66.29)",
+      "rgb(36, 99, 235)",
+      "oklch(0.554 0.046 257.417)",
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.9)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.65)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.45)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.25)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "oklch(0.97 0.014 254.604)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+      "rgb(255, 101, 0)",
+      "oklab(0.837 0.0514698 0.117196 / 0.35)",
+      "oklch(0.984 0.003 247.858)",
+      "rgb(36, 99, 235)",
+      "rgb(27, 45, 88)"
+    ],
+    "fontes": [
+      "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "Montserrat, Inter, ui-sans-serif, system-ui, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "sticky top-0 z-40 w-full border-b border-slate-200/80 bg-white/95 shadow-sm backdrop-blur-md",
+        "ariaLabel": null,
+        "texto": "Início Conheça Barretos Pontos Turísticos Barretos MobTur Onde Ficar Onde Comer Guia Comercial Notícias e Eventos Contato"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "hidden items-center gap-1 xl:flex",
+        "ariaLabel": "Menu principal",
+        "texto": "Início Conheça Barretos Pontos Turísticos Barretos MobTur Onde Ficar Onde Comer Guia Comercial Notícias e Eventos Contato"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": null,
+        "classes": "flex-1",
+        "ariaLabel": null,
+        "texto": "BARRETOS · SÃO PAULO Barretos, turismo o ano inteiro! Uma cidade de histórias, encontros e experiências. Encontre o melhor de Barretos para montar uma viagem do seu jeito. Comece a"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "relative min-h-[75vh] overflow-hidden bg-[#1B2D58] text-white lg:min-h-[82vh]",
+        "ariaLabel": null,
+        "texto": "BARRETOS · SÃO PAULO Barretos, turismo o ano inteiro! Uma cidade de histórias, encontros e experiências. Encontre o melhor de Barretos para montar uma viagem do seu jeito. Comece a"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "py-20 sm:py-24 lg:py-28 bg-white",
+        "ariaLabel": null,
+        "texto": "IDENTIDADE DE BARRETOS SP INTERIOR PAULISTA CONHEÇA BARRETOS Tradição que se transforma em experiência Barretos combina cultura sertaneja, rodeio, sabores do interior e a hospitali"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "py-20 sm:py-24 lg:py-28 bg-[#F2F5FA]",
+        "ariaLabel": null,
+        "texto": "ATRATIVOS Lugares que contam a nossa história Do centro da cidade às paisagens do entorno, cada parada revela um jeito de viver Barretos. Ver todos IMAGEM EM BREVE Parque das Festa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE Parque das Festas e do Rodeio Espaço que concentra os grandes eventos da cidade e recebe visitantes em época de festa. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE Centro Histórico e Praça Central Caminhada pelas ruas centrais, pelo comércio tradicional e pelos pontos de encontro da cidade. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE Museu e Espaço Cultural Acervo e exposições que contam a história da cidade, do rodeio e da cultura sertaneja. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "py-20 sm:py-24 lg:py-28 bg-[#1B2D58] text-white",
+        "ariaLabel": null,
+        "texto": "BARRETOS MOBTUR Escolha o seu próximo roteiro Experiências pensadas para você conhecer a cidade com tempo, contexto e boas histórias. Todos os passeios RELIGIOSO RELIGIOSO Turismo "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group overflow-hidden rounded-2xl bg-white text-[#1B2D58] shadow-xl",
+        "ariaLabel": null,
+        "texto": "RELIGIOSO RELIGIOSO Turismo Religioso Um roteiro voltado à fé, à tradição e aos espaços religiosos marcantes da cidade. 2 horas Detalhes →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group overflow-hidden rounded-2xl bg-white text-[#1B2D58] shadow-xl",
+        "ariaLabel": null,
+        "texto": "HISTÓRIA E CULTURA HISTÓRIA E CULTURA Turismo Histórico Descubra a história de Barretos, seus marcos urbanos e a formação cultural do município. 2 horas Detalhes →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group overflow-hidden rounded-2xl bg-white text-[#1B2D58] shadow-xl",
+        "ariaLabel": null,
+        "texto": "CAMPO E EXPERIÊNCIAS CAMPO E EXPERIÊNCIAS Turismo Rural Viva experiências ligadas ao interior, ao campo e às tradições rurais da região. 3 horas Detalhes →"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "py-20 sm:py-24 lg:py-28 bg-white",
+        "ariaLabel": null,
+        "texto": "PLANEJE SUA VISITA Tudo o que você precisa em um só lugar Hospedagem, gastronomia e comércio local para deixar sua experiência ainda mais completa. Onde ficar IMAGEM EM BREVE HOSPE"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE HOSPEDAGEM Hotel no Centro (exemplo) Hospedagem próxima ao comércio e aos principais acessos da cidade. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE HOSPEDAGEM Pousada na Entrada da Cidade (exemplo) Opção aconchegante para quem chega pelas rodovias de acesso. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE GASTRONOMIA Churrascaria (exemplo) Carnes na brasa e o tradicional churrasco do interior paulista. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE GASTRONOMIA Restaurante de Comida Caseira (exemplo) Pratos do dia, cozinha mineira e receitas do interior. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE COMÉRCIO Artesanato Sertanejo (exemplo) Peças feitas à mão, trabalhos em couro, madeira e tecido. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+        "ariaLabel": null,
+        "texto": "IMAGEM EM BREVE COMÉRCIO Atelier de Cultura Country (exemplo) Botos, chapéus, acessórios e vestuário da cultura sertaneja. LINK EXTERNO A DEFINIR"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "py-20 sm:py-24 lg:py-28 bg-[#F2F5FA]",
+        "ariaLabel": null,
+        "texto": "NOTÍCIAS E EVENTOS A cidade está acontecendo Acompanhe as novidades e os encontros que movimentam Barretos. Ver tudo TURISMO 18/11/2026 Parque do Peão abre temporada de Natal com i"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg",
+        "ariaLabel": null,
+        "texto": "TURISMO 18/11/2026 Parque do Peão abre temporada de Natal com iluminação especial, chegada do Papai Noel e queima de fogos Inauguração reuniu famílias na noite de domingo (15), com"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg",
+        "ariaLabel": null,
+        "texto": "AGENDA 11/04/2026 Barretão 2026 terá Matheus & Kauan na abertura da 71ª edição Dupla está confirmada na programação musical do dia 20 de agosto, no Palco do Estádio de Rodeios"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "mt-auto bg-[#1B2D58] text-white",
+        "ariaLabel": null,
+        "texto": "Turismo em Barretos PORTAL TURÍSTICO Descubra a cultura, os sabores, as experiências e a hospitalidade que fazem de Barretos um destino especial no interior paulista. NAVEGAÇÃO Iní"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Barretos, turismo o ano inteiro!"
+      },
+      {
+        "tag": "h2",
+        "texto": "Tradição que se transforma em experiência"
+      },
+      {
+        "tag": "h2",
+        "texto": "Lugares que contam a nossa história"
+      },
+      {
+        "tag": "h3",
+        "texto": "Parque das Festas e do Rodeio"
+      },
+      {
+        "tag": "h3",
+        "texto": "Centro Histórico e Praça Central"
+      },
+      {
+        "tag": "h3",
+        "texto": "Museu e Espaço Cultural"
+      },
+      {
+        "tag": "h2",
+        "texto": "Escolha o seu próximo roteiro"
+      },
+      {
+        "tag": "h3",
+        "texto": "Turismo Religioso"
+      },
+      {
+        "tag": "h3",
+        "texto": "Turismo Histórico"
+      },
+      {
+        "tag": "h3",
+        "texto": "Turismo Rural"
+      },
+      {
+        "tag": "h2",
+        "texto": "Tudo o que você precisa em um só lugar"
+      },
+      {
+        "tag": "h3",
+        "texto": "Onde ficar"
+      },
+      {
+        "tag": "h3",
+        "texto": "Hotel no Centro (exemplo)"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pousada na Entrada da Cidade (exemplo)"
+      },
+      {
+        "tag": "h3",
+        "texto": "Onde comer"
+      },
+      {
+        "tag": "h3",
+        "texto": "Churrascaria (exemplo)"
+      },
+      {
+        "tag": "h3",
+        "texto": "Restaurante de Comida Caseira (exemplo)"
+      },
+      {
+        "tag": "h3",
+        "texto": "Guia comercial"
+      },
+      {
+        "tag": "h3",
+        "texto": "Artesanato Sertanejo (exemplo)"
+      },
+      {
+        "tag": "h3",
+        "texto": "Atelier de Cultura Country (exemplo)"
+      },
+      {
+        "tag": "h2",
+        "texto": "A cidade está acontecendo"
+      },
+      {
+        "tag": "h3",
+        "texto": "Parque do Peão abre temporada de Natal com iluminação especial, chegada do Papai Noel e queima de fogos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Barretão 2026 terá Matheus & Kauan na abertura da 71ª edição"
+      }
+    ],
+    "links": [
+      {
+        "texto": "",
+        "href": "https://www.turismoembarretos.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Início",
+        "href": "https://www.turismoembarretos.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conheça Barretos",
+        "href": "https://www.turismoembarretos.com.br/conheca-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pontos Turísticos",
+        "href": "https://www.turismoembarretos.com.br/pontos-turisticos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos MobTur",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Ficar",
+        "href": "https://www.turismoembarretos.com.br/onde-ficar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Comer",
+        "href": "https://www.turismoembarretos.com.br/onde-comer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guia Comercial",
+        "href": "https://www.turismoembarretos.com.br/guia-comercial",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notícias e Eventos",
+        "href": "https://www.turismoembarretos.com.br/noticias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://www.turismoembarretos.com.br/contato",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Comece a explorar",
+        "href": "https://www.turismoembarretos.com.br/conheca-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver experiências",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conheça a cidade",
+        "href": "https://www.turismoembarretos.com.br/conheca-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver todos",
+        "href": "https://www.turismoembarretos.com.br/pontos-turisticos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Todos os passeios",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "RELIGIOSO",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Detalhes →",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "HISTÓRIA E CULTURA",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-historico",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Detalhes →",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-historico",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "CAMPO E EXPERIÊNCIAS",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-rural",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Detalhes →",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-rural",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver tudo",
+        "href": "https://www.turismoembarretos.com.br/noticias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "TURISMO 18/11/2026 Parque do Peão abre temporada de Natal com iluminação especial, chegada do Papai Noel e queima de fogos Inauguração reuniu famílias na noite ",
+        "href": "https://www.turismoembarretos.com.br/noticias/parque-do-peao-abre-temporada-de-natal-com-iluminacao-especial-chegada-do-papai-noel-e-queima-de-fogos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "AGENDA 11/04/2026 Barretão 2026 terá Matheus & Kauan na abertura da 71ª edição Dupla está confirmada na programação musical do dia 20 de agosto, no Palco do Est",
+        "href": "https://www.turismoembarretos.com.br/noticias/dupla-esta-confirmada-na-programacao-musical-do-dia-20-de-agosto-no-palco-do-estadio-de-rodeios",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver agenda completa",
+        "href": "https://www.turismoembarretos.com.br/noticias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Início",
+        "href": "https://www.turismoembarretos.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conheça Barretos",
+        "href": "https://www.turismoembarretos.com.br/conheca-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pontos Turísticos",
+        "href": "https://www.turismoembarretos.com.br/pontos-turisticos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos MobTur",
+        "href": "https://www.turismoembarretos.com.br/barretos-mobtur",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Ficar",
+        "href": "https://www.turismoembarretos.com.br/onde-ficar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Comer",
+        "href": "https://www.turismoembarretos.com.br/onde-comer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Painel Administrativo",
+        "href": "https://www.turismoembarretos.com.br/admin",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Instagram",
+        "href": "https://www.turismoembarretos.com.br/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Facebook",
+        "href": "https://www.turismoembarretos.com.br/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "YouTube",
+        "href": "https://www.turismoembarretos.com.br/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Desenvolvido por Made in Barretos",
+        "href": "https://madeinbarretos.com.br/",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    ],
+    "formularios": [],
+    "blocosRepetitivos": [
+      {
+        "seletor": "article",
+        "quantidadeDetectada": 14,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+            "texto": "IMAGEM EM BREVE Parque das Festas e do Rodeio Espaço que concentra os grandes eventos da cidade e recebe visitantes em época de festa. LINK EXTERNO A DEFINIR",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+            "texto": "IMAGEM EM BREVE Centro Histórico e Praça Central Caminhada pelas ruas centrais, pelo comércio tradicional e pelos pontos de encontro da cidade. LINK EXTERNO A DEFINIR",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+            "texto": "IMAGEM EM BREVE Museu e Espaço Cultural Acervo e exposições que contam a história da cidade, do rodeio e da cultura sertaneja. LINK EXTERNO A DEFINIR",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group overflow-hidden rounded-2xl bg-white text-[#1B2D58] shadow-xl",
+            "texto": "RELIGIOSO RELIGIOSO Turismo Religioso Um roteiro voltado à fé, à tradição e aos espaços religiosos marcantes da cidade. 2 horas Detalhes →",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group overflow-hidden rounded-2xl bg-white text-[#1B2D58] shadow-xl",
+            "texto": "HISTÓRIA E CULTURA HISTÓRIA E CULTURA Turismo Histórico Descubra a história de Barretos, seus marcos urbanos e a formação cultural do município. 2 horas Detalhes →",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group overflow-hidden rounded-2xl bg-white text-[#1B2D58] shadow-xl",
+            "texto": "CAMPO E EXPERIÊNCIAS CAMPO E EXPERIÊNCIAS Turismo Rural Viva experiências ligadas ao interior, ao campo e às tradições rurais da região. 3 horas Detalhes →",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+            "texto": "IMAGEM EM BREVE HOSPEDAGEM Hotel no Centro (exemplo) Hospedagem próxima ao comércio e aos principais acessos da cidade. LINK EXTERNO A DEFINIR",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+            "texto": "IMAGEM EM BREVE HOSPEDAGEM Pousada na Entrada da Cidade (exemplo) Opção aconchegante para quem chega pelas rodovias de acesso. LINK EXTERNO A DEFINIR",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+            "texto": "IMAGEM EM BREVE GASTRONOMIA Churrascaria (exemplo) Carnes na brasa e o tradicional churrasco do interior paulista. LINK EXTERNO A DEFINIR",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl",
+            "texto": "IMAGEM EM BREVE GASTRONOMIA Restaurante de Comida Caseira (exemplo) Pratos do dia, cozinha mineira e receitas do interior. LINK EXTERNO A DEFINIR",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 72,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "mx-auto flex min-h-[4.75rem] w-full max-w-[1440px] items-center justify-between gap-6 px-5 sm:px-8 lg:px-10",
+            "texto": "Início Conheça Barretos Pontos Turísticos Barretos MobTur Onde Ficar Onde Comer Guia Comercial Notícias e Eventos Contato",
+            "imagens": 1,
+            "links": 10,
+            "botoes": 1
+          },
+          {
+            "tag": "a",
+            "classes": "flex min-w-0 items-center gap-3 active",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "nav",
+            "classes": "hidden items-center gap-1 xl:flex",
+            "texto": "Início Conheça Barretos Pontos Turísticos Barretos MobTur Onde Ficar Onde Comer Guia Comercial Notícias e Eventos Contato",
+            "imagens": 0,
+            "links": 9,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-[#1B2D58] transition hover:bg-blue-50",
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-10 relative grid min-h-[75vh] items-center gap-10 py-16 lg:min-h-[82vh] lg:grid-cols-[1.05fr_.95fr] lg:gap-16 lg:py-20",
+            "texto": "BARRETOS · SÃO PAULO Barretos, turismo o ano inteiro! Uma cidade de histórias, encontros e experiências. Encontre o melhor de Barretos para montar uma viagem do seu jeito. Comece a explorar Ver experiências 9+ formas de ",
+            "imagens": 1,
+            "links": 2,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-orange-200",
+            "texto": "BARRETOS · SÃO PAULO",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-13 rounded-xl bg-[#FF6500] px-6 font-bold text-white shadow-xl shadow-orange-950/20 hover:bg-orange-500",
+            "texto": "Comece a explorar",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border shadow-sm h-13 rounded-xl border-white/30 bg-transparent px-6 font-bold text-white hover:bg-white/10 hover:text-white",
+            "texto": "Ver experiências",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "relative mx-auto flex min-h-[22rem] w-full max-w-lg items-end justify-center lg:min-h-[34rem]",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "grid items-center gap-12 lg:grid-cols-[.85fr_1.15fr] lg:gap-20",
+            "texto": "IDENTIDADE DE BARRETOS SP INTERIOR PAULISTA CONHEÇA BARRETOS Tradição que se transforma em experiência Barretos combina cultura sertaneja, rodeio, sabores do interior e a hospitalidade de quem sabe receber. Barretos fica",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='grid'] > *",
+        "quantidadeDetectada": 40,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "relative z-10 max-w-3xl",
+            "texto": "BARRETOS · SÃO PAULO Barretos, turismo o ano inteiro! Uma cidade de histórias, encontros e experiências. Encontre o melhor de Barretos para montar uma viagem do seu jeito. Comece a explorar Ver experiências 9+ formas de ",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "",
+            "texto": "9+ formas de explorar",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "",
+            "texto": "365 dias de hospitalidade",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "",
+            "texto": "1 cidade para descobrir",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "relative mx-auto flex min-h-[22rem] w-full max-w-lg items-end justify-center lg:min-h-[34rem]",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "relative",
+            "texto": "IDENTIDADE DE BARRETOS SP INTERIOR PAULISTA",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "",
+            "texto": "CONHEÇA BARRETOS Tradição que se transforma em experiência Barretos combina cultura sertaneja, rodeio, sabores do interior e a hospitalidade de quem sabe receber. Barretos fica no interior do estado de São Paulo e é reco",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "rounded-xl border-l-4 border-[#FF6500] bg-slate-50 p-4",
+            "texto": "Cultura sertaneja Música, moda de viola e a identidade do interior paulista estão presentes na cidade o ano todo.",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "rounded-xl border-l-4 border-[#FF6500] bg-slate-50 p-4",
+            "texto": "Tradição do rodeio O rodeio é a maior referência cultural de Barretos e, na temporada de festas, atrai visitantes de todo o país.",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "rounded-xl border-l-4 border-[#FF6500] bg-slate-50 p-4",
+            "texto": "Gastronomia do interior Churrascarias, restaurantes de comida caseira, bares e cafeterias formam a mesa da cidade.",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

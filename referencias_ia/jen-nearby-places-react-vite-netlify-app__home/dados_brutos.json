@@ -1,0 +1,290 @@
+{
+  "url": "https://jen-nearby-places-react-vite.netlify.app/",
+  "titulo": "Find Nearby",
+  "capturadoEm": "2026-12-08T22:44:50.386521+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Verdana, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 900
+    },
+    "h1": {
+      "encontrado": false
+    },
+    "h2": {
+      "encontrado": false
+    },
+    "h3": {
+      "encontrado": false
+    },
+    "p": {
+      "encontrado": false
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "\"Lucida Console\", Monaco, monospace",
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "lineHeight": "30px",
+      "letterSpacing": "normal",
+      "borderRadius": "2px 2px 0px 0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 30,
+      "height": 30
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(243, 244, 246)",
+      "fontFamily": "Verdana, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "9999px",
+      "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+      "padding": "8px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 40,
+      "height": 40
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Verdana, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px 224px",
+      "margin": "0px 40px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 913,
+      "height": 80
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Verdana, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 900
+    },
+    "footer": {
+      "encontrado": false
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(0, 0, 0)",
+      "rgb(51, 51, 51)",
+      "rgb(0, 120, 168)",
+      "rgb(17, 24, 39)"
+    ],
+    "coresFundo": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(221, 221, 221)",
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0.8)",
+      "rgb(243, 244, 246)"
+    ],
+    "fontes": [
+      "Verdana, sans-serif",
+      "\"Helvetica Neue\", Arial, Helvetica, sans-serif",
+      "\"Lucida Console\", Monaco, monospace"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "main",
+        "role": null,
+        "id": null,
+        "classes": "min-h-screen min-w-screen flex",
+        "ariaLabel": null,
+        "texto": "+ − + − Leaflet | © OpenStreetMap contributors Restaurants Libraries Animals Cannot get places data, please try again later"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "fixed top-2 w-content mx-10 h-20 flex space-x-4 items-center box-border px-8 lg:px-56 place-content-start",
+        "ariaLabel": null,
+        "texto": "Restaurants Libraries Animals"
+      }
+    ],
+    "titulos": [],
+    "links": [
+      {
+        "texto": "+",
+        "href": "https://jen-nearby-places-react-vite.netlify.app/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "−",
+        "href": "https://jen-nearby-places-react-vite.netlify.app/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "+",
+        "href": "https://jen-nearby-places-react-vite.netlify.app/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "−",
+        "href": "https://jen-nearby-places-react-vite.netlify.app/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Leaflet",
+        "href": "https://leafletjs.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "OpenStreetMap",
+        "href": "https://www.openstreetmap.org/copyright",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 12,
+        "amostra": [
+          {
+            "tag": "button",
+            "classes": "w-10 aspect-square flex items-center place-content-center bg-gray-100 p-2 rounded-full shadow-lg",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "w-10 aspect-square flex items-center place-content-center bg-gray-100 p-2 rounded-full shadow-lg",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "nav",
+            "classes": "fixed top-2 w-content mx-10 h-20 flex space-x-4 items-center box-border px-8 lg:px-56 place-content-start",
+            "texto": "Restaurants Libraries Animals",
+            "imagens": 3,
+            "links": 0,
+            "botoes": 3
+          },
+          {
+            "tag": "button",
+            "classes": "text-gray-900 w-fit shadow-lg flex space-x-1 items-center bg-gray-100 border border-gray-300 focus:outline-none hover:bg-gray-100 focus:ring-4 focus:ring-gray-200 font-medium rounded-full text-sm px-5 py-2.5 dark:bg-gray-800 dark:text-white dark:border-gray-600 dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700",
+            "texto": "Restaurants",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "flex items-center place-content-center w-4 md:w-8",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "hidden md:flex items-center place-content-center text-sm",
+            "texto": "Restaurants",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "text-gray-900 w-fit shadow-lg flex space-x-1 items-center bg-gray-100 border border-gray-300 focus:outline-none hover:bg-gray-100 focus:ring-4 focus:ring-gray-200 font-medium rounded-full text-sm px-5 py-2.5 dark:bg-gray-800 dark:text-white dark:border-gray-600 dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700",
+            "texto": "Libraries",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "flex items-center place-content-center w-4 md:w-8",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "hidden md:flex items-center place-content-center text-sm",
+            "texto": "Libraries",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "text-gray-900 w-fit shadow-lg flex space-x-1 items-center bg-gray-100 border border-gray-300 focus:outline-none hover:bg-gray-100 focus:ring-4 focus:ring-gray-200 font-medium rounded-full text-sm px-5 py-2.5 dark:bg-gray-800 dark:text-white dark:border-gray-600 dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700",
+            "texto": "Animals",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

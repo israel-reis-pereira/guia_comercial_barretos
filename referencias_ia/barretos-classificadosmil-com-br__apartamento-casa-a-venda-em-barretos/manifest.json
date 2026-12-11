@@ -1,0 +1,14 @@
+{
+  "url": "https://barretos.classificadosmil.com.br/apartamento-casa-a-venda-em-barretos",
+  "titulo": "Apartamento - Casa à venda em Barretos",
+  "capturadoEm": "2026-12-08T22:27:46.226813+00:00",
+  "pasta": "referencias_ia\\barretos-classificadosmil-com-br__apartamento-casa-a-venda-em-barretos",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

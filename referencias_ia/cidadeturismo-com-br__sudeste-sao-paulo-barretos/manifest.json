@@ -1,0 +1,14 @@
+{
+  "url": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos",
+  "titulo": "O que fazer em Barretos (SP): pontos turísticos e dicas",
+  "capturadoEm": "2026-12-08T22:33:30.399412+00:00",
+  "pasta": "referencias_ia\\cidadeturismo-com-br__sudeste-sao-paulo-barretos",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

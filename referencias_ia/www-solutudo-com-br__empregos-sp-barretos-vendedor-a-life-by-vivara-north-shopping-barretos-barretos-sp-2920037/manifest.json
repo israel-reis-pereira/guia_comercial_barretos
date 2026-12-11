@@ -1,0 +1,14 @@
+{
+  "url": "https://www.solutudo.com.br/empregos/sp/barretos/vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+  "titulo": "Vaga de emprego para Vendedor (A) Life By Vivara - North Shopping Barretos - Barretos/SP em Barretos, SP | Solutudo Brasil",
+  "capturadoEm": "2026-12-09T14:04:13.094932+00:00",
+  "pasta": "referencias_ia\\www-solutudo-com-br__empregos-sp-barretos-vendedor-a-life-by-vivara-north-shopping-barretos-barretos-sp-2920037",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

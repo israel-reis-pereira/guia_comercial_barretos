@@ -1,0 +1,2066 @@
+{
+  "url": "https://www.leipzig.de/",
+  "titulo": "Startseite leipzig.de - Stadt Leipzig",
+  "capturadoEm": "2026-12-09T14:08:39.624132+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "25.2px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 8510
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "56px",
+      "fontWeight": "500",
+      "lineHeight": "64.4px",
+      "letterSpacing": "-0.56px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "-1px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1,
+      "height": 1
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "32px",
+      "fontWeight": "500",
+      "lineHeight": "38.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 32px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1248,
+      "height": 38
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "600",
+      "lineHeight": "31.2px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px 12px 0px 0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 482,
+      "height": 31
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(109, 109, 109)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "22.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 16px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(14, 58, 182)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "25.2px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "-1px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1,
+      "height": 1
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgba(0, 0, 0, 0.8)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "20.8px",
+      "letterSpacing": "0.12px",
+      "borderRadius": "32px",
+      "boxShadow": "none",
+      "padding": "8px 16px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 110,
+      "height": 37
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "25.2px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 85
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "25.2px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 7712
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Leipzig Sans\", sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "25.2px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "64px 0px",
+      "margin": "128px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 560
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(0, 0, 0)",
+      "rgb(14, 58, 182)",
+      "rgba(0, 0, 0, 0.8)",
+      "rgb(109, 109, 109)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 229, 0)",
+      "rgb(195, 231, 255)"
+    ],
+    "fontes": [
+      "\"Leipzig Sans\", sans-serif",
+      "\"Material Symbols Sharp\", sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": "header",
+        "classes": "sticky-top bg-white",
+        "ariaLabel": null,
+        "texto": "language Sprachauswahl DE keyboard_arrow_down search Suche Service-Portal arrow_forward menu Menü"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": "nav-main",
+        "classes": "navbar",
+        "ariaLabel": "Sprache, Suche, Menü",
+        "texto": "language Sprachauswahl DE keyboard_arrow_down search Suche Service-Portal arrow_forward menu Menü"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "frame-type-leipzigsite_pillenleiste frame-layout-0",
+        "ariaLabel": "Häufig aufgerufen",
+        "texto": "Häufig aufgerufen Bürgerbüros Veranstaltungen Karriere Wartezeiten Bürgerbüros Baustellen Ämtertermine Leipziger Weihnachtsmarkt"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "navigation-menu-main js-multi-menu multi-menu",
+        "ariaLabel": "Hauptmenü",
+        "texto": "Service-Portal chevron_forward Leben in Leipzig chevron_forward Kultur und Freizeit chevron_forward Wirtschaft chevron_forward Leipzig-Strategie chevron_forward Rathaus chevron_for"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": "page",
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "volume_up Vorlesen local_library In Leichter Sprache lesen Wie können wir Ihnen helfen? search Suche starten arrow_forward Service und Ämter Bürgerbüros Karriere Ämtertermine Veran"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "volume_up Vorlesen local_library In Leichter Sprache lesen Wie können wir Ihnen helfen? search Suche starten arrow_forward Service und Ämter Bürgerbüros Karriere Ämtertermine Veran"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Barrierefreiheitsfunktion",
+        "texto": "volume_up Vorlesen local_library In Leichter Sprache lesen"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "frame-type-leipzigsite_pillenleiste frame-layout-0",
+        "ariaLabel": "Pillen",
+        "texto": "Service und Ämter Bürgerbüros Karriere Ämtertermine Veranstaltungskalender Amtsblatt Baustellen Leipziger Weihnachtsmarkt"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c388836",
+        "classes": "container frame frame-default frame-type-header frame-layout-0",
+        "ariaLabel": null,
+        "texto": "Nachrichten, Informationen und Dienstleistungen für die Stadt Leipzig auf leipzig.de"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c365518",
+        "classes": "container frame frame-default frame-type-news_newsliststicky frame-layout-0",
+        "ariaLabel": null,
+        "texto": "Aktuelles Leipziger Weihnachtsmarkt 2026arrow_forward Nach einem Jahr der Vorbereitung öffnen sich vom 24. November bis 23. Dezember wieder die Tore des Leipziger Weihnachtsmarktes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox teaserbox-first-news mb-8 mb-md-10 mb-lg-11 mb-xl-12",
+        "ariaLabel": null,
+        "texto": "Leipziger Weihnachtsmarkt 2026arrow_forward Nach einem Jahr der Vorbereitung öffnen sich vom 24. November bis 23. Dezember wieder die Tore des Leipziger Weihnachtsmarktes. Zwei wei"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Tomasz Różycki erhält Leipziger Buchpreis zur Europäischen Verständigung 2027arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Stadt veröffentlicht Gutachten zum Zwangsarbeiterlager in Kamenzer Straßearrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Ehemaliges Krankenhaus in Friesenstraße in Lindenau soll Gymnasium werdenarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Mit gutem Vorsatz ins neue Jahr: Veranstaltungsreihe berät zu Ehrenamtarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Verkaufsoffener Sonntag am 13. Dezember 2026 in der Leipziger Innenstadtarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Richtfest für Sporthalle in der Ratzelstraßearrow_forward"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c365521",
+        "classes": "container frame frame-default frame-type-news_newsliststicky frame-layout-0",
+        "ariaLabel": null,
+        "texto": "Weitere Meldungen Zwei Games-Start-ups erhalten Leipziger Start-up Preis 2026arrow_forward Leipzig nimmt nächste Hürde auf dem Weg zur UNESCO City of Musicarrow_forward 27. Benefiz"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Zwei Games-Start-ups erhalten Leipziger Start-up Preis 2026arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Leipzig nimmt nächste Hürde auf dem Weg zur UNESCO City of Musicarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "27. Benefizgala für den „Elternhilfe für krebskranke Kinder Leipzig e.V.“arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Reihe „Architektur im Film“ zeigt Essay über Baumaterial Steinarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Umweltinformationszentrum: Beratung zum energiesparenden Bauen und Sanierenarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Bebauungsplan 433, Stadtquartier östlich Bremer Straße: Veröffentlichung des Planentwurfs arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Leipziger Amtsblatt 22/2026arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Ausstellung im Bach-Museum: Johann Christian Bach - Der Kosmopolitarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "96.000 liebevolle Stricksachen in 14 Jahren: Stadt Leipzig dankt Strickomisarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Kulturamt: Vorstellung des Stipendienjahrgangs 2026arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Architekturpreis 2027: Ausstellung und Onlineabstimmung über Publikumspreisarrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Städtische Webseite Spitzenreiter bei digitaler Barrierefreiheitarrow_forward"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c365526",
+        "classes": "container frame frame-default frame-type-list frame-listtype-calendarize_list frame-layout-0",
+        "ariaLabel": null,
+        "texto": "Veranstaltungen Höhepunkte Heute arrow_forward Morgen arrow_forward Wochenende arrow_forward Leipziger Weihnachtsmarkt 2026 arrow_forward 24.11.2026 – 23.12.2026 Leipziger Innensta"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c418078",
+        "classes": "frame",
+        "ariaLabel": null,
+        "texto": "Weihnachten in Leipzig Leipziger Weihnachtsmarkt 2026arrow_forward Thema Große Erzgebirgische Bergparadearrow_forward Veranstaltung 19.12.2026 · 16:00 Uhr · Leipziger Innenstadt We"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c388838",
+        "classes": "container frame frame-default frame-type-leipzigsite_servicethemenblock frame-layout-0 ",
+        "ariaLabel": null,
+        "texto": "Häufig aufgerufene Service-Themen Kfz-Zulassung arrow_forward Wohnung an- oder ummelden arrow_forward Personalausweis arrow_forward Heiraten arrow_forward Elternexpress arrow_forwa"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c415450",
+        "classes": "frame",
+        "ariaLabel": null,
+        "texto": "Oberbürgermeisterwahl 2027 Kandidierende / Wahlvorschlägearrow_forward Thema Wahlvorschlag unterstützen / Unterstützungsunterschrift leisten (Kommunalwahlen)arrow_forward Dienstlei"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c365535",
+        "classes": "container frame frame-custom-101 frame-type-container-content frame-layout-0",
+        "ariaLabel": null,
+        "texto": "Aktuelle Themen Doppelhaushalt 2027/2028 arrow_forward Hilfe bei Obdachlosigkeit arrow_forward Betreten von Eisflächen arrow_forward Wegweiser zu barrierefreien Orten arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "c404227",
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Doppelhaushalt 2027/2028 arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "c384273",
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Hilfe bei Obdachlosigkeit arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "c416051",
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Betreten von Eisflächen arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "c405502",
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Wegweiser zu barrierefreien Orten arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "c365534",
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Parkbogen Ost – von Bahnflächen zum grünen Aktivband arrow_forward"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "c365532",
+        "classes": "col teaserbox",
+        "ariaLabel": null,
+        "texto": "Aktuelle und geplante Großbaustellen arrow_forward"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "c405801",
+        "classes": "fullwidth teaserfocus-shape frame bg-theme-tint d-flex flex-column flex-lg-row",
+        "ariaLabel": null,
+        "texto": "Stadtbezirksbudget 2027 Antragstellungen für Projekte und Vorschläge aus dem Stadtbezirksbudget sind ab sofort möglich. Infos ansehen und Anträge stellen arrow_forward"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "footer py-11 mt-12 mt-xl-14 border-top",
+        "ariaLabel": null,
+        "texto": "Service-Portal arrow_forward Aktuelles arrow_forward Veranstaltungen arrow_forward Mein Stadtteil arrow_forward Karriere arrow_forward Tourismus arrow_forward Presse arrow_forward "
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "footer-navigation",
+        "ariaLabel": "Services und Hilfe",
+        "texto": "Service-Portal arrow_forward Aktuelles arrow_forward Veranstaltungen arrow_forward Mein Stadtteil arrow_forward Karriere arrow_forward Tourismus arrow_forward Presse arrow_forward "
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "footer-navigation-service mb-lg-6 mb-xl-0",
+        "ariaLabel": "Rechtliche Hinweise und Infos",
+        "texto": "Impressum Datenschutzerklärung Barrierefreiheit Kontakt Newsletter"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Nachrichten, Informationen und Dienstleistungen für die Stadt Leipzig auf leipzig.de"
+      },
+      {
+        "tag": "h2",
+        "texto": "Aktuelles"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipziger Weihnachtsmarkt 2026arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Tomasz Różycki erhält Leipziger Buchpreis zur Europäischen Verständigung 2027arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Stadt veröffentlicht Gutachten zum Zwangsarbeiterlager in Kamenzer Straßearrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Ehemaliges Krankenhaus in Friesenstraße in Lindenau soll Gymnasium werdenarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Mit gutem Vorsatz ins neue Jahr: Veranstaltungsreihe berät zu Ehrenamtarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Verkaufsoffener Sonntag am 13. Dezember 2026 in der Leipziger Innenstadtarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Richtfest für Sporthalle in der Ratzelstraßearrow_forward"
+      },
+      {
+        "tag": "h2",
+        "texto": "Weitere Meldungen"
+      },
+      {
+        "tag": "h3",
+        "texto": "Zwei Games-Start-ups erhalten Leipziger Start-up Preis 2026arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipzig nimmt nächste Hürde auf dem Weg zur UNESCO City of Musicarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "27. Benefizgala für den „Elternhilfe für krebskranke Kinder Leipzig e.V.“arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Reihe „Architektur im Film“ zeigt Essay über Baumaterial Steinarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Umweltinformationszentrum: Beratung zum energiesparenden Bauen und Sanierenarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Bebauungsplan 433, Stadtquartier östlich Bremer Straße: Veröffentlichung des Planentwurfs arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipziger Amtsblatt 22/2026arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Ausstellung im Bach-Museum: Johann Christian Bach - Der Kosmopolitarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "96.000 liebevolle Stricksachen in 14 Jahren: Stadt Leipzig dankt Strickomisarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Kulturamt: Vorstellung des Stipendienjahrgangs 2026arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Architekturpreis 2027: Ausstellung und Onlineabstimmung über Publikumspreisarrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Städtische Webseite Spitzenreiter bei digitaler Barrierefreiheitarrow_forward"
+      },
+      {
+        "tag": "h2",
+        "texto": "Veranstaltungen Höhepunkte"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipziger Weihnachtsmarkt 2026 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Ausstellung zum Architekturpreis der Stadt Leipzig zur Förderung der Baukultur 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipziger Stipendienprogramm – der Jahrgang 2026 stellt sich vor arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Verkaufsoffener Sonntag arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Ratsversammlung arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Engagement. Impuls: Gute Vorsätze für ein engagiertes 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipziger Weihnachtscircus 2026 - Zirkus Aeros arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Große Erzgebirgische Bergparade arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Partner Pferd 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipziger Eistraum 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Winterrundgang der Spinnereigalerien 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Ratsversammlung arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Ratsversammlung Fortsetzung (bei Bedarf) arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "30. Jobmesse Leipzig arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Hereinspaziert! - Tag der offenen Tür des Gewandhausorchesters 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Haus-Garten-Freizeit 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Motorrad-Messe Leipzig 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Großer Leipziger Rosensonntagsumzug 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Ratsversammlung arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Ratsversammlung Fortsetzung (bei Bedarf) arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Mittelalterspektakel: Leipziger Umschlag 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipziger Eierlei - Internationale Ostereierbörse 2027 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "70. Fockeberglauf arrow_forward"
+      },
+      {
+        "tag": "h2",
+        "texto": "Weihnachten in Leipzig"
+      },
+      {
+        "tag": "h3",
+        "texto": "Leipziger Weihnachtsmarkt 2026arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Große Erzgebirgische Bergparadearrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Weihnachtsmärkte in Leipzigarrow_forward"
+      },
+      {
+        "tag": "h2",
+        "texto": "Häufig aufgerufene Service-Themen"
+      },
+      {
+        "tag": "h2",
+        "texto": "Oberbürgermeisterwahl 2027"
+      },
+      {
+        "tag": "h3",
+        "texto": "Kandidierende / Wahlvorschlägearrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Wahlvorschlag unterstützen / Unterstützungsunterschrift leisten (Kommunalwahlen)arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Informationen für Wahlhelferinnen und Wahlhelferarrow_forward"
+      },
+      {
+        "tag": "h2",
+        "texto": "Aktuelle Themen"
+      },
+      {
+        "tag": "h3",
+        "texto": "Doppelhaushalt 2027/2028 arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Hilfe bei Obdachlosigkeit arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Betreten von Eisflächen arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Wegweiser zu barrierefreien Orten arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Parkbogen Ost – von Bahnflächen zum grünen Aktivband arrow_forward"
+      },
+      {
+        "tag": "h3",
+        "texto": "Aktuelle und geplante Großbaustellen arrow_forward"
+      },
+      {
+        "tag": "h2",
+        "texto": "Stadtbezirksbudget 2027"
+      },
+      {
+        "tag": "h2",
+        "texto": "Newsletter"
+      },
+      {
+        "tag": "h2",
+        "texto": "Bürgertelefon"
+      }
+    ],
+    "links": [
+      {
+        "texto": "Zum Inhalt springen",
+        "href": "https://www.leipzig.de/#page",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.leipzig.de/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Deutsch",
+        "href": "javascript:Conword.translate('de');",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "English",
+        "href": "javascript:Conword.translate('en');",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Español",
+        "href": "javascript:Conword.translate('es');",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Français",
+        "href": "javascript:Conword.translate('fr');",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Русский",
+        "href": "javascript:Conword.translate('ru');",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Українська",
+        "href": "javascript:Conword.translate('uk');",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "العربية",
+        "href": "javascript:Conword.translate('ar');",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Service-Portal arrow_forward",
+        "href": "https://www.leipzig.de/service-portal",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bürgeramt",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bürgerbüros",
+        "href": "https://www.leipzig.de/service-portal/buergerbueros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Veranstaltungen",
+        "href": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Karriere",
+        "href": "https://karriere.leipzig.de/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Wartezeiten Bürgerbüros",
+        "href": "https://www.leipzig.de/service-portal/buergerbueros/wartezeiten",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Baustellen",
+        "href": "https://www.leipzig.de/leben-in-leipzig/verkehr/baustellenuebersicht",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ämtertermine",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Leipziger Weihnachtsmarkt",
+        "href": "https://www.leipzig.de/kultur-und-freizeit/einkaufen-und-ausgehen/maerkte/leipziger-weihnachtsmarkt",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "home",
+        "href": "https://www.leipzig.de/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Service-Portal",
+        "href": "https://www.leipzig.de/service-portal",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Leben in Leipzig",
+        "href": "https://www.leipzig.de/leben-in-leipzig",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Kultur und Freizeit",
+        "href": "https://www.leipzig.de/kultur-und-freizeit",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Wirtschaft",
+        "href": "https://www.leipzig.de/wirtschaft",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Leipzig-Strategie",
+        "href": "https://www.leipzig.de/leipzig-strategie",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rathaus",
+        "href": "https://www.leipzig.de/rathaus",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Service-Portal",
+        "href": "https://www.leipzig.de/service-portal",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ämtertermine online",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bürgertelefon",
+        "href": "https://www.leipzig.de/service-portal/buergertelefon",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bürgerbüros",
+        "href": "https://www.leipzig.de/service-portal/buergerbueros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Digitale Services",
+        "href": "https://www.leipzig.de/service-portal/digitale-services",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Themen und Lebenslagen",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fördermittelfinder",
+        "href": "https://www.leipzig.de/service-portal/foerdermittelfinder",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Formulare",
+        "href": "https://www.leipzig.de/service-portal/formulare",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Satzungen",
+        "href": "https://www.leipzig.de/service-portal/satzungen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ämtertermine online",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminanfrage Stadtkasse",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminanfrage-stadtkasse",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminvereinbarung Kfz-Zulassungsbehörde",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminvereinbarung-kfz-zulassungsbehoerde",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminvereinbarung Bauaktenarchiv",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminvereinbarung-bauaktenarchiv",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminanfrage im Sachgebiet Gewerbesteuer",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminanfrage-gewerbesteuer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminanfrage im Sachgebiet Grundsteuer",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminanfrage-grundsteuer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminanfrage im Bereich Hundesteuer",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminanfrage-hundesteuer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminanfrage im Bereich Vergnügungsteuer",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminanfrage-vergnuegungsteuer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminvereinbarung Schwerbehindertenrecht",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminvereinbarung-schwerbehindertenrecht",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminvereinbarung Wohngeld",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminvereinbarung-wohngeld",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Terminanfrage im Bereich Zweitwohnungsteuer",
+        "href": "https://www.leipzig.de/service-portal/aemtertermine-online/terminanfrage-zweitwohnungsteuer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bürgerbüros",
+        "href": "https://www.leipzig.de/service-portal/buergerbueros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Wartezeiten",
+        "href": "https://www.leipzig.de/service-portal/buergerbueros/wartezeiten",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Mobiler Bürgerservice",
+        "href": "https://www.leipzig.de/service-portal/buergerbueros/mobiler-buergerservice",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Digitale Services",
+        "href": "https://www.leipzig.de/service-portal/digitale-services",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Leipzig App",
+        "href": "https://www.leipzig.de/service-portal/digitale-services/leipzig-app",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Online-Ausweisfunktion (eID)",
+        "href": "https://www.leipzig.de/service-portal/digitale-services/online-ausweisfunktion-eid",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Themen und Lebenslagen",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notfall und Notrufe",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/notfall",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Heiraten",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/heiraten",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Geburt",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/geburt",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Kfz-Zulassung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/kfz-zulassung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ausländer- und Staatsangehörigkeitsrecht",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Willkommenspaket",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/willkommenspaket",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sicherheit und Ordnung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Abfall und Sauberkeit",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/abfall-und-sauberkeit",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sterbefall",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sterbefall",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Steuern",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/steuern",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notfall und Notrufe",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/notfall",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Apothekennotdienst",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/notfall/apothekennotdienst",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Häusliche und sexualisierte Gewalt",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/notfall/haeusliche-und-sexualisierte-gewalt",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Heiraten",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/heiraten",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Trauorte",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/heiraten/trauorte",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Geburt",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/geburt",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Leipziger Elternexpress",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/geburt/leipziger-elternexpress",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Hitliste Vornamen",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/geburt/vornamen-und-familiennamen/hitliste-vornamen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ausländer- und Staatsangehörigkeitsrecht",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Einreise und Verpflichtungserklärung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/einreise-und-fachkraefte",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aufenthalt",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Asyl und Flucht",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/asyl",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Duldung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/duldung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Einbürgerung und Staatsangehörigkeit",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/staatsangehoerigkeit-und-einbuergerung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aufenthalt",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ausbildung, Studium, Berufsanerkennung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt/ausbildung-studium-berufsanerkennung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Erwerbstätigkeit und Arbeitsplatzsuche",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt/erwerbstaetigkeit-und-arbeitsplatzsuche",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Familiennachzug",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt/familiennachzug",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Humanitäre Gründe",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt/humanitaere-gruende",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Freizügigkeit",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt/freizuegigkeit",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Unbefristeter Aufenthalt",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt/unbefristeter-aufenthalt",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vom Antrag zum Aufenthaltsdokument",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt/vom-antrag-zum-aufenthaltsdokument",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Langfristige Perspektiven für den Aufenthalt",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/auslaender-und-staatsangehoerigkeitsrecht/aufenthalt/langfristige-perspektiven-fuer-den-aufenthalt",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sicherheit und Ordnung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Feuerwehr",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/feuerwehr",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Katastrophenschutz",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/katastrophenschutz",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Polizei",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/polizei",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ordnungstelefon",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/ordnungstelefon",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fundbüro",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/fundbuero",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Öffentliche Toiletten",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/oeffentliche-toiletten",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Versammlungen",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/versammlungen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ordnungswidrigkeiten",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/ordnungswidrigkeiten",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Kontaktformular",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/ordnungstelefon/kontaktformular",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Kommunale Verkehrsüberwachung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/kommunale-verkehrsueberwachung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Straßenmusik",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/regeln-fuer-strassenmusik",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Schrottfahrräder",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/schrottfahrraeder",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Führerscheinumtausch",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/fuehrerschein-umtausch",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Lebensmittelüberwachung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/lebensmittelueberwachung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tierseuchenbekämpfung und Tierschutz",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/tierseuchenbekaempfung-und-tierschutz",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tierrettung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/tierrettung",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Hundekontrollen",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/hundekontrollen-und-konsequenzen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Herbstlaub und Gartenabfälle",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/herbstlaub-und-gartenabfaelle",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Grillen auf öffentlichen Flächen",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/grillen-auf-oeffentlichen-flaechen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rußbrand vorbeugen",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/russbrand-vorbeugen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Lagerfeuer",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/lagerfeuer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Frühjahrsputz",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/fruehjahrsputz",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Winterdienst und Räum- und Streupflichten",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/winterdienst",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Eisflächen",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/eisflaechen",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Prävention",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/praevention",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Kommunaler Präventionsrat Leipzig",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/kommunaler-praeventionsrat-leipzig",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "chevron_forward",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "← Back",
+        "href": "https://www.leipzig.de/#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Katastrophenschutz",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/katastrophenschutz",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vorsorge",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/katastrophenschutz/vorsorge",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Warnung",
+        "href": "https://www.leipzig.de/service-portal/themen-und-lebenslagen/sicherheit-und-ordnung/katastrophenschutz/warnung",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://www.leipzig.de/suche",
+        "method": "get",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "mksearch[term]",
+            "placeholder": "Suchbegriff",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "mksearch[submit]",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.leipzig.de/suche",
+        "method": "get",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "mksearch[term]",
+            "placeholder": "Suchbegriff",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://flow.cleverreach.com/fl/ae447b10-bfb1-47fc-91a7-12f81a945400/confirm",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "email_confirm",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email",
+            "placeholder": "Ihre E-Mail eingeben",
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "article",
+        "quantidadeDetectada": 25,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "col teaserbox teaserbox-first-news mb-8 mb-md-10 mb-lg-11 mb-xl-12",
+            "texto": "Leipziger Weihnachtsmarkt 2026arrow_forward Nach einem Jahr der Vorbereitung öffnen sich vom 24. November bis 23. Dezember wieder die Tore des Leipziger Weihnachtsmarktes. Zwei weitere Terminhöhepunkte stehen ebenfalls f",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "Tomasz Różycki erhält Leipziger Buchpreis zur Europäischen Verständigung 2027arrow_forward",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "Stadt veröffentlicht Gutachten zum Zwangsarbeiterlager in Kamenzer Straßearrow_forward",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "Ehemaliges Krankenhaus in Friesenstraße in Lindenau soll Gymnasium werdenarrow_forward",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "Mit gutem Vorsatz ins neue Jahr: Veranstaltungsreihe berät zu Ehrenamtarrow_forward",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "Verkaufsoffener Sonntag am 13. Dezember 2026 in der Leipziger Innenstadtarrow_forward",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "Richtfest für Sporthalle in der Ratzelstraßearrow_forward",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "Zwei Games-Start-ups erhalten Leipziger Start-up Preis 2026arrow_forward",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "Leipzig nimmt nächste Hürde auf dem Weg zur UNESCO City of Musicarrow_forward",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "col teaserbox",
+            "texto": "27. Benefizgala für den „Elternhilfe für krebskranke Kinder Leipzig e.V.“arrow_forward",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 141,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "card event-card h-100",
+            "texto": "Leipziger Weihnachtsmarkt 2026 arrow_forward 24.11.2026 – 23.12.2026 Leipziger Innenstadt",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card-body py-6 px-5 order-1 d-flex flex-column",
+            "texto": "Leipziger Weihnachtsmarkt 2026 arrow_forward 24.11.2026 – 23.12.2026 Leipziger Innenstadt",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "h3",
+            "classes": "card-title font-interactive-2 mb-6",
+            "texto": "Leipziger Weihnachtsmarkt 2026 arrow_forward",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card-text mt-auto",
+            "texto": "24.11.2026 – 23.12.2026 Leipziger Innenstadt",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card-img-top rounded-top-3 order-0 ratio ratio-16x9",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card event-card h-100",
+            "texto": "Ausstellung zum Architekturpreis der Stadt Leipzig zur Förderung der Baukultur 2027 arrow_forward 02.12.2026 – 18.12.2026 Neues Rathaus",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card-body py-6 px-5 order-1 d-flex flex-column",
+            "texto": "Ausstellung zum Architekturpreis der Stadt Leipzig zur Förderung der Baukultur 2027 arrow_forward 02.12.2026 – 18.12.2026 Neues Rathaus",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "h3",
+            "classes": "card-title font-interactive-2 mb-6",
+            "texto": "Ausstellung zum Architekturpreis der Stadt Leipzig zur Förderung der Baukultur 2027 arrow_forward",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card-text mt-auto",
+            "texto": "02.12.2026 – 18.12.2026 Neues Rathaus",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card-img-top rounded-top-3 order-0 ratio ratio-16x9",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 2185,
+        "amostra": [
+          {
+            "tag": "ul",
+            "classes": "navbar-nav navbar-header-nav-links flex-row justify-content-end align-items-center gap-lg-6 flex-nowrap",
+            "texto": "language Sprachauswahl DE keyboard_arrow_down search Suche Service-Portal arrow_forward menu Menü",
+            "imagens": 0,
+            "links": 8,
+            "botoes": 3
+          },
+          {
+            "tag": "li",
+            "classes": "nav-item nav-language dropdown d-flex align-items-center",
+            "texto": "language Sprachauswahl DE keyboard_arrow_down",
+            "imagens": 0,
+            "links": 7,
+            "botoes": 1
+          },
+          {
+            "tag": "button",
+            "classes": "nav-link navbar-btn nav-link navbar-btn-body py-2 px-lg-4 flex-column flex-lg-row align-items-center dropdown-toggle",
+            "texto": "language Sprachauswahl DE keyboard_arrow_down",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "dropdown-item",
+            "texto": "Deutsch",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "dropdown-item",
+            "texto": "English",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "dropdown-item",
+            "texto": "Español",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "dropdown-item",
+            "texto": "Français",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "dropdown-item",
+            "texto": "Русский",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "dropdown-item",
+            "texto": "Українська",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "dropdown-item",
+            "texto": "العربية",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

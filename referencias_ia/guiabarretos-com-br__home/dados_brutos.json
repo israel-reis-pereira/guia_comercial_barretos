@@ -1,0 +1,2407 @@
+{
+  "url": "https://guiabarretos.com.br/",
+  "titulo": "Guia Barretos Online — Barretos-SP",
+  "capturadoEm": "2026-12-08T21:49:18.154267+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(21, 50, 75)",
+      "backgroundColor": "rgb(245, 248, 251)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 10624
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "34px",
+      "fontWeight": "700",
+      "lineHeight": "39.44px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 10px",
+      "display": "block",
+      "maxWidth": "760px",
+      "width": 760,
+      "height": 79
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(6, 52, 95)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "25px",
+      "fontWeight": "700",
+      "lineHeight": "37.5px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 140,
+      "height": 38
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(6, 52, 95)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "lineHeight": "36px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 16px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1150,
+      "height": 36
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(255, 209, 173)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "lineHeight": "27px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "760px",
+      "width": 760,
+      "height": 27
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(6, 52, 95)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "8px",
+      "boxShadow": "none",
+      "padding": "10px 14px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 158,
+      "height": 44
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(7, 89, 165)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "9px",
+      "boxShadow": "none",
+      "padding": "9px 12px",
+      "margin": "0px",
+      "display": "none",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(21, 50, 75)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 849,
+      "height": 40
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(21, 50, 75)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "10px 0px 42px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 8022
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(230, 238, 246)",
+      "backgroundColor": "rgb(6, 52, 95)",
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "32px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 1508
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(21, 50, 75)",
+      "rgb(6, 52, 95)",
+      "rgb(255, 255, 255)",
+      "rgb(255, 209, 173)",
+      "rgb(245, 130, 32)",
+      "rgb(108, 127, 142)",
+      "rgb(7, 89, 165)",
+      "rgb(120, 144, 162)",
+      "rgb(74, 74, 74)",
+      "rgb(60, 64, 67)",
+      "rgb(83, 109, 128)",
+      "rgb(227, 32, 32)",
+      "rgb(97, 119, 136)",
+      "rgb(201, 35, 45)",
+      "rgb(183, 31, 41)",
+      "rgb(0, 0, 0)",
+      "rgb(23, 98, 56)",
+      "rgb(217, 157, 21)",
+      "rgb(153, 70, 0)",
+      "rgb(86, 104, 121)",
+      "rgb(36, 70, 99)",
+      "rgb(230, 238, 246)",
+      "rgb(220, 234, 245)",
+      "rgb(197, 216, 232)",
+      "rgb(21, 54, 81)",
+      "rgb(18, 54, 82)"
+    ],
+    "coresFundo": [
+      "rgb(245, 248, 251)",
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(7, 89, 165)",
+      "rgb(245, 130, 32)",
+      "rgb(234, 245, 255)",
+      "rgb(6, 52, 95)",
+      "rgba(255, 255, 255, 0.15)",
+      "rgb(220, 231, 240)",
+      "rgb(37, 211, 102)",
+      "rgb(248, 249, 250)",
+      "rgb(232, 240, 254)",
+      "rgb(218, 220, 224)",
+      "rgb(255, 240, 240)",
+      "rgb(8, 26, 43)",
+      "rgb(233, 241, 246)",
+      "rgb(201, 35, 45)",
+      "rgb(244, 238, 238)",
+      "rgb(255, 240, 241)",
+      "rgb(247, 250, 252)",
+      "rgba(6, 52, 95, 0.82)",
+      "rgb(170, 188, 202)",
+      "rgb(23, 98, 56)",
+      "rgb(237, 245, 251)",
+      "rgb(255, 240, 226)",
+      "rgb(24, 185, 91)",
+      "rgb(24, 119, 242)",
+      "rgb(10, 102, 194)",
+      "rgb(17, 17, 17)",
+      "rgb(34, 158, 217)",
+      "rgb(107, 114, 128)",
+      "rgb(38, 50, 67)",
+      "rgb(237, 244, 250)",
+      "rgb(237, 243, 247)",
+      "rgba(255, 255, 255, 0.55)",
+      "rgb(232, 242, 252)",
+      "rgb(22, 22, 22)",
+      "rgb(227, 32, 32)",
+      "rgb(19, 26, 34)"
+    ],
+    "fontes": [
+      "Arial, Helvetica, sans-serif",
+      "\"Google Sans\", Roboto, Arial, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": "banner",
+        "id": null,
+        "classes": "v4-header",
+        "ariaLabel": null,
+        "texto": "Cidade Notícias Eventos Classificados Empregos Currículos Contato Oportunidade Anunciar Assinantes"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": "v4-menu-principal",
+        "classes": "v4-menu",
+        "ariaLabel": "Navegação principal",
+        "texto": "Cidade Notícias Eventos Classificados Empregos Currículos Contato Oportunidade"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-hero",
+        "ariaLabel": null,
+        "texto": "Encontre aqui tudo da cidade de Barretos-SP e região! Empresas, serviços, notícias, empregos, eventos e oportunidades perto de você."
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-busca-secao",
+        "ariaLabel": "Busca principal",
+        "texto": "⌕ O que você procura? Guia Comercial Buscar Últimas buscas: Correio san auto distribuidora paulo belmiro Massagem rodovi"
+      },
+      {
+        "tag": "form",
+        "role": "search",
+        "id": null,
+        "classes": "v4-busca-formulario",
+        "ariaLabel": null,
+        "texto": "⌕ O que você procura? Guia Comercial Buscar Últimas buscas: Correio san auto distribuidora paulo belmiro Massagem rodovi"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-publicidade-topo",
+        "ariaLabel": "Publicidade Google",
+        "texto": "PUBLICIDADE Descobrir mais Assistir a Rodeios Ver Eventos Procurar GIFs"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-cadastro-secao",
+        "ariaLabel": "Cadastre sua empresa",
+        "texto": "Tem uma empresa ou presta serviços na região? Cadastre sua empresa"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-ferramentas",
+        "ariaLabel": "Ferramentas do Guia",
+        "texto": "Cupons Desconto Shop Online Avaliações Baixar App"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": "conteudo-principal",
+        "classes": "v4-conteudo",
+        "ariaLabel": null,
+        "texto": "Publicidade ANUNCIE SEU NEGÓCIO CONOSCO! → Veja mais detalhes Últimas Notícias Ver todas → ‹ 07/12/2026 Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribe"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-prioridade-secao",
+        "ariaLabel": null,
+        "texto": "Publicidade ANUNCIE SEU NEGÓCIO CONOSCO! → Veja mais detalhes"
+      },
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "v4-prioridade-titulo",
+        "ariaLabel": null,
+        "texto": "Publicidade"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal v4-canal-noticias",
+        "ariaLabel": null,
+        "texto": "Últimas Notícias Ver todas → ‹ 07/12/2026 Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão P… Idosos fazem bonecas à mão e distribuem presentes de N"
+      },
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal-cabecalho",
+        "ariaLabel": null,
+        "texto": "Últimas Notícias Ver todas →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia",
+        "ariaLabel": null,
+        "texto": "07/12/2026 Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão P… Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão Pret"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia",
+        "ariaLabel": null,
+        "texto": "07/12/2026 Siga o EPTV 2 Ribeirão e Franca Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada. Ler notícia →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia",
+        "ariaLabel": null,
+        "texto": "04/12/2026 'Pareciam bolas pulando na pista', diz caminhoneiro sobre susto ao ser atingido po… 'Pareciam bolas na pista', diz caminhoneiro atingido por botijões de gás em rodovia e"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia",
+        "ariaLabel": null,
+        "texto": "04/12/2026 Siga o EPTV 2 Ribeirão e Franca Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada. Ler notícia →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia",
+        "ariaLabel": null,
+        "texto": "02/12/2026 Vereador leva 'mata-leão' ao cumprimentar parlamentar na Câmara de Sertãozinho, SP… VÍDEO: Vereador leva 'mata-leão' de colega após sessão na Câmara de Sertãozinho, SP O"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia",
+        "ariaLabel": null,
+        "texto": "02/12/2026 Siga o EPTV 2 Ribeirão e Franca Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada. Ler notícia →"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal v4-canal-cupons",
+        "ariaLabel": null,
+        "texto": "Cupons de Desconto Ver todos → ‹ % OFERTA LOCAL Silvano Panelas 10% de desconto nas compras Debito ou Pix Ver cupom → % OFERTA LOCAL Guia Barretos 50% de desconto no plano anual Ve"
+      },
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal-cabecalho",
+        "ariaLabel": null,
+        "texto": "Cupons de Desconto Ver todos →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-cupom",
+        "ariaLabel": null,
+        "texto": "% OFERTA LOCAL Silvano Panelas 10% de desconto nas compras Debito ou Pix Ver cupom →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-cupom",
+        "ariaLabel": null,
+        "texto": "% OFERTA LOCAL Guia Barretos 50% de desconto no plano anual Ver cupom →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-cupom",
+        "ariaLabel": null,
+        "texto": "% OFERTA LOCAL VILAGE MARCAS E PATENTES Anunciante guia tem 10% de desconto! Ver cupom →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-cupom",
+        "ariaLabel": null,
+        "texto": "% OFERTA LOCAL Yes Soluções Financeiras Condições Especiais Ver cupom →"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal v4-canal-eventos",
+        "ariaLabel": null,
+        "texto": "Próximos Eventos Ver agenda → ‹ 11/12/2026 A confirmar Kedny Silva Terapia De Casal Jaboticabal Kedny Silva Terapia De Casal Local: Jaboticabal Cidade do evento: Jaboticabal Fonte:"
+      },
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal-cabecalho",
+        "ariaLabel": null,
+        "texto": "Próximos Eventos Ver agenda →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-evento",
+        "ariaLabel": null,
+        "texto": "11/12/2026 A confirmar Kedny Silva Terapia De Casal Jaboticabal Kedny Silva Terapia De Casal Local: Jaboticabal Cidade do evento: Jaboticabal Fonte: Sympla Origem da busca: c… Ver "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-evento",
+        "ariaLabel": null,
+        "texto": "12/12/2026 a 13/12/2026 A confirmar After Do Feh Barretos After Do Feh Local: Barretos Cidade do evento: Barretos Fonte: Sympla Origem da busca: cidade alvo - Barretos/… Ver evento"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-evento",
+        "ariaLabel": null,
+        "texto": "19/12/2026 a 20/12/2026 A confirmar Foi No Samba Quente Que Eu Vi Mariana Chorar Catanduva Foi No Samba Quente Que Eu Vi Mariana Chorar Local: Catanduva Cidade do evento: Catanduva"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-evento",
+        "ariaLabel": null,
+        "texto": "31/12/2026 A confirmar Bardo E Fada Em Barretos Sp Barretos Bardo E Fada Em Barretos Sp Local: Barretos Cidade do evento: Barretos Fonte: Sympla Origem da busca: cidade a… Ver even"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-evento",
+        "ariaLabel": null,
+        "texto": "31/12/2026 A confirmar Bardo E Fada Em Catanduva Sp Catanduva Bardo E Fada Em Catanduva Sp Local: Catanduva Cidade do evento: Catanduva Fonte: Sympla Origem da busca: cidad… Ver ev"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-evento",
+        "ariaLabel": null,
+        "texto": "13/01/2027 A confirmar Alcance Sua Maestria Emocional Catanduva Alcance Sua Maestria Emocional Local: Catanduva Cidade do evento: Catanduva Fonte: Sympla Origem da busca: cid… Ver "
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-publicidade-horizontal",
+        "ariaLabel": "Publicidade local",
+        "texto": "PUBLICIDADE → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa ‹ › Tem uma empr"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-esquerda-0",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 1 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-esquerda-1",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 2 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-esquerda-2",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 3 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-esquerda-3",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 4 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-esquerda-4",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 5 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-esquerda-5",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 6 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-esquerda-6",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 7 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-esquerda-7",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 8 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal v4-canal-shop",
+        "ariaLabel": null,
+        "texto": "Guia Shop Online Ver mais → Produtos de Guia Barretos ‹ PLANO BÁSICO III - CADASTRO + SHOP + OFERTA PLANO BÁSICO III - CADASTRO + SHOP + OFERTA . Todos os itens do plano básico I e"
+      },
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal-cabecalho",
+        "ariaLabel": null,
+        "texto": "Guia Shop Online Ver mais →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-shop",
+        "ariaLabel": null,
+        "texto": "PLANO BÁSICO III - CADASTRO + SHOP + OFERTA PLANO BÁSICO III - CADASTRO + SHOP + OFERTA . Todos os itens do plano básico I e II . Venda seu… R$ 29,90 Ver produto →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-shop",
+        "ariaLabel": null,
+        "texto": "PLANO BASICO - CADASTRO (BUSCA+LISTA) PLANO BASICO - CADASTRO (BUSCA+LISTA) . Inserção do anúncio na categoria/segmento . Inserção na… R$ 19,90 Ver produto →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-shop",
+        "ariaLabel": null,
+        "texto": "BANNER LATERAL (STANDARD) BANNER LATERAL (STANDARD) . Banner Lateral (quadrado) rotativo e fixo em todas as paginas da ci… R$ 39,90 Ver produto →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-shop",
+        "ariaLabel": null,
+        "texto": "PLANO BÁSICO II - CADASTRO + SHOP ONLINE (LOJA VIR PLANO BÁSICO II - CADASTRO + SHOP ONLINE (LOJA VIRTUAL) . Todos os itens do plano básico de cad… R$ 24,90 Ver produto →"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal v4-canal-empregos",
+        "ariaLabel": null,
+        "texto": "Vagas de Emprego Ver todas → ‹ Oportunidade Publicada em 03/12/2026 REPRESENTANTE DE VENDAS Job - Atendimento e venda aos clientes , seguindo os padrões AutoZone; - Verificar e cui"
+      },
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal-cabecalho",
+        "ariaLabel": null,
+        "texto": "Vagas de Emprego Ver todas →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-emprego",
+        "ariaLabel": null,
+        "texto": "Oportunidade Publicada em 03/12/2026 REPRESENTANTE DE VENDAS Job - Atendimento e venda aos clientes , seguindo os padrões AutoZone; - Verificar e cuidar dos aspectos internos e ext"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-emprego",
+        "ariaLabel": null,
+        "texto": "Oportunidade Publicada em 03/12/2026 Pintor em Barretos Cronoshare é uma plataforma on-line para profissionais que desejam encontrar novos clientes. Estamos procurando um(a) Pintor"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-emprego",
+        "ariaLabel": null,
+        "texto": "Oportunidade Publicada em 03/12/2026 Atendente de Fast Food (Barretos -SP) - BURGER KING Você irá atender clientes, atendimento no drive-thru, registrar e entregar pedidos, esclare"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-emprego",
+        "ariaLabel": null,
+        "texto": "Oportunidade Publicada em 03/12/2026 Eletromecânico Estamos em busca de um(a) ELETROMECÂNICO para se juntar à nossa equipe. Vaga aberta para todas as pessoas. Valorizamos a diversi"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-emprego",
+        "ariaLabel": null,
+        "texto": "Oportunidade Publicada em 01/12/2026 Farmacêutico(a) - Barretos Seja RD Saúde e vamos promover a saúde integral nesta profissão cheia de propósito e cuidado. ? Com lojas espalhadas"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-emprego",
+        "ariaLabel": null,
+        "texto": "Oportunidade Publicada em 01/12/2026 Servente - Santa Casa de Misericórdia (Barretos - São Paulo) Que tal integrar o quadro de colaboradores de uma instituição cujo valores de atua"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal v4-canal-avaliacoes",
+        "ariaLabel": null,
+        "texto": "Avaliações Ver todas → ‹ Yes Soluções Financeiras ★ ★ ★ ★ ★ Otimo atendimento e rapido consegui antecipar meu FGTS! André Conhecer empresa → Yes Soluções Financeiras ★ ★ ★ ★ ★ Com "
+      },
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal-cabecalho",
+        "ariaLabel": null,
+        "texto": "Avaliações Ver todas →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-avaliacao",
+        "ariaLabel": null,
+        "texto": "Yes Soluções Financeiras ★ ★ ★ ★ ★ Otimo atendimento e rapido consegui antecipar meu FGTS! André Conhecer empresa →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-avaliacao",
+        "ariaLabel": null,
+        "texto": "Yes Soluções Financeiras ★ ★ ★ ★ ★ Com essa empresa consegui fazer meu emprestimo e quitar minhas dividas, otimas taxas! Poliana Conhecer empresa →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-avaliacao",
+        "ariaLabel": null,
+        "texto": "LTA SAÚDE SEGURANÇA E VACINAS ★ ★ ★ ★ ★ Atendimento diferenciado, e variedades nas vacinas, otimo preço Ameiii !!! Paula Conhecer empresa →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-avaliacao",
+        "ariaLabel": null,
+        "texto": "San Diego Rações ★ ★ ★ ★ ★ Otimo atendimento e excelente preços das rações! George Conhecer empresa →"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-publicidade-horizontal",
+        "ariaLabel": "Publicidade local — Sky",
+        "texto": "PUBLICIDADE → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa → Conhecer empresa ‹ › Tem uma empr"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-direita-0",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 1 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-direita-1",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 2 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-direita-2",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 3 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-direita-3",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 4 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-direita-4",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 5 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-direita-5",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 6 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-direita-6",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 7 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "v4-publicidade-direita-7",
+        "classes": "v4-publicidade-cartao",
+        "ariaLabel": "Anunciante 8 de 8",
+        "texto": "→ Conhecer empresa"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal v4-canal-classificados",
+        "ariaLabel": null,
+        "texto": "Classificados Ver todos → ‹ VENDO 02/12/2026 Trailers - Reboques - Caravanas Classificado captado automaticamente da fonte ClassificadosMilCidadeLocal para Barretos/SP. Contato, te"
+      },
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "v4-canal-cabecalho",
+        "ariaLabel": null,
+        "texto": "Classificados Ver todos →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-classificado",
+        "ariaLabel": null,
+        "texto": "VENDO 02/12/2026 Trailers - Reboques - Caravanas Classificado captado automaticamente da fonte ClassificadosMilCidadeLocal para Barretos/SP. Contato, telefone, WhatsApp, e-ma… Ver "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-classificado",
+        "ariaLabel": null,
+        "texto": "VENDO 02/12/2026 Caminhões - Veículos comerciais Classificado captado automaticamente da fonte ClassificadosMilCidadeLocal para Barretos/SP. Contato, telefone, WhatsApp, e-ma… Ver "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-classificado",
+        "ariaLabel": null,
+        "texto": "VENDO 02/12/2026 Motocicletas - Scooters Classificado captado automaticamente da fonte ClassificadosMilCidadeLocal para Barretos/SP. Contato, telefone, WhatsApp, e-ma… Ver anúncio "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-classificado",
+        "ariaLabel": null,
+        "texto": "VENDO 02/12/2026 Peças e acessórios carros Classificado captado automaticamente da fonte ClassificadosMilCidadeLocal para Barretos/SP. Contato, telefone, WhatsApp, e-ma… Ver anúnci"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-classificado",
+        "ariaLabel": null,
+        "texto": "VENDO 25/11/2026 Videogames - Consoles Classificado captado automaticamente da fonte ClassificadosMilCidadeLocal para Barretos/SP. Contato, telefone, WhatsApp, e-ma… Ver anúncio →"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-card-noticia v4-card-classificado",
+        "ariaLabel": null,
+        "texto": "VENDO 25/11/2026 Outras vendas Classificado captado automaticamente da fonte ClassificadosMilCidadeLocal para Barretos/SP. Contato, telefone, WhatsApp, e-ma… Ver anúncio →"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-compartilhamento",
+        "ariaLabel": null,
+        "texto": "Compartilhe nosso guia Ajude mais pessoas a encontrar empresas e oportunidades na região. Mais opções"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-publicidade-rodape",
+        "ariaLabel": "Publicidade",
+        "texto": "PUBLICIDADE ‹ ›"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-slide v4-slide-ativo",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-slide",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-slide",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-slide",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "v4-slide",
+        "ariaLabel": null,
+        "texto": ""
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-cadastro-secao",
+        "ariaLabel": "Cadastre sua empresa",
+        "texto": "Tem uma empresa ou presta serviços na região? Cadastre sua empresa"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-final-secao",
+        "ariaLabel": "Publicidade Google",
+        "texto": "PUBLICIDADE"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-final-secao",
+        "ariaLabel": null,
+        "texto": "Mais buscados na região Encontre o que as pessoas estão procurando. ⌕ a ⌕ apae ⌕ festa ⌕ lta ⌕ joao ⌕ pet ⌕ guia ⌕ san ⌕ hotel ⌕ yes ⌕ distribuidora ⌕ massagem ⌕ vendedora ⌕ salao "
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "v4-tags",
+        "ariaLabel": "Buscas populares",
+        "texto": "⌕ a ⌕ apae ⌕ festa ⌕ lta ⌕ joao ⌕ pet ⌕ guia ⌕ san ⌕ hotel ⌕ yes ⌕ distribuidora ⌕ massagem ⌕ vendedora ⌕ salao ⌕ chacara"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-final-secao",
+        "ariaLabel": null,
+        "texto": "Tempo e clima Confira a previsão do tempo na cidade antes de sair."
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-redes-secao",
+        "ariaLabel": null,
+        "texto": "Siga-nos nas redes sociais Acompanhe as novidades da cidade e região. Facebook Instagram X YouTube"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "v4-redes-links",
+        "ariaLabel": "Redes sociais da unidade",
+        "texto": "Facebook Instagram X YouTube"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-final-secao",
+        "ariaLabel": null,
+        "texto": "Leve o guia com você Empresas, serviços e oportunidades também no seu celular. ENCONTRE NO Google Play BAIXE NA App Store"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "v4-rodape",
+        "ariaLabel": null,
+        "texto": "O guia da sua cidade e região Encontre empresas, serviços e oportunidades em Barretos-SP. Voltar ao início ↑ Explore o guia A cidade Notícias Eventos Classificados Vagas de emprego"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Explore o guia",
+        "texto": "Explore o guia A cidade Notícias Eventos Classificados Vagas de emprego Banco de currículos Cupons de desconto Shop online"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Quer anunciar?",
+        "texto": "Quer anunciar? Publicidade Mídia kit Planos de anúncio Websites Depoimentos Anuncie aqui Fale conosco"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Meu anúncio",
+        "texto": "Meu anúncio Assinantes / empresas Publicar evento Publicar classificado Publicar vaga Cadastrar currículo Representantes"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Grupo e franquia",
+        "texto": "Grupo e franquia Guia Cidade — matriz Seja um Franqueado Conheça a franquia Guia Mobile Anuncie na rede Contato Barretos-SP Contato da matriz"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "v4-rodape-rede",
+        "ariaLabel": null,
+        "texto": "🇧🇷 Mais cidades online Conheça os guias da nossa rede pelo Brasil. Angra dos Reis-RJ Aparecida de Goiânia-GO Apiaí-SP Aracaju-SE Arujá-SP Barretos-SP Batatais-SP Bauru-SP Bebedou"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "v4-rodape-cidades",
+        "ariaLabel": "Unidades Guia Cidade Online",
+        "texto": "Angra dos Reis-RJ Aparecida de Goiânia-GO Apiaí-SP Aracaju-SE Arujá-SP Barretos-SP Batatais-SP Bauru-SP Bebedouro-SP Bertioga-SP Biguaçu-SC Boa Vista-RR BRASÍLIA-DF Brumado-BA Cabr"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Encontre aqui tudo da cidade de Barretos-SP e região!"
+      },
+      {
+        "tag": "h2",
+        "texto": "Publicidade"
+      },
+      {
+        "tag": "h3",
+        "texto": "ANUNCIE SEU NEGÓCIO CONOSCO!"
+      },
+      {
+        "tag": "h2",
+        "texto": "Últimas Notícias"
+      },
+      {
+        "tag": "h3",
+        "texto": "Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão P…"
+      },
+      {
+        "tag": "h3",
+        "texto": "Siga o EPTV 2 Ribeirão e Franca"
+      },
+      {
+        "tag": "h3",
+        "texto": "'Pareciam bolas pulando na pista', diz caminhoneiro sobre susto ao ser atingido po…"
+      },
+      {
+        "tag": "h3",
+        "texto": "Siga o EPTV 2 Ribeirão e Franca"
+      },
+      {
+        "tag": "h3",
+        "texto": "Vereador leva 'mata-leão' ao cumprimentar parlamentar na Câmara de Sertãozinho, SP…"
+      },
+      {
+        "tag": "h3",
+        "texto": "Siga o EPTV 2 Ribeirão e Franca"
+      },
+      {
+        "tag": "h2",
+        "texto": "Cupons de Desconto"
+      },
+      {
+        "tag": "h3",
+        "texto": "Silvano Panelas"
+      },
+      {
+        "tag": "h3",
+        "texto": "Guia Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "VILAGE MARCAS E PATENTES"
+      },
+      {
+        "tag": "h3",
+        "texto": "Yes Soluções Financeiras"
+      },
+      {
+        "tag": "h2",
+        "texto": "Próximos Eventos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Kedny Silva Terapia De Casal"
+      },
+      {
+        "tag": "h3",
+        "texto": "After Do Feh"
+      },
+      {
+        "tag": "h3",
+        "texto": "Foi No Samba Quente Que Eu Vi Mariana Chorar"
+      },
+      {
+        "tag": "h3",
+        "texto": "Bardo E Fada Em Barretos Sp"
+      },
+      {
+        "tag": "h3",
+        "texto": "Bardo E Fada Em Catanduva Sp"
+      },
+      {
+        "tag": "h3",
+        "texto": "Alcance Sua Maestria Emocional"
+      },
+      {
+        "tag": "h2",
+        "texto": "Guia Shop Online"
+      },
+      {
+        "tag": "h3",
+        "texto": "PLANO BÁSICO III - CADASTRO + SHOP + OFERTA"
+      },
+      {
+        "tag": "h3",
+        "texto": "PLANO BASICO - CADASTRO (BUSCA+LISTA)"
+      },
+      {
+        "tag": "h3",
+        "texto": "BANNER LATERAL (STANDARD)"
+      },
+      {
+        "tag": "h3",
+        "texto": "PLANO BÁSICO II - CADASTRO + SHOP ONLINE (LOJA VIR"
+      },
+      {
+        "tag": "h2",
+        "texto": "Vagas de Emprego"
+      },
+      {
+        "tag": "h3",
+        "texto": "REPRESENTANTE DE VENDAS"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pintor em Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Atendente de Fast Food (Barretos -SP) - BURGER KING"
+      },
+      {
+        "tag": "h3",
+        "texto": "Eletromecânico"
+      },
+      {
+        "tag": "h3",
+        "texto": "Farmacêutico(a) - Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Servente - Santa Casa de Misericórdia (Barretos - São Paulo)"
+      },
+      {
+        "tag": "h2",
+        "texto": "Avaliações"
+      },
+      {
+        "tag": "h3",
+        "texto": "Yes Soluções Financeiras"
+      },
+      {
+        "tag": "h3",
+        "texto": "Yes Soluções Financeiras"
+      },
+      {
+        "tag": "h3",
+        "texto": "LTA SAÚDE SEGURANÇA E VACINAS"
+      },
+      {
+        "tag": "h3",
+        "texto": "San Diego Rações"
+      },
+      {
+        "tag": "h2",
+        "texto": "Classificados"
+      },
+      {
+        "tag": "h3",
+        "texto": "Trailers - Reboques - Caravanas"
+      },
+      {
+        "tag": "h3",
+        "texto": "Caminhões - Veículos comerciais"
+      },
+      {
+        "tag": "h3",
+        "texto": "Motocicletas - Scooters"
+      },
+      {
+        "tag": "h3",
+        "texto": "Peças e acessórios carros"
+      },
+      {
+        "tag": "h3",
+        "texto": "Videogames - Consoles"
+      },
+      {
+        "tag": "h3",
+        "texto": "Outras vendas"
+      },
+      {
+        "tag": "h2",
+        "texto": "Compartilhe nosso guia"
+      },
+      {
+        "tag": "h2",
+        "texto": "Mais buscados na região"
+      },
+      {
+        "tag": "h2",
+        "texto": "Tempo e clima"
+      },
+      {
+        "tag": "h2",
+        "texto": "Siga-nos nas redes sociais"
+      },
+      {
+        "tag": "h2",
+        "texto": "Leve o guia com você"
+      },
+      {
+        "tag": "h2",
+        "texto": "Explore o guia"
+      },
+      {
+        "tag": "h2",
+        "texto": "Quer anunciar?"
+      },
+      {
+        "tag": "h2",
+        "texto": "Meu anúncio"
+      },
+      {
+        "tag": "h2",
+        "texto": "Grupo e franquia"
+      },
+      {
+        "tag": "h2",
+        "texto": "Mais cidades online"
+      }
+    ],
+    "links": [
+      {
+        "texto": "Ir para o conteúdo",
+        "href": "https://guiabarretos.com.br/#conteudo-principal",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cidade",
+        "href": "https://guiabarretos.com.br/cidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Notícias",
+        "href": "https://guiabarretos.com.br/noticias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Eventos",
+        "href": "https://guiabarretos.com.br/eventos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Classificados",
+        "href": "https://guiabarretos.com.br/classificados",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empregos",
+        "href": "https://guiabarretos.com.br/empregos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Currículos",
+        "href": "https://guiabarretos.com.br/curriculos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://guiabarretos.com.br/contato",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Oportunidade",
+        "href": "https://guiabarretos.com.br/oportunidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Anunciar",
+        "href": "https://www.guiacidadeonline.com.br/anuncie_passo2.php?id_cidade=253&uf=SP",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "Assinantes",
+        "href": "https://guiabarretos.com.br/assinantes",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "Página inicial do Guia Barretos Online",
+        "href": "https://guiabarretos.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🏋️Academias",
+        "href": "https://guiabarretos.com.br/academias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🚗Automóveis",
+        "href": "https://guiabarretos.com.br/automoveis",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🍻Barzinhos",
+        "href": "https://guiabarretos.com.br/barzinhos-bares-baladas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "✨Beleza",
+        "href": "https://guiabarretos.com.br/beleza-estetica",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "✂️Cabeleireiros",
+        "href": "https://guiabarretos.com.br/cabelereiros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "📱Celular",
+        "href": "https://guiabarretos.com.br/celular-celulares",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🛵Delivery",
+        "href": "https://guiabarretos.com.br/delivery-disk-entregas-domicilio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🎓Educação",
+        "href": "https://guiabarretos.com.br/educacao-cultura",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🏨Hotéis",
+        "href": "https://guiabarretos.com.br/hoteis-pousadas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🏠Imóveis",
+        "href": "https://guiabarretos.com.br/imoveis",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🐾Pet Shop",
+        "href": "https://guiabarretos.com.br/petshops",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🍽️Restaurantes",
+        "href": "https://guiabarretos.com.br/restaurantes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "❤️Saúde",
+        "href": "https://guiabarretos.com.br/saude",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🏛️Serviços públicos",
+        "href": "https://guiabarretos.com.br/servicos-publicos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🚚Transportadoras",
+        "href": "https://guiabarretos.com.br/transportadoras",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "🧳Turismo",
+        "href": "https://guiabarretos.com.br/turismo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "☰Acessar todas",
+        "href": "https://guiabarretos.com.br/guia-comercial",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "👤Guia Profissional",
+        "href": "https://guiabarretos.com.br/?categoria=p",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Correio",
+        "href": "https://guiabarretos.com.br/busca?busca=Correio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "san",
+        "href": "https://guiabarretos.com.br/busca?busca=san",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "auto",
+        "href": "https://guiabarretos.com.br/busca?busca=auto",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "distribuidora",
+        "href": "https://guiabarretos.com.br/busca?busca=distribuidora",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "paulo belmiro",
+        "href": "https://guiabarretos.com.br/busca?busca=paulo%20belmiro",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Massagem",
+        "href": "https://guiabarretos.com.br/busca?busca=Massagem",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "rodovi",
+        "href": "https://guiabarretos.com.br/busca?busca=rodovi",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fazer Anúncio",
+        "href": "https://api.whatsapp.com/send?phone=5516992605566&text=Ol%C3%A1%20Guia%20Barretos%20Online%21%20Estou%20acessando%20o%20Guia%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20para%20anunciar.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "Cadastre sua empresa",
+        "href": "https://www.guiacidadeonline.com.br/anuncie_passo2.php?id_cidade=253&uf=SP",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "Cupons Desconto",
+        "href": "https://guiabarretos.com.br/cupons",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Shop Online",
+        "href": "https://guiabarretos.com.br/shop",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Avaliações",
+        "href": "https://guiabarretos.com.br/avaliacoes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Baixar App",
+        "href": "https://www.guiacidadeonline.com.br/guiamobile",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Veja mais detalhes",
+        "href": "https://api.whatsapp.com/send?phone=5516992605566&text=O%20que%20voc%C3%AA%20est%C3%A1%20procurando%20em%20Barretos-SP?%20Anuncie%20Conosco%20e%20encontre%20seu%20p%C3%BAblico%20alvo%20no%20Guia%20Barretos%20Online.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "Ver todas →",
+        "href": "https://guiabarretos.com.br/noticias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/noticias-07-12-2026-idosos-fazem-bonecas-a-mao-e-distribuem-presentes-de-natal-em-escola-de-ribeirao-preto-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão P…",
+        "href": "https://guiabarretos.com.br/noticias-07-12-2026-idosos-fazem-bonecas-a-mao-e-distribuem-presentes-de-natal-em-escola-de-ribeirao-preto-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ler notícia →",
+        "href": "https://guiabarretos.com.br/noticias-07-12-2026-idosos-fazem-bonecas-a-mao-e-distribuem-presentes-de-natal-em-escola-de-ribeirao-preto-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/noticias-07-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Siga o EPTV 2 Ribeirão e Franca",
+        "href": "https://guiabarretos.com.br/noticias-07-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ler notícia →",
+        "href": "https://guiabarretos.com.br/noticias-07-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/noticias-04-12-2026-pareciam-bolas-pulando-na-pista-diz-caminhoneiro-sobre-susto-ao-ser-atingido-por-botijoes-de-gas-em-rodovia-em-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "'Pareciam bolas pulando na pista', diz caminhoneiro sobre susto ao ser atingido po…",
+        "href": "https://guiabarretos.com.br/noticias-04-12-2026-pareciam-bolas-pulando-na-pista-diz-caminhoneiro-sobre-susto-ao-ser-atingido-por-botijoes-de-gas-em-rodovia-em-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ler notícia →",
+        "href": "https://guiabarretos.com.br/noticias-04-12-2026-pareciam-bolas-pulando-na-pista-diz-caminhoneiro-sobre-susto-ao-ser-atingido-por-botijoes-de-gas-em-rodovia-em-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/noticias-04-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Siga o EPTV 2 Ribeirão e Franca",
+        "href": "https://guiabarretos.com.br/noticias-04-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ler notícia →",
+        "href": "https://guiabarretos.com.br/noticias-04-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/noticias-02-12-2026-vereador-leva-mata-leao-ao-cumprimentar-parlamentar-na-camara-de-sertaozinho-sp-video",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vereador leva 'mata-leão' ao cumprimentar parlamentar na Câmara de Sertãozinho, SP…",
+        "href": "https://guiabarretos.com.br/noticias-02-12-2026-vereador-leva-mata-leao-ao-cumprimentar-parlamentar-na-camara-de-sertaozinho-sp-video",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ler notícia →",
+        "href": "https://guiabarretos.com.br/noticias-02-12-2026-vereador-leva-mata-leao-ao-cumprimentar-parlamentar-na-camara-de-sertaozinho-sp-video",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/noticias-02-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Siga o EPTV 2 Ribeirão e Franca",
+        "href": "https://guiabarretos.com.br/noticias-02-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ler notícia →",
+        "href": "https://guiabarretos.com.br/noticias-02-12-2026-siga-o-eptv-2-ribeirao-e-franca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver todos →",
+        "href": "https://guiabarretos.com.br/cupons",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "%",
+        "href": "https://guiabarretos.com.br/silvano-panelas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Silvano Panelas",
+        "href": "https://guiabarretos.com.br/silvano-panelas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver cupom →",
+        "href": "https://guiabarretos.com.br/impressao_cupom_desconto.php?url_atalho=silvano-panelas",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "%",
+        "href": "https://guiabarretos.com.br/guiabarretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guia Barretos",
+        "href": "https://guiabarretos.com.br/guiabarretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver cupom →",
+        "href": "https://guiabarretos.com.br/impressao_cupom_desconto.php?url_atalho=guiabarretos",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "%",
+        "href": "https://guiabarretos.com.br/vilage-registro-marcas-patentes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "VILAGE MARCAS E PATENTES",
+        "href": "https://guiabarretos.com.br/vilage-registro-marcas-patentes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver cupom →",
+        "href": "https://guiabarretos.com.br/impressao_cupom_desconto.php?url_atalho=vilage-registro-marcas-patentes",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "%",
+        "href": "https://guiabarretos.com.br/yes-emprestimo-consorcio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Yes Soluções Financeiras",
+        "href": "https://guiabarretos.com.br/yes-emprestimo-consorcio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver cupom →",
+        "href": "https://guiabarretos.com.br/impressao_cupom_desconto.php?url_atalho=yes-emprestimo-consorcio",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Ver agenda →",
+        "href": "https://guiabarretos.com.br/eventos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/eventos-11-12-2026-kedny-silva-terapia-de-casal-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Kedny Silva Terapia De Casal",
+        "href": "https://guiabarretos.com.br/eventos-11-12-2026-kedny-silva-terapia-de-casal-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver evento →",
+        "href": "https://guiabarretos.com.br/eventos-11-12-2026-kedny-silva-terapia-de-casal-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/eventos-12-12-2026-after-do-feh-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "After Do Feh",
+        "href": "https://guiabarretos.com.br/eventos-12-12-2026-after-do-feh-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver evento →",
+        "href": "https://guiabarretos.com.br/eventos-12-12-2026-after-do-feh-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/eventos-19-12-2026-foi-no-samba-quente-que-eu-vi-mariana-chorar-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Foi No Samba Quente Que Eu Vi Mariana Chorar",
+        "href": "https://guiabarretos.com.br/eventos-19-12-2026-foi-no-samba-quente-que-eu-vi-mariana-chorar-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver evento →",
+        "href": "https://guiabarretos.com.br/eventos-19-12-2026-foi-no-samba-quente-que-eu-vi-mariana-chorar-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/eventos-31-12-2026-bardo-e-fada-em-barretos-sp-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bardo E Fada Em Barretos Sp",
+        "href": "https://guiabarretos.com.br/eventos-31-12-2026-bardo-e-fada-em-barretos-sp-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver evento →",
+        "href": "https://guiabarretos.com.br/eventos-31-12-2026-bardo-e-fada-em-barretos-sp-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/eventos-31-12-2026-bardo-e-fada-em-catanduva-sp-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bardo E Fada Em Catanduva Sp",
+        "href": "https://guiabarretos.com.br/eventos-31-12-2026-bardo-e-fada-em-catanduva-sp-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver evento →",
+        "href": "https://guiabarretos.com.br/eventos-31-12-2026-bardo-e-fada-em-catanduva-sp-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/eventos-13-01-2027-alcance-sua-maestria-emocional-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Alcance Sua Maestria Emocional",
+        "href": "https://guiabarretos.com.br/eventos-13-01-2027-alcance-sua-maestria-emocional-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver evento →",
+        "href": "https://guiabarretos.com.br/eventos-13-01-2027-alcance-sua-maestria-emocional-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=19&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Conhecer empresa",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=19&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=20&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Conhecer empresa",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=20&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=8&link_banner=https%3A%2F%2Fwww.msf.org.br%2F",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Conhecer empresa",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=8&link_banner=https%3A%2F%2Fwww.msf.org.br%2F",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=21&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Conhecer empresa",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=21&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=18&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Conhecer empresa",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=18&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=11&link_banner=https%3A%2F%2Fhospitaldeamor.com.br%2F",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Conhecer empresa",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=11&link_banner=https%3A%2F%2Fhospitaldeamor.com.br%2F",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=1&link_banner=https%3A%2F%2Fwww.independentes.com.br%2F",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Conhecer empresa",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=1&link_banner=https%3A%2F%2Fwww.independentes.com.br%2F",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=22&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "→ Conhecer empresa",
+        "href": "https://guiabarretos.com.br/acesso_banner.php?tipo=2&id_banner=22&link_banner=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5516992605566%26text%3DO%2520que%2520voc%25C3%25AA%2520est%25C3%25A1%2520procurando%2520em%2520Barretos-SP%3F%2520Anuncie%2520Conosco%2520e%2520encontre%2520seu%2520p%25C3%25BAblico%2520alvo%2520no%2520Guia%2520Barretos%2520Online",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "Cadastre sua empresa",
+        "href": "https://www.guiacidadeonline.com.br/anuncie_passo2.php?id_cidade=253&uf=SP",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "texto": "Ver mais →",
+        "href": "https://guiabarretos.com.br/shop",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Guia Barretos",
+        "href": "https://guiabarretos.com.br/guiabarretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=4&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "PLANO BÁSICO III - CADASTRO + SHOP + OFERTA",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=4&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Ver produto →",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=4&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=3&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "PLANO BASICO - CADASTRO (BUSCA+LISTA)",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=3&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Ver produto →",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=3&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=1&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "BANNER LATERAL (STANDARD)",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=1&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Ver produto →",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=1&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=2&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "PLANO BÁSICO II - CADASTRO + SHOP ONLINE (LOJA VIR",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=2&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Ver produto →",
+        "href": "https://guiabarretos.com.br/detalhe_produto.php?id_produto=2&id_empresa=62",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Ver todas →",
+        "href": "https://guiabarretos.com.br/empregos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "REPRESENTANTE DE VENDAS",
+        "href": "https://guiabarretos.com.br/vaga-emprego-03-12-2026-autozoneinc-representante-de-vendas-1239",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver vaga →",
+        "href": "https://guiabarretos.com.br/vaga-emprego-03-12-2026-autozoneinc-representante-de-vendas-1239",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pintor em Barretos",
+        "href": "https://guiabarretos.com.br/vaga-emprego-03-12-2026-cronosharecombr-pintor-em-barretos-1240",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver vaga →",
+        "href": "https://guiabarretos.com.br/vaga-emprego-03-12-2026-cronosharecombr-pintor-em-barretos-1240",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Atendente de Fast Food (Barretos -SP) - BURGER KING",
+        "href": "https://guiabarretos.com.br/vaga-emprego-03-12-2026-assigna-atendente-de-fast-food-barretos-sp-burger-king-1241",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver vaga →",
+        "href": "https://guiabarretos.com.br/vaga-emprego-03-12-2026-assigna-atendente-de-fast-food-barretos-sp-burger-king-1241",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Eletromecânico",
+        "href": "https://guiabarretos.com.br/vaga-emprego-03-12-2026-servtec-eletromec-nico-1242",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver vaga →",
+        "href": "https://guiabarretos.com.br/vaga-emprego-03-12-2026-servtec-eletromec-nico-1242",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Farmacêutico(a) - Barretos",
+        "href": "https://guiabarretos.com.br/vaga-emprego-01-12-2026-rdsade-farmac-utico-a-barretos-1238",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver vaga →",
+        "href": "https://guiabarretos.com.br/vaga-emprego-01-12-2026-rdsade-farmac-utico-a-barretos-1238",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Servente - Santa Casa de Misericórdia (Barretos - São Paulo)",
+        "href": "https://guiabarretos.com.br/vaga-emprego-01-12-2026-hospitaldeamor-servente-santa-casa-de-miseric-rdia-barretos-s-o-paulo--1235",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver vaga →",
+        "href": "https://guiabarretos.com.br/vaga-emprego-01-12-2026-hospitaldeamor-servente-santa-casa-de-miseric-rdia-barretos-s-o-paulo--1235",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver todas →",
+        "href": "https://guiabarretos.com.br/avaliacoes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/yes-emprestimo-consorcio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Yes Soluções Financeiras",
+        "href": "https://guiabarretos.com.br/yes-emprestimo-consorcio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conhecer empresa →",
+        "href": "https://guiabarretos.com.br/yes-emprestimo-consorcio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/yes-emprestimo-consorcio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Yes Soluções Financeiras",
+        "href": "https://guiabarretos.com.br/yes-emprestimo-consorcio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conhecer empresa →",
+        "href": "https://guiabarretos.com.br/yes-emprestimo-consorcio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/ltaseguranca-vacinas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "LTA SAÚDE SEGURANÇA E VACINAS",
+        "href": "https://guiabarretos.com.br/ltaseguranca-vacinas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conhecer empresa →",
+        "href": "https://guiabarretos.com.br/ltaseguranca-vacinas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://guiabarretos.com.br/sandiegoracoes",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://guiabarretos.com.br/busca",
+        "method": "get",
+        "role": "search",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "search",
+            "name": "busca",
+            "placeholder": "Ex.: restaurante, oficina, dentista...",
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "article",
+        "quantidadeDetectada": 57,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "07/12/2026 Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão P… Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão Preto, SP O Papai Noel chegou mais cedo para",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "07/12/2026 Siga o EPTV 2 Ribeirão e Franca Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada. Ler notícia →",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "04/12/2026 'Pareciam bolas pulando na pista', diz caminhoneiro sobre susto ao ser atingido po… 'Pareciam bolas na pista', diz caminhoneiro atingido por botijões de gás em rodovia em SP O caminhoneiro Jean Carlos Paim con",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "04/12/2026 Siga o EPTV 2 Ribeirão e Franca Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada. Ler notícia →",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "02/12/2026 Vereador leva 'mata-leão' ao cumprimentar parlamentar na Câmara de Sertãozinho, SP… VÍDEO: Vereador leva 'mata-leão' de colega após sessão na Câmara de Sertãozinho, SP O vereador Leonardo Lima Dias Meira (MDB)",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "02/12/2026 Siga o EPTV 2 Ribeirão e Franca Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada. Ler notícia →",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-cupom",
+            "texto": "% OFERTA LOCAL Silvano Panelas 10% de desconto nas compras Debito ou Pix Ver cupom →",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-cupom",
+            "texto": "% OFERTA LOCAL Guia Barretos 50% de desconto no plano anual Ver cupom →",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-cupom",
+            "texto": "% OFERTA LOCAL VILAGE MARCAS E PATENTES Anunciante guia tem 10% de desconto! Ver cupom →",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-cupom",
+            "texto": "% OFERTA LOCAL Yes Soluções Financeiras Condições Especiais Ver cupom →",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 110,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "07/12/2026 Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão P… Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão Preto, SP O Papai Noel chegou mais cedo para",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "v4-card-noticia-imagem",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "v4-card-noticia-corpo",
+            "texto": "07/12/2026 Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão P… Idosos fazem bonecas à mão e distribuem presentes de Natal em escola de Ribeirão Preto, SP O Papai Noel chegou mais cedo para",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "v4-card-noticia-link",
+            "texto": "Ler notícia →",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "07/12/2026 Siga o EPTV 2 Ribeirão e Franca Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada. Ler notícia →",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "v4-card-noticia-imagem",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "v4-card-noticia-corpo",
+            "texto": "07/12/2026 Siga o EPTV 2 Ribeirão e Franca Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada. Ler notícia →",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "v4-card-noticia-link",
+            "texto": "Ler notícia →",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "v4-card-noticia",
+            "texto": "04/12/2026 'Pareciam bolas pulando na pista', diz caminhoneiro sobre susto ao ser atingido po… 'Pareciam bolas na pista', diz caminhoneiro atingido por botijões de gás em rodovia em SP O caminhoneiro Jean Carlos Paim con",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "v4-card-noticia-imagem",
+            "texto": "",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

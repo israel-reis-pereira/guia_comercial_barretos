@@ -1,0 +1,14 @@
+{
+  "url": "https://www.encontrasp.com.br/cidade/barretos",
+  "titulo": "Barretos São Paulo - SP | Guia de bairros e cidades - Guia São Paulo",
+  "capturadoEm": "2026-12-08T22:23:12.440572+00:00",
+  "pasta": "referencias_ia\\www-encontrasp-com-br__cidade-barretos",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

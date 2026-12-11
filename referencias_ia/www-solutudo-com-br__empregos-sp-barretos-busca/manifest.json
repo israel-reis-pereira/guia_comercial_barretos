@@ -1,0 +1,14 @@
+{
+  "url": "https://www.solutudo.com.br/empregos/sp/barretos/busca",
+  "titulo": "Vagas de emprego em Barretos, SP",
+  "capturadoEm": "2026-12-09T14:04:31.429963+00:00",
+  "pasta": "referencias_ia\\www-solutudo-com-br__empregos-sp-barretos-busca",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

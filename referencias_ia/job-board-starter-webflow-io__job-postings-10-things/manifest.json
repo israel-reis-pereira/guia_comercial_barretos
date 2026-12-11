@@ -1,0 +1,14 @@
+{
+  "url": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer",
+  "titulo": "Job Board Starter",
+  "capturadoEm": "2026-12-08T22:58:04.088784+00:00",
+  "pasta": "referencias_ia\\job-board-starter-webflow-io__job-postings-10-things-nobody-told-you-about-being-a-web-designer",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

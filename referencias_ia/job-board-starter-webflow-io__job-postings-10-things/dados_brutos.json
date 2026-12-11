@@ -1,0 +1,743 @@
+{
+  "url": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer",
+  "titulo": "Job Board Starter",
+  "capturadoEm": "2026-12-08T22:58:04.088784+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Lato, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 3251
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Lato, sans-serif",
+      "fontSize": "38px",
+      "fontWeight": "700",
+      "lineHeight": "57px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "20px 0px 10px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 952,
+      "height": 57
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Lato, sans-serif",
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "lineHeight": "48px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "20px 0px 10px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 702,
+      "height": 48
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Lato, sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "lineHeight": "36px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "20px 0px 10px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 702,
+      "height": 36
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Lato, sans-serif",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "lineHeight": "30px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 20px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 702,
+      "height": 90
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(41, 139, 229)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Lato, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "100%",
+      "width": 120,
+      "height": 31
+    },
+    "button": {
+      "encontrado": false
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgb(249, 249, 249)",
+      "fontFamily": "Lato, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "15px 0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 70
+    },
+    "main": {
+      "encontrado": false
+    },
+    "footer": {
+      "encontrado": false
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(51, 51, 51)",
+      "rgb(41, 139, 229)",
+      "rgb(34, 34, 34)",
+      "rgb(255, 255, 255)",
+      "rgb(107, 107, 107)",
+      "rgb(249, 249, 249)",
+      "rgb(0, 0, 0)",
+      "rgb(71, 71, 71)",
+      "rgb(170, 173, 176)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 249, 249)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(221, 221, 221)",
+      "rgb(41, 139, 229)",
+      "rgb(216, 237, 255)"
+    ],
+    "fontes": [
+      "Lato, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "navbar",
+        "ariaLabel": null,
+        "texto": "Home Categories About Post a Job"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": "w-dropdown-list-0",
+        "classes": "dropdown-list-wrapper w-dropdown-list",
+        "ariaLabel": null,
+        "texto": "All OtherBusiness & ManagementContractCopywritingCustomer SupportDesignDevOps & SysadminFinance and LegalFull-TimeProductProgrammingSales and Marketing"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "10 Things Nobody Told You About Being a Web Designer"
+      },
+      {
+        "tag": "h1",
+        "texto": "10 Things Nobody Told You About Being a Web Designer"
+      },
+      {
+        "tag": "h2",
+        "texto": "In consequatur exercitationem sunt."
+      },
+      {
+        "tag": "h3",
+        "texto": "Fuga eligendi iure et voluptatem veritatis et unde."
+      },
+      {
+        "tag": "h2",
+        "texto": "Consequuntur molestiae quod quam mollitia quidem ut aperiam modi."
+      },
+      {
+        "tag": "h3",
+        "texto": "Tempora porro consequatur qui beatae dolor ut consequatur modi est."
+      },
+      {
+        "tag": "h2",
+        "texto": "Tempora dicta voluptatem."
+      },
+      {
+        "tag": "h3",
+        "texto": "Culpa qui corrupti suscipit error blanditiis qui."
+      },
+      {
+        "tag": "h3",
+        "texto": "You also might like these jobs"
+      },
+      {
+        "tag": "h3",
+        "texto": "5 Principles Of Effective Web Design"
+      },
+      {
+        "tag": "h3",
+        "texto": "Why We Love Webflow (And You Should, Too!)"
+      },
+      {
+        "tag": "h3",
+        "texto": "14 Common Misconceptions About Web Design"
+      },
+      {
+        "tag": "h3",
+        "texto": "This is a Title!"
+      },
+      {
+        "tag": "h3",
+        "texto": "This is a Title!"
+      }
+    ],
+    "links": [
+      {
+        "texto": "",
+        "href": "https://job-board-starter.webflow.io/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Home",
+        "href": "https://job-board-starter.webflow.io/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "All Other",
+        "href": "https://job-board-starter.webflow.io/category/all-other",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Business & Management",
+        "href": "https://job-board-starter.webflow.io/category/business-management",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contract",
+        "href": "https://job-board-starter.webflow.io/category/contract",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Copywriting",
+        "href": "https://job-board-starter.webflow.io/category/copywriting",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Customer Support",
+        "href": "https://job-board-starter.webflow.io/category/customer-support",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Design",
+        "href": "https://job-board-starter.webflow.io/category/design",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DevOps & Sysadmin",
+        "href": "https://job-board-starter.webflow.io/category/dev-ops-sysadmin",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Finance and Legal",
+        "href": "https://job-board-starter.webflow.io/category/finance-and-legal",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Full-Time",
+        "href": "https://job-board-starter.webflow.io/category/full-time",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Product",
+        "href": "https://job-board-starter.webflow.io/category/product",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Programming",
+        "href": "https://job-board-starter.webflow.io/category/programming",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sales and Marketing",
+        "href": "https://job-board-starter.webflow.io/category/sales-and-marketing",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "About",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Post a Job",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Home",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "About",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contact",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Menu",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Text Link",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Post a Job for $99",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Back to the home page",
+        "href": "https://job-board-starter.webflow.io/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "More jobs from this company",
+        "href": "https://job-board-starter.webflow.io/company/judson-bogan",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DevOps & Sysadmin",
+        "href": "https://job-board-starter.webflow.io/category/dev-ops-sysadmin",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Apply Now",
+        "href": "https://www.youtube.com/",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Spotify 5 Principles Of Effective Web Design Full-Time/USA",
+        "href": "https://job-board-starter.webflow.io/job-postings/5-principles-of-effective-web-design",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Copywriting",
+        "href": "https://job-board-starter.webflow.io/category/copywriting",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DevOps & Sysadmin",
+        "href": "https://job-board-starter.webflow.io/category/dev-ops-sysadmin",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "All Other",
+        "href": "https://job-board-starter.webflow.io/category/all-other",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contract",
+        "href": "https://job-board-starter.webflow.io/category/contract",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Finance and Legal",
+        "href": "https://job-board-starter.webflow.io/category/finance-and-legal",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Webflow Why We Love Webflow (And You Should, Too!) Full-Time/USA",
+        "href": "https://job-board-starter.webflow.io/job-postings/why-we-love-webflow-and-you-should-too",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Product",
+        "href": "https://job-board-starter.webflow.io/category/product",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DevOps & Sysadmin",
+        "href": "https://job-board-starter.webflow.io/category/dev-ops-sysadmin",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Spotify 14 Common Misconceptions About Web Design Full-Time/USA",
+        "href": "https://job-board-starter.webflow.io/job-postings/14-common-misconceptions-about-web-design",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DevOps & Sysadmin",
+        "href": "https://job-board-starter.webflow.io/category/dev-ops-sysadmin",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Finance and Legal",
+        "href": "https://job-board-starter.webflow.io/category/finance-and-legal",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contract",
+        "href": "https://job-board-starter.webflow.io/category/contract",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "All Other",
+        "href": "https://job-board-starter.webflow.io/category/all-other",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Apply Now",
+        "href": "https://www.youtube.com/",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "More jobs from this company",
+        "href": "https://job-board-starter.webflow.io/company/judson-bogan",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Let us know!",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Button Text",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Back to Top",
+        "href": "https://job-board-starter.webflow.io/job-postings/10-things-nobody-told-you-about-being-a-web-designer#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://webflow.com/?utm_campaign=brandjs",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 33,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "w-dyn-items",
+            "texto": "All OtherBusiness & ManagementContractCopywritingCustomer SupportDesignDevOps & SysadminFinance and LegalFull-TimeProductProgrammingSales and Marketing",
+            "imagens": 0,
+            "links": 12,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "All Other",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "Business & Management",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "Contract",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "Copywriting",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "Customer Support",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "Design",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "DevOps & Sysadmin",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "Finance and Legal",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "w-dyn-item",
+            "texto": "Full-Time",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='listing']",
+        "quantidadeDetectada": 3,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "listing-content-wrapper page-lcw",
+            "texto": "Spotify 5 Principles Of Effective Web Design Full-Time/USA",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "listing-content-wrapper page-lcw",
+            "texto": "Webflow Why We Love Webflow (And You Should, Too!) Full-Time/USA",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "listing-content-wrapper page-lcw",
+            "texto": "Spotify 14 Common Misconceptions About Web Design Full-Time/USA",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

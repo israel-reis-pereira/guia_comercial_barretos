@@ -1,0 +1,1472 @@
+{
+  "url": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos",
+  "titulo": "O que fazer em Barretos (SP): pontos turísticos e dicas",
+  "capturadoEm": "2026-12-08T22:33:30.399412+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(35, 60, 76)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 7836
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Georgia, \"Times New Roman\", serif",
+      "fontSize": "96px",
+      "fontWeight": "400",
+      "lineHeight": "107.52px",
+      "letterSpacing": "-3.36px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "750px",
+      "width": 750,
+      "height": 108
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(18, 51, 74)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Georgia, \"Times New Roman\", serif",
+      "fontSize": "43.2px",
+      "fontWeight": "400",
+      "lineHeight": "48.384px",
+      "letterSpacing": "-1.512px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 720,
+      "height": 48
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(18, 51, 74)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "19.52px",
+      "fontWeight": "700",
+      "lineHeight": "24.4px",
+      "letterSpacing": "-0.488px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 542,
+      "height": 24
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(228, 241, 231)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "11.52px",
+      "fontWeight": "750",
+      "lineHeight": "19.008px",
+      "letterSpacing": "1.9584px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 14px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1200,
+      "height": 19
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(7, 86, 163)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "15px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 187,
+      "height": 56
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(7, 86, 163)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "13.76px",
+      "fontWeight": "700",
+      "lineHeight": "22.704px",
+      "letterSpacing": "normal",
+      "borderRadius": "7px",
+      "boxShadow": "none",
+      "padding": "9px 10px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 216,
+      "height": 41
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(35, 60, 76)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 483,
+      "height": 52
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(35, 60, 76)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 7460
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(35, 60, 76)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 281
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(35, 60, 76)",
+      "rgb(7, 86, 163)",
+      "rgb(18, 51, 74)",
+      "rgb(93, 112, 124)",
+      "rgb(255, 255, 255)",
+      "rgb(225, 237, 242)",
+      "rgb(228, 241, 231)",
+      "rgb(244, 249, 252)",
+      "rgb(214, 228, 234)",
+      "rgb(39, 118, 70)",
+      "rgb(31, 93, 58)",
+      "rgb(154, 106, 18)",
+      "rgb(138, 100, 32)",
+      "rgb(168, 194, 210)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(237, 245, 248)",
+      "rgb(18, 51, 74)",
+      "rgb(227, 240, 227)",
+      "rgb(7, 86, 163)",
+      "rgb(217, 52, 43)",
+      "rgb(246, 245, 239)",
+      "rgb(164, 71, 15)",
+      "rgba(18, 51, 74, 0.65)",
+      "rgb(255, 243, 232)",
+      "rgb(28, 66, 88)"
+    ],
+    "fontes": [
+      "\"Segoe UI\", Arial, sans-serif",
+      "Georgia, \"Times New Roman\", serif",
+      "Georgia, serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "site-header",
+        "ariaLabel": null,
+        "texto": "Buscar Início Rotas Destinos Estados e cidades PT-BR · ES · EN"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": "navegacao",
+        "classes": "main-nav",
+        "ariaLabel": "Navegação principal",
+        "texto": "Início Rotas Destinos Estados e cidades PT-BR · ES · EN"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": "conteudo",
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Sudeste / São Paulo / Barretos SÃO PAULO Barretos No destino Águas Sertanejas. Na foto: Região dos Lagos e área urbana de Barretos ao entardecer. Entrar Já sabe o nome do lugar? Bu"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "hero destination-hero",
+        "ariaLabel": null,
+        "texto": "Sudeste / São Paulo / Barretos SÃO PAULO Barretos No destino Águas Sertanejas."
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "breadcrumbs",
+        "ariaLabel": "Caminho da página",
+        "texto": "Sudeste / São Paulo / Barretos"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "faixa-busca",
+        "ariaLabel": null,
+        "texto": "Já sabe o nome do lugar? Buscar Escreva o nome do lugar e escolha na lista: país, rota, destino, estado, cidade, atrativo, sabor ou festa. Ainda não escolheu o lugar? Que tal novas"
+      },
+      {
+        "tag": "form",
+        "role": "search",
+        "id": null,
+        "classes": "campo-busca",
+        "ariaLabel": null,
+        "texto": "Já sabe o nome do lugar? Buscar Escreva o nome do lugar e escolha na lista: país, rota, destino, estado, cidade, atrativo, sabor ou festa. Ainda não escolheu o lugar? Que tal novas"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "a-cidade",
+        "classes": "section container abertura-cidade",
+        "ariaLabel": null,
+        "texto": "A CIDADE O que esperar de Barretos. Cidade do norte do estado de São Paulo, fundada no século XIX e ligada desde cedo ao comércio de gado. É conhecida pela cultura do peão de boiad"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "container boxes-cidade quatro",
+        "ariaLabel": null,
+        "texto": "Onde se Hospedar 68 lugares para ficar em Barretos. → Onde Comer 25 lugares para comer em Barretos. → Mapa de Barretos 20 lugares no mapa: onde ficar e onde comer, por bairro. → Su"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "recursos",
+        "classes": "section container",
+        "ariaLabel": null,
+        "texto": "TÍTULOS E DESTAQUES DE BARRETOS Festa conhecida no país Festa do Peão de Boiadeiro de Barretos"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "festas",
+        "classes": "section container",
+        "ariaLabel": null,
+        "texto": "FESTAS E EVENTOS Festas em Barretos As datas mudam a cada ano: confirme a data deste ano antes de viajar. agosto Festa popular · Barretos Festa do Peão de Boiadeiro de Barretos Em "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "city-card festa-cartao",
+        "ariaLabel": null,
+        "texto": "agosto Festa popular · Barretos Festa do Peão de Boiadeiro de Barretos Em agosto, durante cerca de onze dias, em geral na segunda quinzena do mês. A grande festa de rodeio e de cul"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "o-que-fazer",
+        "classes": "section container",
+        "ariaLabel": null,
+        "texto": "A EXPERIÊNCIA DO LUGAR O que fazer em Barretos Parque do Peão Catedral do Divino Espírito Santo Região dos Lagos Museu Histórico, Artístico e Folclórico Ruy Menezes Barretos · SP ·"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "oqf-menu",
+        "ariaLabel": "Atrativos",
+        "texto": "Parque do Peão Catedral do Divino Espírito Santo Região dos Lagos Museu Histórico, Artístico e Folclórico Ruy Menezes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "ponto-8642",
+        "classes": "story-card",
+        "ariaLabel": null,
+        "texto": "Barretos · SP · Parque Parque do Peão Complexo onde acontece a Festa do Peão de Boiadeiro desde 1985, com a arena de rodeio em forma de ferradura projetada por Oscar Niemeyer e o M"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "ponto-8643",
+        "classes": "story-card",
+        "ariaLabel": null,
+        "texto": "Barretos · SP · Catedral Catedral do Divino Espírito Santo Igreja principal de Barretos, no centro, dedicada ao padroeiro da cidade, no lugar ligado à fundação: os fundadores doara"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "ponto-8644",
+        "classes": "story-card",
+        "ariaLabel": null,
+        "texto": "Barretos · SP · Parque urbano Região dos Lagos Parque urbano de Barretos com lagos ornamentais ligados por pistas de caminhada, ciclovia e áreas de lazer. É o principal passeio ao "
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": "ponto-11235",
+        "classes": "story-card",
+        "ariaLabel": null,
+        "texto": "Barretos · SP · Museu Museu Histórico, Artístico e Folclórico Ruy Menezes Museu municipal no antigo Paço Municipal de Barretos, prédio de 1907 coroado por águias, na Praça Francisc"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "sua-viagem",
+        "classes": "section container",
+        "ariaLabel": null,
+        "texto": "ANTES DE IR Sua viagem a Barretos Barretos – SP Destino Águas Sertanejas a cerca de 420 km de São Paulo Como chegar Aeroporto de São José do Rio Preto (SJP) São José do Rio Preto ·"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "roteiro",
+        "classes": "section soft-section",
+        "ariaLabel": null,
+        "texto": "ROTEIRO SUGERIDO Uma ordem que funciona Montada com os atrativos que estão nesta página. Nada de correria: é para dar tempo de ver. Um dia em Barretos MANHÃ Parque do Peão e Memori"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "perguntas",
+        "classes": "section container",
+        "ariaLabel": null,
+        "texto": "ANTES DE IR Perguntas frequentes O que ver em Barretos fora da Festa do Peão? Qual a distância entre Barretos e Olímpia? Qual o aeroporto mais próximo de Barretos? O Parque do Peão"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "fotos-viajantes",
+        "classes": "section container fotos-viajantes",
+        "ariaLabel": null,
+        "texto": "Viajante, envie experiências através de fotos Até 5 fotos de cada lugar que você visitou."
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "container section small-section",
+        "ariaLabel": null,
+        "texto": "Ver o destino Águas Sertanejas Buscar outra cidade"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "site-footer",
+        "ariaLabel": null,
+        "texto": "Tem hotel, pousada ou casa de temporada? Apareça no Cidade Turismo. Tem restaurante, bar ou café? Apareça no Cidade Turismo. É prestador de serviços? Agências, guias, passeios e tr"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Navegação do rodapé",
+        "texto": "Sobre Como usar Termos de uso Política de privacidade Aplicativo Contato"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "O que esperar de Barretos."
+      },
+      {
+        "tag": "h3",
+        "texto": "Onde se Hospedar"
+      },
+      {
+        "tag": "h3",
+        "texto": "Onde Comer"
+      },
+      {
+        "tag": "h3",
+        "texto": "Mapa de Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Sua viagem"
+      },
+      {
+        "tag": "h2",
+        "texto": "Festas em Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Festa do Peão de Boiadeiro de Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "O que fazer em Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Parque do Peão"
+      },
+      {
+        "tag": "h3",
+        "texto": "Catedral do Divino Espírito Santo"
+      },
+      {
+        "tag": "h3",
+        "texto": "Região dos Lagos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Museu Histórico, Artístico e Folclórico Ruy Menezes"
+      },
+      {
+        "tag": "h2",
+        "texto": "Sua viagem a Barretos"
+      },
+      {
+        "tag": "h3",
+        "texto": "Como chegar"
+      },
+      {
+        "tag": "h3",
+        "texto": "Quantos dias"
+      },
+      {
+        "tag": "h3",
+        "texto": "Quando ir"
+      },
+      {
+        "tag": "h3",
+        "texto": "Precisa de carro?"
+      },
+      {
+        "tag": "h2",
+        "texto": "Uma ordem que funciona"
+      },
+      {
+        "tag": "h2",
+        "texto": "Perguntas frequentes"
+      }
+    ],
+    "links": [
+      {
+        "texto": "Pular para o conteúdo",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos#conteudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cidade Turismo — início",
+        "href": "https://cidadeturismo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/antartida",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/america-do-sul",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/argentina/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/bolivia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/chile/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/colombia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/equador/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/guiana/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/guiana-francesa/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/ilhas-malvinas/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/paraguai/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/peru/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/suriname/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/uruguai/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/venezuela/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/europa",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/albania/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/alemanha/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/austria/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/belgica/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/croacia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/dinamarca/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/eslovaquia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/eslovenia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/espanha/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/finlandia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/franca/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/grecia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/holanda/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/hungria/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/irlanda/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/islandia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/italia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/luxemburgo/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/noruega/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/polonia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/portugal/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/reino-unido/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/republica-tcheca/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/suecia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/suica/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/turquia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/america-do-norte",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/bermudas/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/canada/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/estados-unidos/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/groenlandia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/mexico/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/saint-pierre-e-miquelon/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/america-central-e-caribe",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/republica-dominicana/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/asia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/japao/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/turquia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/africa",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/africa-do-sul/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/egito/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/oceania",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/australia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/fiji/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/nova-zelandia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/papua-nova-guine/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Início",
+        "href": "https://cidadeturismo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rotas",
+        "href": "https://cidadeturismo.com.br/rotas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Destinos",
+        "href": "https://cidadeturismo.com.br/destinos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estados e cidades",
+        "href": "https://cidadeturismo.com.br/estados-e-cidades",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "ES",
+        "href": "https://cidadeturismo.com/brasil/es/sudeste/sao-paulo/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "EN",
+        "href": "https://cidadeturismo.com/brasil/en/sudeste/sao-paulo/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sudeste",
+        "href": "https://cidadeturismo.com.br/sudeste",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Paulo",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "No destino Águas Sertanejas",
+        "href": "https://cidadeturismo.com.br/destinos/aguas-sertanejas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Entrar",
+        "href": "https://cidadeturismo.com.br/entrar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ainda não escolheu o lugar? Que tal novas experiências!",
+        "href": "https://cidadeturismo.com.br/turismo-no-seu-momento",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://play.google.com/store/apps/details?id=br.com.mxtecnologia.cidadeturismo&hl=pt_BR",
+        "target": null,
+        "rel": "noopener"
+      },
+      {
+        "texto": "WhatsApp",
+        "href": "https://wa.me/?text=Barretos%2C%20SP%20https%3A%2F%2Fcidadeturismo.com.br%2Fsudeste%2Fsao-paulo%2Fbarretos",
+        "target": null,
+        "rel": "noopener"
+      },
+      {
+        "texto": "Onde se Hospedar 68 lugares para ficar em Barretos. →",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/onde-ficar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde Comer 25 lugares para comer em Barretos. →",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/onde-comer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Mapa de Barretos 20 lugares no mapa: onde ficar e onde comer, por bairro. →",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/mapa",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sua viagem como chegar · quantos dias · roteiro · perguntas →",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos#sua-viagem",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "agosto Festa popular · Barretos Festa do Peão de Boiadeiro de Barretos Em agosto, durante cerca de onze dias, em geral na segunda quinzena do mês. A grande fest",
+        "href": "https://cidadeturismo.com.br/festas/festa-do-peao-de-boiadeiro-de-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Calendário de festas do Brasil",
+        "href": "https://cidadeturismo.com.br/festas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Parque do Peão",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/o-que-fazer#ponto-8642",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Catedral do Divino Espírito Santo",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/o-que-fazer#ponto-8643",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Região dos Lagos",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/o-que-fazer#ponto-8644",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Museu Histórico, Artístico e Folclórico Ruy Menezes",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/o-que-fazer#ponto-11235",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/parque-do-peao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Parque do Peão",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/parque-do-peao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conhecer Parque do Peão",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/parque-do-peao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/catedral-do-divino-espirito-santo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Catedral do Divino Espírito Santo",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/catedral-do-divino-espirito-santo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conhecer Catedral do Divino Espírito Santo",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/catedral-do-divino-espirito-santo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/regiao-dos-lagos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Região dos Lagos",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/regiao-dos-lagos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conhecer Região dos Lagos",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/regiao-dos-lagos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/museu-historico-artistico-e-folclorico-ruy-menezes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Museu Histórico, Artístico e Folclórico Ruy Menezes",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/museu-historico-artistico-e-folclorico-ruy-menezes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conhecer Museu Histórico, Artístico e Folclórico Ruy Menezes",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/atrativo/museu-historico-artistico-e-folclorico-ruy-menezes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver tudo o que fazer em Barretos",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/o-que-fazer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Águas Sertanejas",
+        "href": "https://cidadeturismo.com.br/destinos/aguas-sertanejas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Viajante, envie experiências através de fotos Até 5 fotos de cada lugar que você visitou.",
+        "href": "https://cidadeturismo.com.br/enviar-fotos?cidade=2690#enviar",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Ver o destino Águas Sertanejas",
+        "href": "https://cidadeturismo.com.br/destinos/aguas-sertanejas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Buscar outra cidade",
+        "href": "https://cidadeturismo.com.br/estados-e-cidades",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tem hotel, pousada ou casa de temporada? Apareça no Cidade Turismo.",
+        "href": "https://cidadeturismo.com.br/para-hoteleiros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tem restaurante, bar ou café? Apareça no Cidade Turismo.",
+        "href": "https://cidadeturismo.com.br/para-restaurantes/aparecer-no-guia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "É prestador de serviços? Agências, guias, passeios e transfer: apareça no Cidade Turismo.",
+        "href": "https://cidadeturismo.com.br/para-agencias-e-guias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sistemas para o seu negócio Reservas, cardápio, site e aplicativo para hospedagem, restaurante e serviços.",
+        "href": "https://cidadeturismo.com.br/para-hoteleiros/integracao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cidade Turismo — início",
+        "href": "https://cidadeturismo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sobre",
+        "href": "https://cidadeturismo.com.br/sobre",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Como usar",
+        "href": "https://cidadeturismo.com.br/como-usar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Termos de uso",
+        "href": "https://cidadeturismo.com.br/termos-de-uso",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Política de privacidade",
+        "href": "https://cidadeturismo.com.br/politica-de-privacidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aplicativo",
+        "href": "https://cidadeturismo.com.br/aplicativo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://cidadeturismo.com.br/fale-conosco",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Saiba mais",
+        "href": "https://cidadeturismo.com.br/termos-de-uso",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DADOS DE LOCALIZAÇÃO: © COLABORADORES DO OPENSTREETMAP",
+        "href": "https://www.openstreetmap.org/copyright",
+        "target": null,
+        "rel": "noopener"
+      },
+      {
+        "texto": "DESENVOLVIDO POR",
+        "href": "https://mxtecnologia.dev.br/?utm_source=cidadeturismo&utm_medium=referral&utm_campaign=sistemas-integrados&utm_content=logo-rodape&utm_term=brasil",
+        "target": "_blank",
+        "rel": "noopener"
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://cidadeturismo.com.br/estados-e-cidades",
+        "method": "get",
+        "role": "search",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "q",
+            "placeholder": "País, rota, destino, cidade, atrativo, sabor ou festa",
+            "ariaLabel": "Buscar destino, região, estado, cidade ou atrativo"
+          }
+        ]
+      },
+      {
+        "action": "https://cidadeturismo.com.br/minha-conta?handler=Guardar",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "tipo",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "alvoId",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "destinoId",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "retorno",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "__RequestVerificationToken",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://cidadeturismo.com.br/minha-conta?handler=Curtir",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "tipo",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "alvoId",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "retorno",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "__RequestVerificationToken",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "article",
+        "quantidadeDetectada": 5,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "city-card festa-cartao",
+            "texto": "agosto Festa popular · Barretos Festa do Peão de Boiadeiro de Barretos Em agosto, durante cerca de onze dias, em geral na segunda quinzena do mês. A grande festa de rodeio e de cultura sertaneja de Barretos, no interior ",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "story-card",
+            "texto": "Barretos · SP · Parque Parque do Peão Complexo onde acontece a Festa do Peão de Boiadeiro desde 1985, com a arena de rodeio em forma de ferradura projetada por Oscar Niemeyer e o Memorial do Peão de Boiadeiro, que conta ",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "story-card",
+            "texto": "Barretos · SP · Catedral Catedral do Divino Espírito Santo Igreja principal de Barretos, no centro, dedicada ao padroeiro da cidade, no lugar ligado à fundação: os fundadores doaram terras ao Divino Espírito Santo para a",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "story-card",
+            "texto": "Barretos · SP · Parque urbano Região dos Lagos Parque urbano de Barretos com lagos ornamentais ligados por pistas de caminhada, ciclovia e áreas de lazer. É o principal passeio ao ar livre da cidade. Conhecer Região dos ",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "story-card",
+            "texto": "Barretos · SP · Museu Museu Histórico, Artístico e Folclórico Ruy Menezes Museu municipal no antigo Paço Municipal de Barretos, prédio de 1907 coroado por águias, na Praça Francisco Barreto. O acervo reúne objetos da his",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 7,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "city-card festa-cartao",
+            "texto": "agosto Festa popular · Barretos Festa do Peão de Boiadeiro de Barretos Em agosto, durante cerca de onze dias, em geral na segunda quinzena do mês. A grande festa de rodeio e de cultura sertaneja de Barretos, no interior ",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card-photo",
+            "texto": "agosto",
+            "imagens": 1,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "card-body",
+            "texto": "Festa popular · Barretos Festa do Peão de Boiadeiro de Barretos Em agosto, durante cerca de onze dias, em geral na segunda quinzena do mês. A grande festa de rodeio e de cultura sertaneja de Barretos, no interior de São ",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "story-card",
+            "texto": "Barretos · SP · Parque Parque do Peão Complexo onde acontece a Festa do Peão de Boiadeiro desde 1985, com a arena de rodeio em forma de ferradura projetada por Oscar Niemeyer e o Memorial do Peão de Boiadeiro, que conta ",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "story-card",
+            "texto": "Barretos · SP · Catedral Catedral do Divino Espírito Santo Igreja principal de Barretos, no centro, dedicada ao padroeiro da cidade, no lugar ligado à fundação: os fundadores doaram terras ao Divino Espírito Santo para a",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "story-card",
+            "texto": "Barretos · SP · Parque urbano Região dos Lagos Parque urbano de Barretos com lagos ornamentais ligados por pistas de caminhada, ciclovia e áreas de lazer. É o principal passeio ao ar livre da cidade. Conhecer Região dos ",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "story-card",
+            "texto": "Barretos · SP · Museu Museu Histórico, Artístico e Folclórico Ruy Menezes Museu municipal no antigo Paço Municipal de Barretos, prédio de 1907 coroado por águias, na Praça Francisco Barreto. O acervo reúne objetos da his",
+            "imagens": 1,
+            "links": 3,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 2,
+        "amostra": [
+          {
+            "tag": "span",
+            "classes": "item",
+            "texto": "Destino Águas Sertanejas",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "item",
+            "texto": "a cerca de 420 km de São Paulo",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

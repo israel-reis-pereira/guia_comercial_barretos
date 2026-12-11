@@ -1,0 +1,14 @@
+{
+  "url": "https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+  "titulo": "Pizzaria Md Barretos Ltda em Barretos, SP | Marmitarias | Solutudo",
+  "capturadoEm": "2026-12-09T14:02:49.788635+00:00",
+  "pasta": "referencias_ia\\www-solutudo-com-br__empresas-sp-barretos-marmitarias-pizzaria-md-barretos-ltda-1238801",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

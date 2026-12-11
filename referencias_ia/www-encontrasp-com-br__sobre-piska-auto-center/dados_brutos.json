@@ -1,0 +1,1132 @@
+{
+  "url": "https://www.encontrasp.com.br/sobre/piska-auto-center",
+  "titulo": "Piska Auto Center em Barretos - SP | Guia São Paulo",
+  "capturadoEm": "2026-12-08T22:23:50.224819+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 3635
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(113, 119, 124)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "22.4px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "7.875px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 788,
+      "height": 26
+    },
+    "h2": {
+      "encontrado": false
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(113, 119, 124)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "200",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "20px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 788,
+      "height": 18
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(113, 113, 113)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "7.875px 0px 15.75px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 788,
+      "height": 18
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(14, 146, 193)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "inline",
+      "maxWidth": "none",
+      "width": 35,
+      "height": 23
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(246, 153, 13)",
+      "fontFamily": "Arial",
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "4.16667px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "inline-block",
+      "maxWidth": "none",
+      "width": 43,
+      "height": 36
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "14.4px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "6px 0px 0px 2.32812px",
+      "margin": "0px -2.32812px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1172,
+      "height": 22
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 3260
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 250
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(0, 0, 0)",
+      "rgb(14, 146, 193)",
+      "rgb(43, 41, 106)",
+      "rgb(113, 113, 113)",
+      "rgb(74, 74, 74)",
+      "rgb(60, 64, 67)",
+      "rgb(113, 119, 124)",
+      "rgb(100, 100, 100)",
+      "rgb(51, 51, 51)",
+      "rgb(187, 187, 187)",
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 102)",
+      "rgb(0, 0, 255)",
+      "rgb(255, 0, 0)",
+      "rgb(170, 170, 170)",
+      "rgb(48, 48, 48)",
+      "rgb(173, 173, 173)",
+      "rgb(25, 25, 25)",
+      "rgb(0, 0, 51)",
+      "rgb(139, 140, 141)",
+      "rgb(246, 153, 13)",
+      "rgb(255, 153, 0)",
+      "rgb(246, 144, 13)",
+      "rgb(0, 0, 187)",
+      "rgb(176, 176, 176)",
+      "rgb(153, 153, 153)",
+      "rgb(123, 123, 123)",
+      "rgb(107, 103, 82)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(43, 41, 106)",
+      "rgb(246, 153, 13)",
+      "rgb(248, 249, 250)",
+      "rgb(232, 240, 254)",
+      "rgb(218, 220, 224)",
+      "rgb(233, 233, 233)",
+      "rgb(245, 245, 245)",
+      "rgb(92, 184, 92)",
+      "rgb(0, 177, 199)",
+      "rgb(250, 250, 250)",
+      "rgb(242, 242, 242)",
+      "rgb(246, 249, 250)",
+      "rgb(246, 144, 13)",
+      "rgb(110, 110, 110)",
+      "rgb(7, 94, 84)",
+      "rgb(208, 232, 241)",
+      "rgb(255, 245, 196)",
+      "rgb(0, 0, 0)"
+    ],
+    "fontes": [
+      "Arial, sans-serif",
+      "Impact, fonteencontra, Arial, sans-serif",
+      "Arial",
+      "\"Google Sans\", Roboto, Arial, sans-serif",
+      "Arial, Helvetica, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": "headertop",
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "ENCONTRASP Entrar | Anuncie: com destaque ou grátis"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": "menunav",
+        "classes": "menunav",
+        "ariaLabel": null,
+        "texto": "Pneus em Barretos"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Descobrir mais Consultar Obras Apoio ao Cidadão serviço PISKA AUTO CENTER Não verificada Compartilhar (1 avaliação) Loja de pneus e oficina mecânica completa em barretos. Onde Fica"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Descobrir mais Consultar Obras Apoio ao Cidadão serviço PISKA AUTO CENTER Não verificada Compartilhar (1 avaliação) Loja de pneus e oficina mecânica completa em barretos. Onde Fica"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": "idfooter",
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "ENCONTRASP.COM.BR O encontrasp.com.br é o guia mais completo de comércios, serviços e empresas de São Paulo, reunindo informações, contatos e localização dos estabelecimentos da re"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "PISKA AUTO CENTER"
+      },
+      {
+        "tag": "h3",
+        "texto": "ÚLTIMAS AVALIAÇÕES SOBRE PISKA AUTO CENTER"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pesquisas Relacionadas"
+      },
+      {
+        "tag": "h3",
+        "texto": "Locais Próximos - Onde Fica:"
+      },
+      {
+        "tag": "h3",
+        "texto": "Veja também:"
+      }
+    ],
+    "links": [
+      {
+        "texto": "Abrir menu",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "ENCONTRASP",
+        "href": "https://www.encontrasp.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Entrar",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "com destaque",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "grátis",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Pneus em Barretos",
+        "href": "https://www.encontrasp.com.br/pneus-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Não verificada",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "(1 avaliação)",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pneus",
+        "href": "https://www.encontrasp.com.br/guia/pneus",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos",
+        "href": "https://www.encontrasp.com.br/cidade/barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pneus em Barretos",
+        "href": "https://www.encontrasp.com.br/pneus-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "ver telefone",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "(17) 99748-3337",
+        "href": "tel:017997483337",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ligar",
+        "href": "tel:017997483337",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.facebook.com/PiskaAutoCenter",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.instagram.com/piska_autocenter",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "www.piskaautocenter.com.br/",
+        "href": "https://www.piskaautocenter.com.br/",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Peça Orçamento Grátis",
+        "href": "https://www.encontrasp.com.br/orcamento/pneus-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Gostei",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conteúdo inválido",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "0 gostaram",
+        "href": "javascript:void(0)",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Essa empresa é minha",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Pneu Center",
+        "href": "https://www.encontrasp.com.br/sobre/pneu-center",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Piska Auto Center",
+        "href": "https://www.encontrasp.com.br/sobre/piska-auto-center",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Veículos",
+        "href": "https://www.encontrasp.com.br/categoria/veiculos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Alarmes",
+        "href": "https://www.encontrasp.com.br/alarmes-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Alinhamento e Balanceamento",
+        "href": "https://www.encontrasp.com.br/alinhamento-e-balanceamento-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Auto Peças",
+        "href": "https://www.encontrasp.com.br/auto-pecas-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Auto-Elétrico",
+        "href": "https://www.encontrasp.com.br/auto-eletrico-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barcos",
+        "href": "https://www.encontrasp.com.br/barcos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Baterias",
+        "href": "https://www.encontrasp.com.br/baterias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Bloqueadores Veiculares",
+        "href": "https://www.encontrasp.com.br/bloqueadores-veiculares-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Borracharias",
+        "href": "https://www.encontrasp.com.br/borracharias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Câmbio Automático",
+        "href": "https://www.encontrasp.com.br/cambio-automatico-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Capacetes e Acessórios",
+        "href": "https://www.encontrasp.com.br/capacetes-e-acessorios-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Centro Automotivo",
+        "href": "https://www.encontrasp.com.br/centro-automotivo-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Concessionárias",
+        "href": "https://www.encontrasp.com.br/concessionarias-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Concessionárias de Motos",
+        "href": "https://www.encontrasp.com.br/concessionarias-de-motos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conserto e Peças de Caminhão",
+        "href": "https://www.encontrasp.com.br/conserto-e-pecas-de-caminhao-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conserto e Peças de Motos",
+        "href": "https://www.encontrasp.com.br/conserto-e-pecas-de-motos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Escapamentos",
+        "href": "https://www.encontrasp.com.br/escapamentos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estacionamentos",
+        "href": "https://www.encontrasp.com.br/estacionamentos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estética Automotiva",
+        "href": "https://www.encontrasp.com.br/estetica-automotiva-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estética de Motos",
+        "href": "https://www.encontrasp.com.br/estetica-de-motos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Freios",
+        "href": "https://www.encontrasp.com.br/freios-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Funilaria e Pintura",
+        "href": "https://www.encontrasp.com.br/funilaria-e-pintura-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Injeção Eletrônica",
+        "href": "https://www.encontrasp.com.br/injecao-eletronica-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Instalação Kit GNV",
+        "href": "https://www.encontrasp.com.br/instalacao-kit-gnv-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Insulfilm",
+        "href": "https://www.encontrasp.com.br/insulfilm-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Lanternagem e Pintura",
+        "href": "https://www.encontrasp.com.br/lanternagem-e-pintura-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Lava-Rápidos",
+        "href": "https://www.encontrasp.com.br/lava-rapidos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Limpeza de Bancos",
+        "href": "https://www.encontrasp.com.br/limpeza-de-bancos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Locadoras de Veículos",
+        "href": "https://www.encontrasp.com.br/locadoras-de-veiculos-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Lojas de Carros",
+        "href": "https://www.encontrasp.com.br/lojas-de-carros-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Lubrificantes",
+        "href": "https://www.encontrasp.com.br/lubrificantes-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Martelinho de Ouro",
+        "href": "https://www.encontrasp.com.br/martelinho-de-ouro-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Moto Clubes",
+        "href": "https://www.encontrasp.com.br/moto-clubes-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Motores a Gás",
+        "href": "https://www.encontrasp.com.br/motores-a-gas-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Oficinas Mecânicas",
+        "href": "https://www.encontrasp.com.br/oficinas-mecanicas-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Peças e Acessórios",
+        "href": "https://www.encontrasp.com.br/pecas-e-acess%C3%B3rios-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Peças Usadas",
+        "href": "https://www.encontrasp.com.br/pecas-usadas-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Película Protetora",
+        "href": "https://www.encontrasp.com.br/pelicula-protetora-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pneus",
+        "href": "https://www.encontrasp.com.br/pneus-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Postos de Gasolina",
+        "href": "https://www.encontrasp.com.br/postos-de-gasolina-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Retíficas de Motores",
+        "href": "https://www.encontrasp.com.br/retificas-de-motores-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Revendas de Automóveis",
+        "href": "https://www.encontrasp.com.br/revendas-de-automoveis-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rodas",
+        "href": "https://www.encontrasp.com.br/rodas-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Som Automotivo",
+        "href": "https://www.encontrasp.com.br/som-automotivo-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Suspensão",
+        "href": "https://www.encontrasp.com.br/suspensao-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tratores",
+        "href": "https://www.encontrasp.com.br/tratores-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Troca de óleo e Filtro",
+        "href": "https://www.encontrasp.com.br/troca-de-oleo-e-filtro-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tunning",
+        "href": "https://www.encontrasp.com.br/tunning-em-barretos-sp",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrasp.com.br/www.facebook.com/encontrasp",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrasp.com.br/twitter.com/encontrasp",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrasp.com.br/",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Sobre encontrasp.com.br",
+        "href": "https://www.encontrasp.com.br/tudo-sobre/sobre-guia-sao-paulo",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Fale Conosco",
+        "href": "https://www.encontrasp.com.br/tudo-sobre/contato",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Anuncie",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Termos de Uso",
+        "href": "https://www.encontrasp.com.br/tudo-sobre/termos-de-uso",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Política de Privacidade",
+        "href": "https://www.encontrasp.com.br/tudo-sobre/politica-de-privacidade",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Cadastrar",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aguarde...",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Já tenho minha conta",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Entrar",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aguarde...",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ainda não tenho conta",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Esqueci minha senha",
+        "href": "javascript:void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Enviar",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "voltar",
+        "href": "javascript: void(0);",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Close",
+        "href": "javascript:void(0)",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://www.encontrasp.com.br/mynewurl",
+        "target": "_blank",
+        "rel": null
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://www.encontrasp.com.br/busca.php",
+        "method": "get",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "q",
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/registresegrv.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "apelido",
+            "placeholder": "Nome",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email",
+            "placeholder": "E-mail",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "password",
+            "name": "senha",
+            "placeholder": "Senha",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/autenticacao.php",
+        "method": "post",
+        "role": "presentation",
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "login",
+            "placeholder": "E-mail",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "password",
+            "name": "senha",
+            "placeholder": "Senha",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/esquecisenhaenviar.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "login",
+            "placeholder": "Digite seu e-mail",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/mandacontato.php",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "idempresa",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "linkcompleto",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "nomedositezap",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "seu_nome",
+            "placeholder": "Digite seu nome aqui...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "seu_telefone",
+            "placeholder": "Digite seu telefone aqui...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "sua_cidade",
+            "placeholder": "Digite sua cidade aqui...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "mensagem",
+            "placeholder": "Digite sua mensagem aqui...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "button",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.encontrasp.com.br/sobre/piska-auto-center",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "idempresareivindi",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "idempresasuggeedit",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "button",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "button",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 13,
+        "amostra": [
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Home",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Anuncie",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Fale Conosco",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Cadastre sua Empresa",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Login",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "menumobile-item",
+            "texto": "Cadastre-se",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "itemmenu",
+            "texto": "Pneus em Barretos",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "item",
+            "texto": "Seu anúncio com destaque em nosso site",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "item",
+            "texto": "Divulgue na sua região para o morador",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "li",
+            "classes": "item",
+            "texto": "Anúncio visível 24 horas por dia",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

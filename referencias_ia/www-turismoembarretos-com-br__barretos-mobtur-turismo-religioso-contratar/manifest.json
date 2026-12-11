@@ -1,0 +1,14 @@
+{
+  "url": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso/contratar",
+  "titulo": "Contratar passeio | Barretos MobTur",
+  "capturadoEm": "2026-12-08T22:19:20.390133+00:00",
+  "pasta": "referencias_ia\\www-turismoembarretos-com-br__barretos-mobtur-turismo-religioso-contratar",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

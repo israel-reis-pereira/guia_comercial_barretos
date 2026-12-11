@@ -1,0 +1,978 @@
+{
+  "url": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/mapa",
+  "titulo": "Mapa de Barretos (SP): onde ficar e onde comer por bairro",
+  "capturadoEm": "2026-12-08T22:34:46.893773+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(35, 60, 76)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 2005
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(18, 51, 74)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Georgia, \"Times New Roman\", serif",
+      "fontSize": "46.4px",
+      "fontWeight": "400",
+      "lineHeight": "51.968px",
+      "letterSpacing": "-1.624px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1200,
+      "height": 52
+    },
+    "h2": {
+      "encontrado": false
+    },
+    "h3": {
+      "encontrado": false
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(39, 118, 70)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "11.52px",
+      "fontWeight": "750",
+      "lineHeight": "19.008px",
+      "letterSpacing": "1.9584px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px 0px 10px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1200,
+      "height": 19
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(7, 86, 163)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "15px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 187,
+      "height": 56
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(7, 86, 163)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "13.76px",
+      "fontWeight": "700",
+      "lineHeight": "22.704px",
+      "letterSpacing": "normal",
+      "borderRadius": "7px",
+      "boxShadow": "none",
+      "padding": "9px 10px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 216,
+      "height": 41
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(35, 60, 76)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 483,
+      "height": 52
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(35, 60, 76)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 1629
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(35, 60, 76)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26.4px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 281
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(35, 60, 76)",
+      "rgb(7, 86, 163)",
+      "rgb(18, 51, 74)",
+      "rgb(93, 112, 124)",
+      "rgb(39, 118, 70)",
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)",
+      "rgb(51, 51, 51)",
+      "rgb(0, 120, 168)",
+      "rgb(168, 194, 210)"
+    ],
+    "coresFundo": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(237, 245, 248)",
+      "rgb(227, 240, 227)",
+      "rgb(7, 86, 163)",
+      "rgb(238, 243, 244)",
+      "rgb(154, 169, 177)",
+      "rgba(255, 255, 255, 0.8)",
+      "rgb(242, 247, 252)",
+      "rgba(18, 51, 74, 0.65)",
+      "rgb(255, 243, 232)",
+      "rgb(246, 245, 239)",
+      "rgb(28, 66, 88)"
+    ],
+    "fontes": [
+      "\"Segoe UI\", Arial, sans-serif",
+      "Georgia, \"Times New Roman\", serif",
+      "\"Helvetica Neue\", Arial, Helvetica, sans-serif",
+      "\"Lucida Console\", Monaco, monospace"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "site-header",
+        "ariaLabel": null,
+        "texto": "Buscar Início Rotas Destinos Estados e cidades PT-BR · ES · EN"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": "navegacao",
+        "classes": "main-nav",
+        "ariaLabel": "Navegação principal",
+        "texto": "Início Rotas Destinos Estados e cidades PT-BR · ES · EN"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": "conteudo",
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Sudeste / São Paulo / Barretos / O mapa ONDE FICAR E ONDE COMER Mapa de Barretos. Entrar Onde se hospedar Onde comer Sua viagem Barretos Tudo Onde ficar Onde comer Bairro Todos os "
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "page-hero compact com-foto",
+        "ariaLabel": null,
+        "texto": "Sudeste / São Paulo / Barretos / O mapa ONDE FICAR E ONDE COMER Mapa de Barretos."
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "breadcrumbs escuro",
+        "ariaLabel": "Caminho da página",
+        "texto": "Sudeste / São Paulo / Barretos / O mapa"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "abas-cidade",
+        "ariaLabel": "Seções de Barretos",
+        "texto": "Onde se hospedar Onde comer Sua viagem Barretos"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "section container",
+        "ariaLabel": null,
+        "texto": "Tudo Onde ficar Onde comer Bairro Todos os bairros América Centro Diva Dom João Bosco Doutor Paulo Prata Jardim Ramos Jardim Silvia Jardim Universitário Los Angeles Nobre Ville Ped"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "site-footer",
+        "ariaLabel": null,
+        "texto": "Tem hotel, pousada ou casa de temporada? Apareça no Cidade Turismo. Tem restaurante, bar ou café? Apareça no Cidade Turismo. É prestador de serviços? Agências, guias, passeios e tr"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": "Navegação do rodapé",
+        "texto": "Sobre Como usar Termos de uso Política de privacidade Aplicativo Contato"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Mapa de Barretos."
+      }
+    ],
+    "links": [
+      {
+        "texto": "Pular para o conteúdo",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/mapa#conteudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cidade Turismo — início",
+        "href": "https://cidadeturismo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/antartida",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/america-do-sul",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/argentina/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/bolivia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/chile/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/colombia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/equador/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/guiana/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/guiana-francesa/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/ilhas-malvinas/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/paraguai/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/peru/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/suriname/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/uruguai/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/venezuela/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/europa",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/albania/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/alemanha/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/austria/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/belgica/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/croacia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/dinamarca/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/eslovaquia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/eslovenia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/espanha/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/finlandia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/franca/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/grecia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/holanda/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/hungria/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/irlanda/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/islandia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/italia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/luxemburgo/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/noruega/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/polonia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/portugal/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/reino-unido/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/republica-tcheca/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/suecia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/suica/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/turquia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/america-do-norte",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/bermudas/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/canada/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/estados-unidos/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/groenlandia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/mexico/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/saint-pierre-e-miquelon/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/america-central-e-caribe",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/republica-dominicana/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/asia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/japao/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/turquia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/africa",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/africa-do-sul/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/egito/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/mundo/oceania",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/australia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/fiji/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/nova-zelandia/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com/papua-nova-guine/pt-br",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Início",
+        "href": "https://cidadeturismo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Rotas",
+        "href": "https://cidadeturismo.com.br/rotas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Destinos",
+        "href": "https://cidadeturismo.com.br/destinos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estados e cidades",
+        "href": "https://cidadeturismo.com.br/estados-e-cidades",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "ES",
+        "href": "https://cidadeturismo.com/brasil/es/sudeste/sao-paulo/barretos/mapa",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "EN",
+        "href": "https://cidadeturismo.com/brasil/en/sudeste/sao-paulo/barretos/map",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sudeste",
+        "href": "https://cidadeturismo.com.br/sudeste",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "São Paulo",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Entrar",
+        "href": "https://cidadeturismo.com.br/entrar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde se hospedar",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/onde-ficar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Onde comer",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/onde-comer",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sua viagem",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos#sua-viagem",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Barretos",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "+",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/mapa#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "−",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/mapa#",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Leaflet",
+        "href": "https://leafletjs.com/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "OpenStreetMap",
+        "href": "https://www.openstreetmap.org/copyright",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Hospedagem",
+        "href": "https://cidadeturismo.com.br/para-hoteleiros/aparecer-no-guia",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Restaurante",
+        "href": "https://cidadeturismo.com.br/para-restaurantes/aparecer-no-guia",
+        "target": null,
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tem hotel, pousada ou casa de temporada? Apareça no Cidade Turismo.",
+        "href": "https://cidadeturismo.com.br/para-hoteleiros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Tem restaurante, bar ou café? Apareça no Cidade Turismo.",
+        "href": "https://cidadeturismo.com.br/para-restaurantes/aparecer-no-guia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "É prestador de serviços? Agências, guias, passeios e transfer: apareça no Cidade Turismo.",
+        "href": "https://cidadeturismo.com.br/para-agencias-e-guias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sistemas para o seu negócio Reservas, cardápio, site e aplicativo para hospedagem, restaurante e serviços.",
+        "href": "https://cidadeturismo.com.br/para-hoteleiros/integracao",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cidade Turismo — início",
+        "href": "https://cidadeturismo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sobre",
+        "href": "https://cidadeturismo.com.br/sobre",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Como usar",
+        "href": "https://cidadeturismo.com.br/como-usar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Termos de uso",
+        "href": "https://cidadeturismo.com.br/termos-de-uso",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Política de privacidade",
+        "href": "https://cidadeturismo.com.br/politica-de-privacidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aplicativo",
+        "href": "https://cidadeturismo.com.br/aplicativo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://cidadeturismo.com.br/fale-conosco",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Saiba mais",
+        "href": "https://cidadeturismo.com.br/termos-de-uso",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "DADOS DE LOCALIZAÇÃO: © COLABORADORES DO OPENSTREETMAP",
+        "href": "https://www.openstreetmap.org/copyright",
+        "target": null,
+        "rel": "noopener"
+      },
+      {
+        "texto": "DESENVOLVIDO POR",
+        "href": "https://mxtecnologia.dev.br/?utm_source=cidadeturismo&utm_medium=referral&utm_campaign=sistemas-integrados&utm_content=logo-rodape&utm_term=brasil",
+        "target": "_blank",
+        "rel": "noopener"
+      }
+    ],
+    "formularios": [],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 20,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Água Doce Cachaçaria Restaurante · Primavera",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Apartamento em Barretos Diária e Mensal Hospedagem · Nobre Ville",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Barretos Country Park & Resort Hospedagem · Dom João Bosco",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Barretos Park Hotel Hospedagem · Jardim Silvia",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Camping do Bira Hospedagem · Los Angeles",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "CASA DE APOIO CABOS E SOLDADOS BARRETOS S.P Hospedagem · Jardim Universitário",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Drops Motel Barretos Hospedagem · Santa Cecília",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Enzo Pizzaria e Choperia Restaurante · Pedro Cavalini",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Hotel Dan Inn Barretos Hospedagem · Centro",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "item s",
+            "texto": "Hotel ibis Barretos Hospedagem · Jardim Ramos",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

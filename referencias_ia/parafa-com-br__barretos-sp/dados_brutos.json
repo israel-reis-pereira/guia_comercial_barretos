@@ -1,0 +1,1277 @@
+{
+  "url": "https://parafa.com.br/barretos-sp",
+  "titulo": "Empresas em barretos/SP | Parafa",
+  "capturadoEm": "2026-12-08T22:38:13.739000+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "oklch(1 0 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 2667
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "oklch(0.99 0.005 250)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "36px",
+      "fontWeight": "800",
+      "lineHeight": "40px",
+      "letterSpacing": "-0.9px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1112,
+      "height": 40
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "lineHeight": "22px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "16px 0px 0px",
+      "display": "flow-root",
+      "maxWidth": "none",
+      "width": 310,
+      "height": 22
+    },
+    "h3": {
+      "encontrado": false
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "4px 0px 0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1112,
+      "height": 20
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 95,
+      "height": 32
+    },
+    "button": {
+      "encontrado": false
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "oklch(0.53 0.03 258)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 368,
+      "height": 20
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 2517
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "oklch(0.22 0.05 264)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 85
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "oklch(0.22 0.05 264)",
+      "oklch(0.99 0.005 250)",
+      "oklch(0.31 0.16 264)",
+      "oklch(0.53 0.03 258)",
+      "oklch(0.26 0.06 264)",
+      "rgb(255, 255, 255)",
+      "oklch(0.45 0.22 264)",
+      "rgb(74, 74, 74)",
+      "rgb(60, 64, 67)"
+    ],
+    "coresFundo": [
+      "oklch(1 0 0)",
+      "rgba(0, 0, 0, 0)",
+      "oklch(0.45 0.22 264)",
+      "oklch(0.84 0.17 87)",
+      "rgb(11, 87, 208)",
+      "oklch(0.96 0.015 255)",
+      "rgb(248, 249, 250)",
+      "rgb(232, 240, 254)",
+      "rgb(255, 255, 255)",
+      "rgb(218, 220, 224)"
+    ],
+    "fontes": [
+      "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, sans-serif",
+      "Roboto",
+      "\"Google Sans\", Roboto, Arial, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur",
+        "ariaLabel": null,
+        "texto": "parafa Empresas Categorias Estados Blog Contato Cadastro de empresas"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "flex items-center gap-2 text-sm font-medium text-muted-foreground sm:gap-3 md:gap-7",
+        "ariaLabel": null,
+        "texto": "Empresas Categorias Estados Blog Contato"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "Início barretos/SP Empresas em barretos 9254 empresas cadastradasAprender Economia Colchões - Lojas Fabiana Lopes Santana Colchões ME Telefones, endereço e horário de atendimento a"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "hero-surface",
+        "ariaLabel": null,
+        "texto": "Início barretos/SP Empresas em barretos 9254 empresas cadastradasAprender Economia"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "flex items-center gap-1.5 text-sm text-primary-foreground/70",
+        "ariaLabel": null,
+        "texto": "Início barretos/SP"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Colchões - Lojas Fabiana Lopes Santana Colchões ME Telefones, endereço e horário de atendimento atualizados. Ver telefone Fortaleza — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Eventos - Organização e Promoção F K Organização de Eventos e Serviços de Decorações Telefones, endereço e horário de atendimento atualizados. Ver telefone Nogueira — Barretos/SP V"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Transporte Rodoviário Expresso Itamarati S/A Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Advocacia - Escritórios Exatas Cobranças Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Cobrança - Agências Exata Cobrança Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Consultores de Empresas Exame Assessoria Consultoria Empresarial Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Informática Exacts Informática Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Cópias Xerográficas e Heliográficas Evaldo Cópias Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Moto-Táxi Moto Taxi Fenix Ver telefone Derby Clube — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Festas - Art - Aluguel Park Gasper Ver telefone Alto Sumaré — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Vidraçarias Vidraçaria Alu Vidros Ver telefone Res Ide Daher — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Chaveiros Chaveiro Barretos Ver telefone Bom Jesus — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Banho e Tosa Estética Canina Cássio Telefones, endereço e horário de atendimento atualizados. Ver telefone Nogueira — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Despachantes Conquistta Despachante e Contabilidade Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Perfumarias Essencial Perfumaria Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Máquinas Agrícolas Agri Motor Ver telefone São Francisco — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Arquitetos Paula, Aluísio C Ver telefone Centro — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Roupas Unissex - Lojas BBM Roupas Ver telefone Pedro Cavalini — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Lavanderias Maximum Clean Lavanderia Ver telefone Nogueira — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "article",
+        "role": null,
+        "id": null,
+        "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+        "ariaLabel": null,
+        "texto": "Despachantes Placasil Indústria e Comércio Ltda Ver telefone América — Barretos/SP Ver detalhes"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "mt-8 flex items-center justify-center gap-6 text-sm",
+        "ariaLabel": "Páginas de empresas",
+        "texto": "Página 1 de 463 Próxima →"
+      },
+      {
+        "tag": "aside",
+        "role": null,
+        "id": null,
+        "classes": "mx-auto flex w-full flex-col items-center gap-2 ",
+        "ariaLabel": "Publicidade",
+        "texto": "PUBLICIDADE Descobrir mais Pecuária e Gado Ver Tratores Consultar Atlas"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "border-t border-border",
+        "ariaLabel": null,
+        "texto": "parafa © 2026 Parafa. Todos os direitos reservados.Pecuária e Gado"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h1",
+        "texto": "Empresas em barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Fabiana Lopes Santana Colchões ME"
+      },
+      {
+        "tag": "h2",
+        "texto": "F K Organização de Eventos e Serviços de Decorações"
+      },
+      {
+        "tag": "h2",
+        "texto": "Expresso Itamarati S/A"
+      },
+      {
+        "tag": "h2",
+        "texto": "Exatas Cobranças"
+      },
+      {
+        "tag": "h2",
+        "texto": "Exata Cobrança"
+      },
+      {
+        "tag": "h2",
+        "texto": "Exame Assessoria Consultoria Empresarial"
+      },
+      {
+        "tag": "h2",
+        "texto": "Exacts Informática"
+      },
+      {
+        "tag": "h2",
+        "texto": "Evaldo Cópias"
+      },
+      {
+        "tag": "h2",
+        "texto": "Moto Taxi Fenix"
+      },
+      {
+        "tag": "h2",
+        "texto": "Park Gasper"
+      },
+      {
+        "tag": "h2",
+        "texto": "Vidraçaria Alu Vidros"
+      },
+      {
+        "tag": "h2",
+        "texto": "Chaveiro Barretos"
+      },
+      {
+        "tag": "h2",
+        "texto": "Estética Canina Cássio"
+      },
+      {
+        "tag": "h2",
+        "texto": "Conquistta Despachante e Contabilidade"
+      },
+      {
+        "tag": "h2",
+        "texto": "Essencial Perfumaria"
+      },
+      {
+        "tag": "h2",
+        "texto": "Agri Motor"
+      },
+      {
+        "tag": "h2",
+        "texto": "Paula, Aluísio C"
+      },
+      {
+        "tag": "h2",
+        "texto": "BBM Roupas"
+      },
+      {
+        "tag": "h2",
+        "texto": "Maximum Clean Lavanderia"
+      },
+      {
+        "tag": "h2",
+        "texto": "Placasil Indústria e Comércio Ltda"
+      }
+    ],
+    "links": [
+      {
+        "texto": "parafa",
+        "href": "https://parafa.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empresas",
+        "href": "https://parafa.com.br/empresas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Categorias",
+        "href": "https://parafa.com.br/categorias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estados",
+        "href": "https://parafa.com.br/estados",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Blog",
+        "href": "https://parafa.com.br/blog",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Contato",
+        "href": "https://parafa.com.br/contato",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastro de empresas",
+        "href": "https://parafa.com.br/anuncie",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Início",
+        "href": "https://parafa.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Fabiana Lopes Santana Colchões ME",
+        "href": "https://parafa.com.br/barretos-sp/colchoes/colchoes-lojas/99369/fabiana-lopes-santana-colchoes-me",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/colchoes/colchoes-lojas/99369/fabiana-lopes-santana-colchoes-me",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/colchoes/colchoes-lojas/99369/fabiana-lopes-santana-colchoes-me",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "F K Organização de Eventos e Serviços de Decorações",
+        "href": "https://parafa.com.br/barretos-sp/feiras-e-eventos/eventos-organizacao-e-promocao/99185/f-k-organizacao-de-eventos-e-servicos-de-decoracoes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/feiras-e-eventos/eventos-organizacao-e-promocao/99185/f-k-organizacao-de-eventos-e-servicos-de-decoracoes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/feiras-e-eventos/eventos-organizacao-e-promocao/99185/f-k-organizacao-de-eventos-e-servicos-de-decoracoes",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Expresso Itamarati S/A",
+        "href": "https://parafa.com.br/barretos-sp/transporte/transporte-rodoviario/98762/expresso-itamarati-s+a",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/transporte/transporte-rodoviario/98762/expresso-itamarati-s+a",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/transporte/transporte-rodoviario/98762/expresso-itamarati-s+a",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Exatas Cobranças",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/advocacia-escritorios/98299/exatas-cobrancas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/advocacia-escritorios/98299/exatas-cobrancas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/advocacia-escritorios/98299/exatas-cobrancas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Exata Cobrança",
+        "href": "https://parafa.com.br/barretos-sp/contabilidade-escritorios/cobranca-agencias/98270/exata-cobranca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/contabilidade-escritorios/cobranca-agencias/98270/exata-cobranca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/contabilidade-escritorios/cobranca-agencias/98270/exata-cobranca",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Exame Assessoria Consultoria Empresarial",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/consultores-de-empresas/98252/exame-assessoria-consultoria-empresarial",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/consultores-de-empresas/98252/exame-assessoria-consultoria-empresarial",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/consultores-de-empresas/98252/exame-assessoria-consultoria-empresarial",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Exacts Informática",
+        "href": "https://parafa.com.br/barretos-sp/informatica/informatica/98245/exacts-informatica",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/informatica/informatica/98245/exacts-informatica",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/informatica/informatica/98245/exacts-informatica",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Evaldo Cópias",
+        "href": "https://parafa.com.br/barretos-sp/copias-xerograficas-e-heliograficas/copias-xerograficas-e-heliograficas/98011/evaldo-copias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/copias-xerograficas-e-heliograficas/copias-xerograficas-e-heliograficas/98011/evaldo-copias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/copias-xerograficas-e-heliograficas/copias-xerograficas-e-heliograficas/98011/evaldo-copias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Moto Taxi Fenix",
+        "href": "https://parafa.com.br/barretos-sp/taxi-e-moto-taxi/moto-taxi/974706/moto-taxi-fenix",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/taxi-e-moto-taxi/moto-taxi/974706/moto-taxi-fenix",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/taxi-e-moto-taxi/moto-taxi/974706/moto-taxi-fenix",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Park Gasper",
+        "href": "https://parafa.com.br/barretos-sp/festas/festas-art-aluguel/974620/park-gasper",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/festas/festas-art-aluguel/974620/park-gasper",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/festas/festas-art-aluguel/974620/park-gasper",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vidraçaria Alu Vidros",
+        "href": "https://parafa.com.br/barretos-sp/vidro/vidracarias/974587/vidracaria-alu-vidros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/vidro/vidracarias/974587/vidracaria-alu-vidros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/vidro/vidracarias/974587/vidracaria-alu-vidros",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Chaveiro Barretos",
+        "href": "https://parafa.com.br/barretos-sp/chaveiros/chaveiros/974002/chaveiro-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/chaveiros/chaveiros/974002/chaveiro-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/chaveiros/chaveiros/974002/chaveiro-barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Estética Canina Cássio",
+        "href": "https://parafa.com.br/barretos-sp/pet-shop/banho-e-tosa/97284/estetica-canina-cassio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/pet-shop/banho-e-tosa/97284/estetica-canina-cassio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/pet-shop/banho-e-tosa/97284/estetica-canina-cassio",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conquistta Despachante e Contabilidade",
+        "href": "https://parafa.com.br/barretos-sp/despachantes/despachantes/970379/conquistta-despachante-e-contabilidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/despachantes/despachantes/970379/conquistta-despachante-e-contabilidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/despachantes/despachantes/970379/conquistta-despachante-e-contabilidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Essencial Perfumaria",
+        "href": "https://parafa.com.br/barretos-sp/beleza-e-estetica/perfumarias/96857/essencial-perfumaria",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/beleza-e-estetica/perfumarias/96857/essencial-perfumaria",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/beleza-e-estetica/perfumarias/96857/essencial-perfumaria",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Agri Motor",
+        "href": "https://parafa.com.br/barretos-sp/agricultura-e-pecuaria/maquinas-agricolas/961308/agri-motor",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/agricultura-e-pecuaria/maquinas-agricolas/961308/agri-motor",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/agricultura-e-pecuaria/maquinas-agricolas/961308/agri-motor",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Paula, Aluísio C",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/arquitetos/961298/paula-aluisio-c",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/arquitetos/961298/paula-aluisio-c",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/profissionais-liberais/arquitetos/961298/paula-aluisio-c",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "BBM Roupas",
+        "href": "https://parafa.com.br/barretos-sp/roupas-calcados-e-acessorios/roupas-unissex-lojas/961273/bbm-roupas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/roupas-calcados-e-acessorios/roupas-unissex-lojas/961273/bbm-roupas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/roupas-calcados-e-acessorios/roupas-unissex-lojas/961273/bbm-roupas",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Maximum Clean Lavanderia",
+        "href": "https://parafa.com.br/barretos-sp/lavanderias/lavanderias/961257/maximum-clean-lavanderia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/lavanderias/lavanderias/961257/maximum-clean-lavanderia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/lavanderias/lavanderias/961257/maximum-clean-lavanderia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Placasil Indústria e Comércio Ltda",
+        "href": "https://parafa.com.br/barretos-sp/despachantes/despachantes/961243/placasil-industria-e-comercio-ltda",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver telefone",
+        "href": "https://parafa.com.br/barretos-sp/despachantes/despachantes/961243/placasil-industria-e-comercio-ltda",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ver detalhes",
+        "href": "https://parafa.com.br/barretos-sp/despachantes/despachantes/961243/placasil-industria-e-comercio-ltda",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Próxima →",
+        "href": "https://parafa.com.br/barretos-sp?page=2",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "formularios": [],
+    "blocosRepetitivos": [
+      {
+        "seletor": "article",
+        "quantidadeDetectada": 20,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Colchões - Lojas Fabiana Lopes Santana Colchões ME Telefones, endereço e horário de atendimento atualizados. Ver telefone Fortaleza — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Eventos - Organização e Promoção F K Organização de Eventos e Serviços de Decorações Telefones, endereço e horário de atendimento atualizados. Ver telefone Nogueira — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Transporte Rodoviário Expresso Itamarati S/A Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Advocacia - Escritórios Exatas Cobranças Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Cobrança - Agências Exata Cobrança Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Consultores de Empresas Exame Assessoria Consultoria Empresarial Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Informática Exacts Informática Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Cópias Xerográficas e Heliográficas Evaldo Cópias Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Moto-Táxi Moto Taxi Fenix Ver telefone Derby Clube — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Festas - Art - Aluguel Park Gasper Ver telefone Alto Sumaré — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 40,
+        "amostra": [
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Colchões - Lojas Fabiana Lopes Santana Colchões ME Telefones, endereço e horário de atendimento atualizados. Ver telefone Fortaleza — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mt-4 text-base font-semibold leading-snug text-card-foreground line-clamp-2",
+            "texto": "Fabiana Lopes Santana Colchões ME",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Eventos - Organização e Promoção F K Organização de Eventos e Serviços de Decorações Telefones, endereço e horário de atendimento atualizados. Ver telefone Nogueira — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mt-4 text-base font-semibold leading-snug text-card-foreground line-clamp-2",
+            "texto": "F K Organização de Eventos e Serviços de Decorações",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Transporte Rodoviário Expresso Itamarati S/A Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mt-4 text-base font-semibold leading-snug text-card-foreground line-clamp-2",
+            "texto": "Expresso Itamarati S/A",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Advocacia - Escritórios Exatas Cobranças Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mt-4 text-base font-semibold leading-snug text-card-foreground line-clamp-2",
+            "texto": "Exatas Cobranças",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Cobrança - Agências Exata Cobrança Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "h2",
+            "classes": "mt-4 text-base font-semibold leading-snug text-card-foreground line-clamp-2",
+            "texto": "Exata Cobrança",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 129,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-3 sm:px-5",
+            "texto": "parafa Empresas Categorias Estados Blog Contato Cadastro de empresas",
+            "imagens": 0,
+            "links": 7,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "flex shrink-0 items-center gap-2",
+            "texto": "parafa",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground",
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "nav",
+            "classes": "flex items-center gap-2 text-sm font-medium text-muted-foreground sm:gap-3 md:gap-7",
+            "texto": "Empresas Categorias Estados Blog Contato",
+            "imagens": 0,
+            "links": 5,
+            "botoes": 0
+          },
+          {
+            "tag": "nav",
+            "classes": "flex items-center gap-1.5 text-sm text-primary-foreground/70",
+            "texto": "Início barretos/SP",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "flex items-center justify-between gap-3",
+            "texto": "Colchões - Lojas",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "mt-4 pt-3 border-t border-border/60 flex flex-wrap items-center justify-between gap-2",
+            "texto": "Ver telefone",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "inline-flex items-center gap-1.5 text-sm font-semibold text-foreground hover:text-primary transition-colors",
+            "texto": "Ver telefone",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "mt-4 flex items-center justify-between border-t border-border pt-4",
+            "texto": "Fortaleza — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "span",
+            "classes": "inline-flex items-center gap-1.5 text-xs text-muted-foreground truncate max-w-[180px]",
+            "texto": "Fortaleza — Barretos/SP",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='grid'] > *",
+        "quantidadeDetectada": 21,
+        "amostra": [
+          {
+            "tag": "svg",
+            "classes": {},
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Colchões - Lojas Fabiana Lopes Santana Colchões ME Telefones, endereço e horário de atendimento atualizados. Ver telefone Fortaleza — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Eventos - Organização e Promoção F K Organização de Eventos e Serviços de Decorações Telefones, endereço e horário de atendimento atualizados. Ver telefone Nogueira — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Transporte Rodoviário Expresso Itamarati S/A Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Advocacia - Escritórios Exatas Cobranças Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Cobrança - Agências Exata Cobrança Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Consultores de Empresas Exame Assessoria Consultoria Empresarial Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Informática Exacts Informática Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Cópias Xerográficas e Heliográficas Evaldo Cópias Telefones, endereço e horário de atendimento atualizados. Ver telefone Centro — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          },
+          {
+            "tag": "article",
+            "classes": "flex flex-col rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-[var(--shadow-soft)]",
+            "texto": "Moto-Táxi Moto Taxi Fenix Ver telefone Derby Clube — Barretos/SP Ver detalhes",
+            "imagens": 0,
+            "links": 3,
+            "botoes": 0
+          }
+        ]
+      }
+    ]
+  }
+}

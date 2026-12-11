@@ -1,0 +1,14 @@
+{
+  "url": "https://parafa.com.br/barretos-sp/feiras-e-eventos/eventos-organizacao-e-promocao/99185/f-k-organizacao-de-eventos-e-servicos-de-decoracoes",
+  "titulo": "F K Organização de Eventos e Serviços de Decorações | Parafa",
+  "capturadoEm": "2026-12-08T22:38:46.772898+00:00",
+  "pasta": "referencias_ia\\parafa-com-br__barretos-sp-feiras-e-eventos-eventos-organizacao-e-promocao-99185-f-k-organizacao-de-eventos-e-servicos-de-decoracoes",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

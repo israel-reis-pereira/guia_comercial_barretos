@@ -1,0 +1,22 @@
+# Dependências e builds
+node_modules/
+dist/
+.astro/
+.wrangler/
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Dados brutos em GB e backups locais (nunca versionar no Git)
+dados_das_empresas/dados_abertos/
+dados_das_empresas/painel_de_dados/arquivos_bkp/
+dados_das_empresas/*.csv
+docs/leis_de_contrato/
+*.zip
+
+# Logs e editor
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+# Cloudflare Workers with Static Assets — Guia Comercial de Barretos (v1)
+name = "guia-comercial-barretos"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"

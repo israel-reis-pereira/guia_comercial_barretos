@@ -1,0 +1,1 @@
+"Autorizo a divulgação das informações enviadas no Mapa Comercial de Barretos, desde que sejam públicas e relacionadas ao negócio. Entendo que os dados poderão ser revisados, corrigidos ou removidos mediante solicitação."

@@ -1,0 +1,14 @@
+{
+  "url": "https://www.encontrabarretos.com/empresas/casa-do-churrasqueiro-de-barretos/",
+  "titulo": "Casa Do Churrasqueiro De Barretos: Churrasqueiras e Lareiras em Barretos",
+  "capturadoEm": "2026-12-08T22:21:54.577367+00:00",
+  "pasta": "referencias_ia\\www-encontrabarretos-com__empresas-casa-do-churrasqueiro-de-barretos",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

@@ -1,0 +1,14 @@
+{
+  "url": "https://www.turismoembarretos.com.br/barretos-mobtur/turismo-religioso",
+  "titulo": "Experiência Barretos MobTur | Turismo em Barretos",
+  "capturadoEm": "2026-12-08T22:18:45.468811+00:00",
+  "pasta": "referencias_ia\\www-turismoembarretos-com-br__barretos-mobtur-turismo-religioso",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

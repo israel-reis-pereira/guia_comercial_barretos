@@ -1,0 +1,30 @@
+{
+  "secret-scanner": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/check-secrets.mjs"
+          }
+        ]
+      }
+    ]
+  },
+  "post-build-verifier": {
+    "enabled": true,
+    "PostToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/verify-build.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "url": "https://www.leipzig.de/",
+  "titulo": "Startseite leipzig.de - Stadt Leipzig",
+  "capturadoEm": "2026-12-09T14:08:39.624132+00:00",
+  "pasta": "referencias_ia\\www-leipzig-de__home",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

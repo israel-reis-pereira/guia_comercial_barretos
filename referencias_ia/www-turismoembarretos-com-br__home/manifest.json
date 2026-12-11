@@ -1,0 +1,14 @@
+{
+  "url": "https://www.turismoembarretos.com.br/",
+  "titulo": "Turismo em Barretos | O portal turístico de Barretos - SP",
+  "capturadoEm": "2026-12-08T22:17:26.085636+00:00",
+  "pasta": "referencias_ia\\www-turismoembarretos-com-br__home",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

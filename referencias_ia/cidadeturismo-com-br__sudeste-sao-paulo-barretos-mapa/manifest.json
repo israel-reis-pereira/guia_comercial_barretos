@@ -1,0 +1,14 @@
+{
+  "url": "https://cidadeturismo.com.br/sudeste/sao-paulo/barretos/mapa",
+  "titulo": "Mapa de Barretos (SP): onde ficar e onde comer por bairro",
+  "capturadoEm": "2026-12-08T22:34:46.893773+00:00",
+  "pasta": "referencias_ia\\cidadeturismo-com-br__sudeste-sao-paulo-barretos-mapa",
+  "arquivos": [
+    "referencia_desktop.png",
+    "dados_brutos.json",
+    "referencia_ia.md"
+  ],
+  "mobile": false,
+  "ferramenta": "Playwright Python + biblioteca padrão Python",
+  "finalidade": "Referência de estrutura, hierarquia e proporções para criação de um layout original. Não autoriza cópia de marca, textos, imagens ou código-fonte."
+}

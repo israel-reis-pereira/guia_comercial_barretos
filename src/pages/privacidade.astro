@@ -1,6 +1,95 @@
 ---
-import PrivacyView from '@/components/pages/views/PrivacyView.astro';
-import { defaultLocale } from '@/i18n';
+import '../styles/global.css';
+
+const currentYear = new Date().getFullYear();
+const contactEmail = 'contato@israelreispereira.com.br';
 ---
 
-<PrivacyView locale={defaultLocale} />
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f121a" />
+    <meta
+      name="description"
+      content="Política de Privacidade e diretrizes de curadoria sob a LGPD do Guia Comercial de Barretos."
+    />
+    <title>Política de Privacidade · Guia Comercial de Barretos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap nav">
+        <a class="brand" href="/" aria-label="Guia Comercial de Barretos - início">
+          <span class="brand-mark">B</span>
+          <span>
+            Guia Comercial
+            <small>BARRETOS · SÃO PAULO</small>
+          </span>
+        </a>
+        <nav class="nav-actions" aria-label="Navegação principal">
+          <a href="/">Voltar ao guia</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="wrap" style="max-width: 780px">
+        <div class="eyebrow">Transparência e LGPD</div>
+        <h1 style="font-size: clamp(28px, 4vw, 40px)">Política de Privacidade</h1>
+        <p style="color: var(--foreground-muted)">
+          Este portal é mantido por Israel Silva dos Reis Pereira com o objetivo de facilitar a
+          descoberta de comércios e serviços locais em Barretos-SP, em conformidade com a Lei Geral
+          de Proteção de Dados (Lei nº 13.709/2018).
+        </p>
+
+        <div class="card" style="margin-top: 24px">
+          <h2 style="font-size: 20px; margin-top: 0">1. Dados exibidos no diretório</h2>
+          <p style="color: var(--foreground-muted); font-size: 14px">
+            O guia exibe apenas informações comerciais pertinentes (nome fantasia, categoria, bairro,
+            endereço comercial, horário e canais públicos de atendimento), acompanhadas da fonte e
+            da data de verificação. Não publicamos CPF, endereço residencial ou contatos pessoais.
+          </p>
+
+          <h2 style="font-size: 20px">2. Funcionamento estático e cookies</h2>
+          <p style="color: var(--foreground-muted); font-size: 14px">
+            Na v1, o site é 100% estático, não utiliza banco de dados de visitantes e não carrega
+            rastreadores de publicidade ou analytics de terceiros. A hospedagem ocorre na
+            infraestrutura da Cloudflare, que pode registrar logs técnicos de segurança (IP e
+            requisições HTTP) sob legítimo interesse.
+          </p>
+
+          <h2 style="font-size: 20px">3. Alteração ou remoção de cadastro</h2>
+          <p style="color: var(--foreground-muted); font-size: 14px; margin-bottom: 0">
+            Responsáveis por estabelecimentos listados podem solicitar atualização, correção ou
+            remoção imediata das informações pelo e-mail{' '}
+            <a class="text-link" href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+          </p>
+        </div>
+
+        <div class="page-back-row">
+          <a class="btn secondary" href="/">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m12 19-7-7 7-7" />
+              <path d="M19 12H5" />
+            </svg>
+            Voltar ao diretório
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div>© {currentYear} Guia Comercial de Barretos</div>
+        <div><a href="/">Voltar ao diretório</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

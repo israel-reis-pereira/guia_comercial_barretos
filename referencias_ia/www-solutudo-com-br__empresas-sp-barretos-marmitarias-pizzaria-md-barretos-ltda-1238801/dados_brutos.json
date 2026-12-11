@@ -1,0 +1,1160 @@
+{
+  "url": "https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+  "titulo": "Pizzaria Md Barretos Ltda em Barretos, SP | Marmitarias | Solutudo",
+  "capturadoEm": "2026-12-09T14:02:49.788635+00:00",
+  "viewportDesktop": {
+    "width": 1440,
+    "height": 900
+  },
+  "viewportMobile": null,
+  "estilosComputados": {
+    "body": {
+      "encontrado": true,
+      "tag": "body",
+      "color": "rgb(33, 37, 41)",
+      "backgroundColor": "rgb(242, 242, 242)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 3099
+    },
+    "h1": {
+      "encontrado": true,
+      "tag": "h1",
+      "color": "rgb(21, 21, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"DM Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "fontSize": "28.8px",
+      "fontWeight": "800",
+      "lineHeight": "34.56px",
+      "letterSpacing": "-1.008px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 332,
+      "height": 35
+    },
+    "h2": {
+      "encontrado": true,
+      "tag": "h2",
+      "color": "rgb(21, 21, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"DM Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "fontSize": "26px",
+      "fontWeight": "800",
+      "lineHeight": "39px",
+      "letterSpacing": "-0.65px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 898,
+      "height": 39
+    },
+    "h3": {
+      "encontrado": true,
+      "tag": "h3",
+      "color": "rgb(21, 21, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "600",
+      "lineHeight": "28.8px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "p": {
+      "encontrado": true,
+      "tag": "p",
+      "color": "rgb(21, 21, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "18px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 473,
+      "height": 36
+    },
+    "a": {
+      "encontrado": true,
+      "tag": "a",
+      "color": "rgb(13, 110, 253)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "none",
+      "maxWidth": "none",
+      "width": 0,
+      "height": 0
+    },
+    "button": {
+      "encontrado": true,
+      "tag": "button",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(167, 1, 253)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "lineHeight": "21px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "800px",
+      "boxShadow": "none",
+      "padding": "7px 15px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 73,
+      "height": 35
+    },
+    "nav": {
+      "encontrado": true,
+      "tag": "nav",
+      "color": "rgb(33, 37, 41)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 138,
+      "height": 43
+    },
+    "main": {
+      "encontrado": true,
+      "tag": "main",
+      "color": "rgb(77, 77, 77)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "\"DM Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "25.6px",
+      "letterSpacing": "-0.48px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "15px 0px 120px",
+      "margin": "0px",
+      "display": "flex",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 2386
+    },
+    "footer": {
+      "encontrado": true,
+      "tag": "footer",
+      "color": "rgb(33, 37, 41)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "fontFamily": "Poppins, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.35px",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "90px 30px 160px",
+      "margin": "0px",
+      "display": "block",
+      "maxWidth": "none",
+      "width": 1440,
+      "height": 645
+    }
+  },
+  "paletaObservada": {
+    "coresTexto": [
+      "rgb(33, 37, 41)",
+      "rgb(13, 110, 253)",
+      "rgb(21, 21, 21)",
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0)",
+      "rgb(168, 168, 168)",
+      "rgb(119, 119, 119)",
+      "rgb(0, 0, 0)",
+      "rgb(105, 105, 105)",
+      "rgb(88, 88, 88)",
+      "rgb(167, 1, 253)",
+      "rgb(0, 157, 141)",
+      "rgb(127, 127, 127)",
+      "rgb(77, 77, 77)",
+      "rgb(79, 79, 79)",
+      "rgb(101, 101, 101)",
+      "rgb(89, 89, 89)",
+      "rgb(46, 125, 20)",
+      "rgb(88, 21, 28)",
+      "rgb(172, 172, 172)",
+      "rgb(102, 102, 102)",
+      "rgb(57, 151, 0)",
+      "rgb(153, 153, 153)",
+      "rgb(48, 127, 0)",
+      "rgb(64, 64, 64)",
+      "rgb(188, 188, 188)"
+    ],
+    "coresFundo": [
+      "rgb(242, 242, 242)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)",
+      "rgb(167, 1, 253)",
+      "rgb(240, 240, 240)",
+      "rgba(255, 255, 255, 0)",
+      "rgb(65, 119, 241)",
+      "rgb(248, 235, 255)",
+      "rgb(232, 255, 253)",
+      "rgb(231, 246, 224)",
+      "rgb(37, 211, 102)",
+      "rgb(40, 172, 37)",
+      "rgb(229, 39, 26)",
+      "rgb(136, 136, 136)",
+      "rgb(58, 160, 23)",
+      "rgb(248, 215, 218)",
+      "rgb(21, 21, 21)",
+      "rgb(245, 245, 245)",
+      "rgb(191, 255, 152)",
+      "rgb(77, 77, 77)"
+    ],
+    "fontes": [
+      "Poppins, sans-serif",
+      "\"DM Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+    ]
+  },
+  "estruturaSemantica": {
+    "landmarks": [
+      {
+        "tag": "header",
+        "role": null,
+        "id": null,
+        "classes": "internal bg-white",
+        "ariaLabel": null,
+        "texto": "Buscar empresas ou Buscar Empregos Barretos SP Acessar Área do Empresário"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "d-flex align-items-center gap-2",
+        "ariaLabel": null,
+        "texto": "Empregos"
+      },
+      {
+        "tag": "main",
+        "role": null,
+        "id": null,
+        "classes": "details d-flex flex-column align-items-center",
+        "ariaLabel": null,
+        "texto": "Barretos, SP » Marmitarias » Pizzaria Md Barretos Ltda Pizzaria Md Barretos Ltda CNPJ: 24.978.666/0001-87 Compartilhar PRINCIPAL ATIVIDADE Marmitarias Recomendar WHATSAPP (17) 9917"
+      },
+      {
+        "tag": "nav",
+        "role": null,
+        "id": null,
+        "classes": "crumb",
+        "ariaLabel": null,
+        "texto": "Barretos, SP » Marmitarias » Pizzaria Md Barretos Ltda"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "main-block hero",
+        "ariaLabel": null,
+        "texto": "Pizzaria Md Barretos Ltda CNPJ: 24.978.666/0001-87 Compartilhar PRINCIPAL ATIVIDADE Marmitarias Recomendar WHATSAPP (17) 99172-6636 Conversar TELEFONE (17) 99172-6636 Ligar ENDEREÇ"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "main-block about",
+        "ariaLabel": null,
+        "texto": "Sobre a empresa Pizzaria Md Barretos Ltda A empresa Pizzaria Md Barretos Ltda que tem como razão social Pizzaria Md Barretos Ltda - Pizzaria Md Barretos foi fundada em 10/06/2016 e"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "main-block official",
+        "ariaLabel": null,
+        "texto": "Dados oficiais Informações públicas da Receita Federal. CNPJ 24.978.666/0001-87 SITUAÇÃO CADASTRAL Ativa RAZÃO SOCIAL Pizzaria Md Barretos Ltda - Pizzaria Md Barretos DATA DE ABERT"
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": null,
+        "classes": "main-block faq",
+        "ariaLabel": null,
+        "texto": "Perguntas frequentes O que clientes e IAs mais perguntam sobre a empresa Pizzaria Md Barretos Ltda. O que é Pizzaria Md Barretos Ltda? A empresa Pizzaria Md Barretos Ltda trabalha "
+      },
+      {
+        "tag": "section",
+        "role": null,
+        "id": "relatedAdsSection",
+        "classes": "related",
+        "ariaLabel": null,
+        "texto": "Outras ótimas opções Empresas na mesma categoria em Barretos, SP Ver mais opções"
+      },
+      {
+        "tag": "footer",
+        "role": null,
+        "id": null,
+        "classes": "",
+        "ariaLabel": null,
+        "texto": "O maior guia de empresas do Brasil. Sobre nós Cadastre grátis Anuncie com vantagens Redes sociais Baixe grátis o App Solutudo: Institucional Fale com a Solutudo Trabalhe na Solutud"
+      }
+    ],
+    "titulos": [
+      {
+        "tag": "h3",
+        "texto": "Menu"
+      },
+      {
+        "tag": "h1",
+        "texto": "Pizzaria Md Barretos Ltda"
+      },
+      {
+        "tag": "h2",
+        "texto": "Sobre a empresa Pizzaria Md Barretos Ltda"
+      },
+      {
+        "tag": "h2",
+        "texto": "Recomendações"
+      },
+      {
+        "tag": "h2",
+        "texto": "Dados oficiais"
+      },
+      {
+        "tag": "h2",
+        "texto": "Perguntas frequentes"
+      },
+      {
+        "tag": "h3",
+        "texto": "O que é Pizzaria Md Barretos Ltda?"
+      },
+      {
+        "tag": "h3",
+        "texto": "Qual o endereço de Pizzaria Md Barretos Ltda?"
+      },
+      {
+        "tag": "h3",
+        "texto": "Qual o telefone de contato de Pizzaria Md Barretos Ltda?"
+      },
+      {
+        "tag": "h3",
+        "texto": "Pizzaria Md Barretos Ltda tem WhatsApp?"
+      },
+      {
+        "tag": "h2",
+        "texto": "Outras ótimas opções"
+      }
+    ],
+    "links": [
+      {
+        "texto": "",
+        "href": "https://www.solutudo.com.br/cdn-cgi/content?id=3vtLBkPfMKfIbVrY9kvw.roJiRQIf.WUc5PVWC2Rva8-1796825052.268928-1.2.1.1-qgtrjT0wV2MOSx2i1Sx5P4xJTsfTL49C91DTnOl3vVxM692yyaBaAbiNjsC0xLAc",
+        "target": null,
+        "rel": "nofollow noopener"
+      },
+      {
+        "texto": "Política de Privacidade",
+        "href": "https://www.solutudo.com.br/politica-de-privacidade",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Solutudo reconhecida no Prêmio Reclame AQUI 2026",
+        "href": "https://www.solutudo.com.br/premio-reclame-aqui-2026",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Ir para página inicial Solutudo",
+        "href": "https://www.solutudo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empregos",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Acessar Área do Empresário",
+        "href": "https://www.solutudo.com.br/area-do-empresario",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Esqueci minha senha",
+        "href": "https://www.solutudo.com.br/usuarios/esqueci-senha",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Crie sua conta aqui",
+        "href": "https://www.solutudo.com.br/usuarios/cadastrar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empresas",
+        "href": "https://www.solutudo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empregos",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastrar minha empresa",
+        "href": "https://www.solutudo.com.br/sp/barretos/cadastro-gratuito",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Conheça a Solutudo",
+        "href": "https://www.solutudo.com.br/sobre-a-solutudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Suporte Solutudo",
+        "href": "https://wa.me/5514996340966",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Barretos, SP",
+        "href": "https://www.solutudo.com.br/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Marmitarias",
+        "href": "https://www.solutudo.com.br/empresas/sp/barretos/marmitarias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Pizzaria Md Barretos Ltda",
+        "href": "https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "WhatsApp",
+        "href": "https://wa.me/?text=https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Instagram",
+        "href": "https://www.facebook.com/sharer.php?u=https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Facebook",
+        "href": "https://www.facebook.com/sharer.php?u=https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "X / Twitter",
+        "href": "https://twitter.com/intent/tweet?url=https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "LinkedIn",
+        "href": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Marmitarias",
+        "href": "https://www.solutudo.com.br/empresas/sp/barretos/marmitarias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "(17) 99172-6636",
+        "href": "https://wa.me/5517991726636?text=Ol%C3%A1%2C%20Pizzaria%20Md%20Barretos%20Ltda%2C%20tudo%20bem%3F%20Vi%20seu%20contato%20na%20%2Asolutudo.com.br%2A%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es.%0APoderia%20me%20retornar%20assim%20que%20poss%C3%ADvel%3F%0AObrigado%20%3A%29%0A%0Ahttps%3A%2F%2Fwww.solutudo.com.br%2Fempresas%2Fpermalink%2F1238801",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Conversar",
+        "href": "https://wa.me/5517991726636?text=Ol%C3%A1%2C%20Pizzaria%20Md%20Barretos%20Ltda%2C%20tudo%20bem%3F%20Vi%20seu%20contato%20na%20%2Asolutudo.com.br%2A%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es.%0APoderia%20me%20retornar%20assim%20que%20poss%C3%ADvel%3F%0AObrigado%20%3A%29%0A%0Ahttps%3A%2F%2Fwww.solutudo.com.br%2Fempresas%2Fpermalink%2F1238801",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Rua Messias Goncalves, 276 - Bom Jesus - CEP 14781-090 - Barretos/SP",
+        "href": "https://maps.google.com/?q=Rua+Messias+Goncalves%2C+276+-+Bom+Jesus+-+CEP+14781-090+-+Barretos%2FSP",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Mapa",
+        "href": "https://maps.google.com/?q=Rua+Messias+Goncalves%2C+276+-+Bom+Jesus+-+CEP+14781-090+-+Barretos%2FSP",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "pizzariamd@hotmail.com",
+        "href": "mailto:pizzariamd@hotmail.com",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "",
+        "href": "mailto:pizzariamd@hotmail.com",
+        "target": "_blank",
+        "rel": "nofollow"
+      },
+      {
+        "texto": "Impulsionar",
+        "href": "https://www.solutudo.com.br/sp/barretos/destaque-na-solutudo?id=1238801&idh=b6068e834a7ff83d446f9f3506ed7afa&utm_source=site&utm_medium=desktop&utm_campaign=melhorar_minha_pagina&utm_content=element_main_improve_details_v5&origin_click=element_main__details_v5",
+        "target": "_blank",
+        "rel": "noindex"
+      },
+      {
+        "texto": "Ver mais opções",
+        "href": "https://www.solutudo.com.br/empresas/sp/barretos/marmitarias",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Excluir meu cadastro",
+        "href": "https://wa.me/5514996340966?text=Ol%C3%A1%2C%20sou%20da%20empresa%20Pizzaria%20Md%20Barretos%20Ltda%20%281238801%29%2C%20da%20cidade%20Barretos%2C%20SP%20e%20gostaria%20de%20excluir%20meu%20cadastro%20da%20plataforma%20de%20guia%20de%20empresas%20Solutudo.",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Esqueci minha senha",
+        "href": "https://www.solutudo.com.br/usuarios/esqueci-senha",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Crie sua conta aqui",
+        "href": "https://www.solutudo.com.br/usuarios/cadastrar",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Ir para página inicial Solutudo",
+        "href": "https://www.solutudo.com.br/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Sobre nós",
+        "href": "https://www.solutudo.com.br/sobre-a-solutudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastre grátis",
+        "href": "https://www.solutudo.com.br/sp/barretos/cadastro-gratuito?utm_source=site&utm_medium=desktop&utm_campaign=cadastro_gratuito&utm_content=footer_home_v3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Anuncie com vantagens",
+        "href": "https://www.solutudo.com.br/sp/barretos/anuncie-na-solutudo?id=1238801&idh=b6068e834a7ff83d446f9f3506ed7afa&utm_source=site&utm_medium=desktop&utm_campaign=anuncie_na_solutudo&utm_content=footer_home_v3&origin_click=footer_home_v3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Instagram da Solutudo",
+        "href": "https://www.instagram.com/solutudobrasil/",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Facebook da Solutudo",
+        "href": "https://www.facebook.com/solutudobrasil",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Youtube da Solutudo",
+        "href": "https://www.youtube.com/user/solutudo",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Baixe o APP Solutudo na Google Play",
+        "href": "https://play.google.com/store/apps/details?id=br.com.solutudo.app",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Baixe o APP Solutudo na App Store",
+        "href": "https://itunes.apple.com/br/app/solutudo/id534519120?mt=8",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Fale com a Solutudo",
+        "href": "https://www.solutudo.com.br/fale-conosco",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Trabalhe na Solutudo",
+        "href": "https://www.solutudo.com.br/trabalhe-na-solutudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Termos de uso",
+        "href": "https://www.solutudo.com.br/termos-de-uso",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Política de privacidade",
+        "href": "https://www.solutudo.com.br/politica-de-privacidade",
+        "target": "_blank",
+        "rel": null
+      },
+      {
+        "texto": "Sobre nós",
+        "href": "https://www.solutudo.com.br/sobre-a-solutudo",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "A franquia",
+        "href": "https://www.solutudo.com.br/franquia",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Aplicativos",
+        "href": "https://www.solutudo.com.br/aplicativos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Empresas e autônomos",
+        "href": "https://www.solutudo.com.br/sp/barretos/empresas/categorias",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Vagas de emprego",
+        "href": "https://www.solutudo.com.br/empregos/sp/barretos",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "CEP",
+        "href": "https://www.solutudo.com.br/cep/",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cidades",
+        "href": "https://www.solutudo.com.br/cidades",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Cadastre grátis",
+        "href": "https://www.solutudo.com.br/sp/barretos/cadastro-gratuito?utm_source=site&utm_medium=desktop&utm_campaign=cadastro_gratuito&utm_content=footer_home_v3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Anuncie com vantagens",
+        "href": "https://www.solutudo.com.br/sp/barretos/anuncie-na-solutudo?id=1238801&idh=b6068e834a7ff83d446f9f3506ed7afa&utm_source=site&utm_medium=desktop&utm_campaign=anuncie_na_solutudo&utm_content=footer_home_v3&origin_click=footer_home_v3",
+        "target": null,
+        "rel": null
+      },
+      {
+        "texto": "Área do Empresário",
+        "href": "https://www.solutudo.com.br/area-do-empresario",
+        "target": "_blank",
+        "rel": "noopener"
+      },
+      {
+        "texto": "Prêmio Reclame AQUI 2026",
+        "href": "https://www.solutudo.com.br/premio-reclame-aqui-2026",
+        "target": "_blank",
+        "rel": "noopener"
+      }
+    ],
+    "formularios": [
+      {
+        "action": "https://www.solutudo.com.br/empresas/sp/barretos/busca",
+        "method": "get",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "q",
+            "placeholder": "Buscar empresas",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.solutudo.com.br/user/usr_users/login?inUrl=%2Fempresas%2Fsp%2Fbarretos%2Fmarmitarias%2Fpizzaria-md-barretos-ltda-1238801&inHash=d8b13b47184d2b5ff7161d1e5fa283f6",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_method",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "actionAfter",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "actionAfterValue",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "UsrUser[user]",
+            "placeholder": "Email de login...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "password",
+            "name": "UsrUser[password]",
+            "placeholder": "Senha de acesso...",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.solutudo.com.br/v5/ReportError/index",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_method",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "data[id]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "data[model]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "data[predefined]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "data[description]",
+            "placeholder": "Informações adicionais (Opcional)",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.solutudo.com.br/v5/adv_details/changeMyCompany",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_method",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "data[id]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "data[name]",
+            "placeholder": "Nome *",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "data[email]",
+            "placeholder": "Email *",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "tel",
+            "name": "data[phone]",
+            "placeholder": "Telefone *",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "tel",
+            "name": "data[whatsapp]",
+            "placeholder": "WhatsApp",
+            "ariaLabel": null
+          },
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": "data[state]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": "data[city]",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "data[message]",
+            "placeholder": "Descreva o que você gostaria de corrigir em seu cadastro",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "submit",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.solutudo.com.br/empresas/sp/barretos/marmitarias/pizzaria-md-barretos-ltda-1238801",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_method",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "id",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "model",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "comment",
+            "placeholder": "Eu recomendo porque...",
+            "ariaLabel": null
+          }
+        ]
+      },
+      {
+        "action": "https://www.solutudo.com.br/user/usr_users/login?inUrl=%2Fempresas%2Fsp%2Fbarretos%2Fmarmitarias%2Fpizzaria-md-barretos-ltda-1238801&inHash=d8b13b47184d2b5ff7161d1e5fa283f6",
+        "method": "post",
+        "role": null,
+        "campos": [
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "_method",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "actionAfter",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "actionAfterValue",
+            "placeholder": null,
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "UsrUser[user]",
+            "placeholder": "Email de login...",
+            "ariaLabel": null
+          },
+          {
+            "tag": "input",
+            "type": "password",
+            "name": "UsrUser[password]",
+            "placeholder": "Senha de acesso...",
+            "ariaLabel": null
+          }
+        ]
+      }
+    ],
+    "blocosRepetitivos": [
+      {
+        "seletor": "[class*='card']",
+        "quantidadeDetectada": 16,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "hero__card",
+            "texto": "WHATSAPP (17) 99172-6636 Conversar",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 1
+          },
+          {
+            "tag": "div",
+            "classes": "hero__card__row",
+            "texto": "(17) 99172-6636 Conversar",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 1
+          },
+          {
+            "tag": "a",
+            "classes": "hero__card__title",
+            "texto": "(17) 99172-6636",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "a",
+            "classes": "hero__card__btn whatsapp",
+            "texto": "Conversar",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "hero__card",
+            "texto": "TELEFONE (17) 99172-6636 Ligar",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 3
+          },
+          {
+            "tag": "div",
+            "classes": "hero__card__row",
+            "texto": "(17) 99172-6636 Ligar",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 3
+          },
+          {
+            "tag": "button",
+            "classes": "hero__card__title",
+            "texto": "(17) 99172-6636",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "hero__card__btn phone",
+            "texto": "Ligar",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "hero__card",
+            "texto": "ENDEREÇO Rua Messias Goncalves, 276 - Bom Jesus - CEP 14781-090 - Barretos/SP Mapa",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 1
+          },
+          {
+            "tag": "div",
+            "classes": "hero__card__row address",
+            "texto": "Rua Messias Goncalves, 276 - Bom Jesus - CEP 14781-090 - Barretos/SP Mapa",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 1
+          }
+        ]
+      },
+      {
+        "seletor": "[class*='item']",
+        "quantidadeDetectada": 33,
+        "amostra": [
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center gap-2",
+            "texto": "",
+            "imagens": 1,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center justify-content-between",
+            "texto": "Empregos Barretos SP Acessar Área do Empresário",
+            "imagens": 0,
+            "links": 2,
+            "botoes": 2
+          },
+          {
+            "tag": "nav",
+            "classes": "d-flex align-items-center gap-2",
+            "texto": "Empregos",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center gap-3",
+            "texto": "Barretos SP Acessar Área do Empresário",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 2
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center gap-2",
+            "texto": "Acessar Área do Empresário",
+            "imagens": 0,
+            "links": 1,
+            "botoes": 1
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex align-items-center rounded-pill",
+            "texto": "Acessar Área do Empresário",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "div",
+            "classes": "d-flex flex-column align-items-center",
+            "texto": "Utilizar minha localização atual",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 1
+          },
+          {
+            "tag": "div",
+            "classes": "search d-flex align-items-center",
+            "texto": "",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "button",
+            "classes": "get-geolocation-btn p-2 d-flex align-items-center gap-2 border-0 bg-transparent",
+            "texto": "Utilizar minha localização atual",
+            "imagens": 0,
+            "links": 0,
+            "botoes": 0
+          },
+          {
+            "tag": "main",
+            "classes": "details d-flex flex-column align-items-center",
+            "texto": "Barretos, SP » Marmitarias » Pizzaria Md Barretos Ltda Pizzaria Md Barretos Ltda CNPJ: 24.978.666/0001-87 Compartilhar PRINCIPAL ATIVIDADE Marmitarias Recomendar WHATSAPP (17) 99172-6636 Conversar TELEFONE (17) 99172-663",
+            "imagens": 1,
+            "links": 17,
+            "botoes": 17
+          }
+        ]
+      }
+    ]
+  }
+}
